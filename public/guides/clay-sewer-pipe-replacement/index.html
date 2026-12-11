@@ -27,7 +27,6 @@
    "name": "West Suburbs Sewer Pros",
    "url": "https://westsuburbssewerpros.com/",
    "telephone": "+17739465858",
-   "email": "postcardbaboon@gmail.com",
    "description": "Connects homeowners in Oak Park and the west suburbs of Chicago with independent, licensed and insured local sewer contractors.",
    "areaServed": [
     {
@@ -247,7 +246,7 @@
   <div class="form-card">
     <h2 id="estimate-h">Get a Free Estimate</h2>
     <p class="form-sub">Rather talk now? Call <a class="tel" href="tel:+17739465858">(773) 946-5858</a></p>
-    <form action="https://formsubmit.co/postcardbaboon@gmail.com" method="POST">
+    <form action="https://formsubmit.co/cdf28a92423ca6f725daae43336c209e" method="POST" data-ajax="https://formsubmit.co/ajax/cdf28a92423ca6f725daae43336c209e" data-next="https://westsuburbssewerpros.com/thank-you/">
       <input type="hidden" name="_subject" value="New sewer lead: Clay Sewer Pipe Replacement: Your Options">
       <input type="hidden" name="_next" value="https://westsuburbssewerpros.com/thank-you/">
       <input type="hidden" name="_captcha" value="false">
@@ -304,6 +303,6 @@
     </div>
   </div>
 </footer>
-<script>document.querySelector('.menu-toggle').addEventListener('click',function(){var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)});</script>
+<script>document.querySelector('.menu-toggle').addEventListener('click',function(){var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)});document.querySelectorAll('form[data-ajax]').forEach(function(f){f.addEventListener('submit',function(e){if(!window.fetch||!window.FormData)return;e.preventDefault();var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending…';function go(){if(!done){done=1;location.href=f.dataset.next}}fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true}).then(function(r){if(!r.ok)throw 0;go()}).catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});setTimeout(go,3000)})});</script>
 </body>
 </html>

@@ -63,7 +63,7 @@ def tokens(s):
         return ""
     s = s.replace("{{CALL}}", f'<a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a>')
     s = s.replace("{{PHONE}}", C.PHONE_DISPLAY).replace("{{TEL}}", C.PHONE_TEL)
-    s = s.replace("{{EMAIL}}", C.EMAIL).replace("{{HOURS}}", C.BUSINESS_HOURS)
+    s = s.replace("{{EMAIL}}", C.PUBLIC_EMAIL).replace("{{HOURS}}", C.BUSINESS_HOURS)
     s = IMG_RE.sub(lambda m: figure(m.group(1), m.group(2), m.group(3)), s)
     s = VERIFY_RE.sub(lambda m: f'<mark class="verify">[VERIFY: {m.group(1)}]</mark>', s)
     return s
@@ -74,7 +74,7 @@ def plain(s):
     if not s:
         return ""
     s = s.replace("{{CALL}}", C.PHONE_DISPLAY).replace("{{PHONE}}", C.PHONE_DISPLAY)
-    s = s.replace("{{TEL}}", C.PHONE_TEL).replace("{{EMAIL}}", C.EMAIL)
+    s = s.replace("{{TEL}}", C.PHONE_TEL).replace("{{EMAIL}}", C.PUBLIC_EMAIL)
     s = s.replace("{{HOURS}}", C.BUSINESS_HOURS)
     s = IMG_RE.sub("", s)
     s = TAG_RE.sub(" ", s)
@@ -165,7 +165,7 @@ def form(page):
   <div class="form-card">
     <h2 id="estimate-h">Get a Free Estimate</h2>
     <p class="form-sub">Rather talk now? Call <a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a></p>
-    <form action="{C.FORM_ACTION}" method="POST">
+    <form action="{C.FORM_ACTION}" method="POST" data-ajax="{C.FORM_AJAX}" data-next="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="_subject" value="New sewer lead: {esc(plain(page['h1']))}">
       <input type="hidden" name="_next" value="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="_captcha" value="false">
@@ -225,13 +225,12 @@ def guide_service_box(page):
 # Schema
 # --------------------------------------------------------------------------
 def org_schema():
-    return {
+    org = {
         "@type": "Organization",
         "@id": C.DOMAIN + "/#org",
         "name": C.BRAND,
         "url": C.DOMAIN + "/",
         "telephone": C.PHONE_TEL,
-        "email": C.EMAIL,
         "description": ("Connects homeowners in Oak Park and the west suburbs of Chicago with "
                         "independent, licensed and insured local sewer contractors."),
         "areaServed": [{"@type": "City", "name": f"{t['name']}, IL",
@@ -240,6 +239,9 @@ def org_schema():
                          "contactType": "customer service", "areaServed": "US-IL",
                          "availableLanguage": "English"},
     }
+    if C.PUBLIC_EMAIL:
+        org["email"] = C.PUBLIC_EMAIL
+    return org
 
 
 def crumbs_of(page):
@@ -288,7 +290,19 @@ with open(os.path.join(ROOT, "assets", "style.css"), encoding="utf-8") as fh:
 
 JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(){"
       "var n=document.getElementById('nav'),o=n.classList.toggle('open');"
-      "this.setAttribute('aria-expanded',o)});")
+      "this.setAttribute('aria-expanded',o)});"
+      # Fast form submit: send in the background (keepalive survives navigation)
+      # and go to the thank-you page as soon as FormSubmit confirms, or after
+      # FORM_MAX_WAIT ms at most. If the request fails, fall back to a normal post.
+      "document.querySelectorAll('form[data-ajax]').forEach(function(f){"
+      "f.addEventListener('submit',function(e){"
+      "if(!window.fetch||!window.FormData)return;e.preventDefault();"
+      "var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending\u2026';"
+      "function go(){if(!done){done=1;location.href=f.dataset.next}}"
+      "fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
+      ".then(function(r){if(!r.ok)throw 0;go()})"
+      ".catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});"
+      "setTimeout(go," + str(C.FORM_MAX_WAIT) + ")})});")
 
 
 def render(page, draft=False):
@@ -547,7 +561,9 @@ def write_placeholders(pages, draft_pages):
            "## 1. Global settings (config.py)", "",
            f"- `PHONE_DISPLAY` = `{C.PHONE_DISPLAY}` (shown on every page, all CTAs)",
            f"- `PHONE_TEL` = `{C.PHONE_TEL}` (tel: links + schema)",
-           f"- `EMAIL` = `{C.EMAIL}` (form delivery via FormSubmit + schema)",
+           f"- `EMAIL` = `{C.EMAIL}` (FormSubmit inbox; not shown on the site)",
+           f"- `FORMSUBMIT_ID` = `{C.FORMSUBMIT_ID}` (form action alias)",
+           f"- `PUBLIC_EMAIL` = `{C.PUBLIC_EMAIL}` (shown on privacy page + schema; blank = hidden)",
            f"- `BUSINESS_HOURS` = `{C.BUSINESS_HOURS}`", "",
            "## 2. [VERIFY] items, by page", ""]
     total = 0
