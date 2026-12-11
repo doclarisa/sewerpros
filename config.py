@@ -9,8 +9,8 @@ DOMAIN = "https://westsuburbssewerpros.com"
 BRAND = "West Suburbs Sewer Pros"
 
 # --- PLACEHOLDERS: replace before launch -----------------------------------
-PHONE_DISPLAY = "[TRACKING PHONE NUMBER]"   # e.g. "(708) 555-0123"
-PHONE_TEL = "+10000000000"                  # e.g. "+17085550123" (used in tel: links + schema)
+PHONE_DISPLAY = "(773) 946-5858"   # e.g. "(708) 555-0123"
+PHONE_TEL = "+17739465858"                  # e.g. "+17085550123" (used in tel: links + schema)
 EMAIL = "[EMAIL]"                           # lead inbox, e.g. "leads@westsuburbssewerpros.com"
 BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # ----------------------------------------------------------------------------
