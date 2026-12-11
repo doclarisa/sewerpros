@@ -21,6 +21,11 @@ BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # inbox address never appears in the page source.
 FORMSUBMIT_ID = "cdf28a92423ca6f725daae43336c209e"
 FORM_ACTION = "https://formsubmit.co/" + (FORMSUBMIT_ID or EMAIL)
+# With JavaScript on, the form posts to FormSubmit's AJAX endpoint in the
+# background instead, so visitors reach /thank-you/ in a second or two rather
+# than waiting on FormSubmit's slow redirect. FORM_MAX_WAIT (ms) caps the wait.
+FORM_AJAX = "https://formsubmit.co/ajax/" + (FORMSUBMIT_ID or EMAIL)
+FORM_MAX_WAIT = 3000
 
 # Email shown publicly (privacy page + schema). Leave "" to keep the inbox
 # private; set it to a business address (e.g. info@westsuburbssewerpros.com)

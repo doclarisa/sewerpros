@@ -165,7 +165,7 @@ def form(page):
   <div class="form-card">
     <h2 id="estimate-h">Get a Free Estimate</h2>
     <p class="form-sub">Rather talk now? Call <a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a></p>
-    <form action="{C.FORM_ACTION}" method="POST">
+    <form action="{C.FORM_ACTION}" method="POST" data-ajax="{C.FORM_AJAX}" data-next="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="_subject" value="New sewer lead: {esc(plain(page['h1']))}">
       <input type="hidden" name="_next" value="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="_captcha" value="false">
@@ -290,7 +290,19 @@ with open(os.path.join(ROOT, "assets", "style.css"), encoding="utf-8") as fh:
 
 JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(){"
       "var n=document.getElementById('nav'),o=n.classList.toggle('open');"
-      "this.setAttribute('aria-expanded',o)});")
+      "this.setAttribute('aria-expanded',o)});"
+      # Fast form submit: send in the background (keepalive survives navigation)
+      # and go to the thank-you page as soon as FormSubmit confirms, or after
+      # FORM_MAX_WAIT ms at most. If the request fails, fall back to a normal post.
+      "document.querySelectorAll('form[data-ajax]').forEach(function(f){"
+      "f.addEventListener('submit',function(e){"
+      "if(!window.fetch||!window.FormData)return;e.preventDefault();"
+      "var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending\u2026';"
+      "function go(){if(!done){done=1;location.href=f.dataset.next}}"
+      "fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
+      ".then(function(r){if(!r.ok)throw 0;go()})"
+      ".catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});"
+      "setTimeout(go," + str(C.FORM_MAX_WAIT) + ")})});")
 
 
 def render(page, draft=False):

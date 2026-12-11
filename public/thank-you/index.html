@@ -178,6 +178,6 @@
     </div>
   </div>
 </footer>
-<script>document.querySelector('.menu-toggle').addEventListener('click',function(){var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)});</script>
+<script>document.querySelector('.menu-toggle').addEventListener('click',function(){var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)});document.querySelectorAll('form[data-ajax]').forEach(function(f){f.addEventListener('submit',function(e){if(!window.fetch||!window.FormData)return;e.preventDefault();var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending…';function go(){if(!done){done=1;location.href=f.dataset.next}}fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true}).then(function(r){if(!r.ok)throw 0;go()}).catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});setTimeout(go,3000)})});</script>
 </body>
 </html>
