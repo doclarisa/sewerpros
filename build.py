@@ -485,6 +485,12 @@ def main():
         with open(os.path.join(base, "images", f"{stem}.svg"), "w", encoding="utf-8") as fh:
             fh.write(placeholder_svg(stem, rec["label"]))
 
+    # Verbatim files (e.g. Google Search Console verification): static/ -> public/
+    static_dir = os.path.join(ROOT, "static")
+    if os.path.isdir(static_dir):
+        for fn in os.listdir(static_dir):
+            shutil.copy2(os.path.join(static_dir, fn), os.path.join(OUT, fn))
+
     # Static files
     with open(os.path.join(OUT, "favicon.svg"), "w", encoding="utf-8") as fh:
         fh.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" '

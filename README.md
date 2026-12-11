@@ -30,6 +30,7 @@ The build prints title and meta lengths and word counts, and warns if a title is
 | `content/utility.py` | Contact, About, Privacy, Thank-you, 404 |
 | `content/drafts.py` | Phase 2 town templates |
 | `assets/style.css` | All styles (inlined into each page at build) |
+| `static/` | Files copied to the site root unchanged (e.g. Google Search Console verification file) |
 | `build.py` | Layout, nav, footer, form, schema, sitemap, robots.txt |
 
 Content tokens: `{{CALL}}` (click-to-call link), `{{PHONE}}`, `{{EMAIL}}`, `{{HOURS}}`,
