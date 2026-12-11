@@ -11,7 +11,7 @@ BRAND = "West Suburbs Sewer Pros"
 # --- PLACEHOLDERS: replace before launch -----------------------------------
 PHONE_DISPLAY = "(773) 946-5858"   # e.g. "(708) 555-0123"
 PHONE_TEL = "+17739465858"                  # e.g. "+17085550123" (used in tel: links + schema)
-EMAIL = "[EMAIL]"                           # lead inbox, e.g. "leads@westsuburbssewerpros.com"
+EMAIL = "postcardbaboon@gmail.com"                           # lead inbox, e.g. "leads@westsuburbssewerpros.com"
 BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # ----------------------------------------------------------------------------
 
