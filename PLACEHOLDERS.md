@@ -20,16 +20,8 @@ Each still shows a generated SVG placeholder. Save the real photo as `assets/ima
 
 | File | What the photo should show | Alt text (already set) | Used on |
 |---|---|---|---|
-| `sewer-line-repair-excavation-berwyn.webp` | Open trench in a front yard showing an old clay tile sewer pipe next to new PVC pipe | Sewer line repair excavation exposing old clay tile pipe in Berwyn, IL | /sewer-line-repair/ |
 | `sewer-backup-basement-floor-drain-berwyn.webp` | Basement floor drain with standing water around it in an older brick bungalow basement | Sewer backup in a basement floor drain in a Berwyn, IL brick bungalow | /sewer-backup-basement/ |
 | `sewer-line-replacement-cost-trench.webp` | Narrow trench across a front lawn with new PVC sewer pipe, shoring and a small excavator | Sewer line replacement trench in a west suburban front yard near Oak Park, IL | /guides/sewer-line-replacement-cost/ |
-| `overhead-sewer-cost-ejector-pump.webp` | New sewage ejector pump being lowered into a basement pit, with discharge piping | Overhead sewer ejector pump and pit in a west suburban basement | /guides/overhead-sewer-cost/ |
-| `overhead-sewer-cost-basement-trench.webp` | Basement concrete floor saw-cut and opened in a line from the floor drain to a new ejector pit | Overhead sewer installation trench in a basement floor in Berwyn, IL | /guides/overhead-sewer-cost/ |
-| `tree-roots-sewer-line-parkway-tree.webp` | Large parkway elm or maple in front of an older home, with the sewer route marked on the grass | Mature parkway tree above a sewer line in Oak Park, IL | /guides/tree-roots-in-sewer-line/ |
-| `tree-roots-in-sewer-line-camera.webp` | Sewer camera still showing a dense root mass filling a clay pipe joint | Camera view of tree roots in a sewer line in Oak Park, IL | /guides/tree-roots-in-sewer-line/ |
-| `sewer-rodding-cost-technician.webp` | Technician operating a drum-style sewer rodding machine in an unfinished basement | Sewer rodding technician at work in a Berwyn, IL basement | /guides/sewer-rodding-cost/ |
-| `sewer-rodding-cost-cleanout.webp` | Close-up of a rodding cable entering an open basement cleanout fitting | Sewer rodding through a basement cleanout in a Forest Park, IL home | /guides/sewer-rodding-cost/ |
-| `clay-sewer-pipe-replacement-old-tile.webp` | Sections of old cracked clay tile sewer pipe lying beside a trench, with new PVC pipe in the trench | Old clay tile sewer pipe removed during sewer replacement in Berwyn, IL | /guides/clay-sewer-pipe-replacement/ |
 | `sewer-repair-elmhurst-il-hero.webp` | Elmhurst residential street with a sewer contractor at work | Sewer repair crew at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
 | `sewer-repair-elmhurst-il.webp` | Typical Elmhurst house style with parkway trees and a sewer contractor at work | Sewer repair at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
 | `sewer-repair-villa-park-il-hero.webp` | Villa Park residential street with a sewer contractor at work | Sewer repair crew at a home in Villa Park, IL | drafts:/villa-park-il/ |
