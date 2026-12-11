@@ -1,0 +1,458 @@
+import config as C
+
+_S = {s["slug"]: s for s in C.SERVICES}
+_G = {g["slug"]: g for g in C.GUIDES}
+
+
+def page(slug, service, **kw):
+    g = _G[slug]
+    d = {
+        "path": f"/guides/{slug}/",
+        "kind": "guide",
+        "service_ref": _S[service],
+        "problem": _S[service]["problem"],
+        "crumbs": [("Guides", "/guides/"), (g["name"], f"/guides/{slug}/")],
+    }
+    d.update(kw)
+    return d
+
+
+# ===========================================================================
+# SEWER LINE REPLACEMENT COST
+# ===========================================================================
+REPLACEMENT_COST = """
+<p>Sewer line replacement cost in the west suburbs depends mostly on how much pipe is replaced, how deep it is, whether the parkway or street must be opened, and whether the job is dug or done trenchless. A one-joint spot repair and a full house-to-main replacement can differ by many thousands of dollars on the same house. Sewer line repair cost is lowest when a camera inspection pinpoints the problem and only that section is fixed. Here's what goes into the price so you can read a quote with confidence.</p>
+
+<h2>Sewer Line Replacement Cost at a Glance</h2>
+<p>These are the typical cost categories for homes in Oak Park, Berwyn, Forest Park and River Forest. Ranges must be confirmed with contractors in our network before publishing.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Service</th><th>Typical range</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Sewer camera inspection</td><td>[VERIFY: $ range]</td><td>Often credited toward repair [VERIFY]</td></tr>
+<tr><td>Main line rodding</td><td>[VERIFY: $ range]</td><td>See <a href="/guides/sewer-rodding-cost/">rodding cost</a></td></tr>
+<tr><td>Spot repair (one section, private property)</td><td>[VERIFY: $ range]</td><td>Depth and access matter most</td></tr>
+<tr><td>Spot repair in the parkway</td><td>[VERIFY: $ range]</td><td>Right-of-way permit, tree protection</td></tr>
+<tr><td>Full replacement, open cut</td><td>[VERIFY: $ per foot and typical total]</td><td>Restoration extra or included? Ask</td></tr>
+<tr><td>Full replacement including street opening</td><td>[VERIFY: $ range]</td><td>Street patch and traffic control add cost</td></tr>
+<tr><td>Trenchless lining (CIPP)</td><td>[VERIFY: $ per foot and typical total]</td><td>Line must be a good candidate</td></tr>
+<tr><td>Pipe bursting</td><td>[VERIFY: $ per foot and typical total]</td><td>Two access pits</td></tr>
+<tr><td>Village permits</td><td>[VERIFY: fee range per village]</td><td>Usually pulled by the contractor</td></tr>
+</tbody></table></div>
+
+<h2>Sewer Line Repair Cost: What Drives the Price</h2>
+<h3>1. Length of pipe replaced</h3>
+<p>A spot repair replaces a few feet. A full replacement covers the whole run from foundation to main, which can be short on a Berwyn bungalow lot and much longer on a deep River Forest lot.</p>
+<h3>2. Depth</h3>
+<p>Deeper lines mean bigger excavations, more shoring for safety, and more labor. A camera locator gives the depth before anyone quotes.</p>
+<h3>3. Where the problem is</h3>
+<p>A break in the front yard is the simplest case. Under the parkway adds a right-of-way permit and tree protection. Under the street adds pavement cutting, traffic control and a street patch to village standards.</p>
+<h3>4. Method: dig vs. trenchless</h3>
+<p>Lining and bursting cost more per foot for the pipe work but can save a lot on restoration. See the comparison below.</p>
+<h3>5. What's on top</h3>
+<p>Lawn is cheap to restore. Concrete walks, pavers, driveways, retaining walls and landscaping aren't. Ask whether restoration is included.</p>
+<h3>6. Inside the house</h3>
+<p>If the cast iron under the basement floor also needs replacing, the floor must be cut and patched, which adds to the job.</p>
+<h3>7. Timing</h3>
+<p>Emergency, after-hours or weekend work may cost more [VERIFY: whether network contractors charge after-hours premiums].</p>
+
+<h2>Trenchless vs. Dig: How the Costs Compare</h2>
+<p>Open-cut replacement often has the lower price for the pipe work, especially on short, shallow lines under lawn. Trenchless lining often wins when:</p>
+<ul>
+<li>The line runs under a driveway, patio, mature landscaping or a parkway tree</li>
+<li>The line is long or deep</li>
+<li>The street would have to be opened</li>
+</ul>
+<p>Compare total cost: pipe work, permits and restoration together. Also remember lining doesn't fix sags. If the camera shows a belly, part of the job may need a dig anyway. More on the methods: <a href="/trenchless-sewer-repair/">trenchless sewer repair</a>.</p>
+
+{{IMG:sewer-line-replacement-cost-trench|Sewer line replacement trench in a west suburban front yard near Oak Park, IL|Narrow trench across a front lawn with new PVC sewer pipe, shoring and a small excavator}}
+
+<h2>What a Good Quote Includes</h2>
+<ul>
+<li>The method and the exact length of pipe being repaired or replaced</li>
+<li>Pipe material and fittings, plus a new cleanout if needed</li>
+<li>Permit and inspection fees, and who pulls them</li>
+<li>Excavation, backfill and compaction</li>
+<li>Restoration: what's included (seed, sod, concrete, street patch) and what isn't</li>
+<li>Warranty on labor and materials, in writing</li>
+<li>A copy of the before-and-after camera video</li>
+</ul>
+<p>When comparing two or three quotes, make sure they're for the same scope. A low quote that excludes restoration or permits isn't really lower.</p>
+
+<h2>Ways to Keep Sewer Repair Costs Down</h2>
+<ul>
+<li><strong>Camera first.</strong> Don't approve a full replacement without seeing the video yourself.</li>
+<li><strong>Ask about a spot repair or sectional liner</strong> if the damage is limited to one or two joints.</li>
+<li><strong>Check your insurance</strong> for a service line endorsement.</li>
+<li><strong>Ask your village</strong> about any sewer or flood control assistance programs [VERIFY: current village programs].</li>
+<li><strong>Bundle the work.</strong> If you're also planning an <a href="/overhead-sewer/">overhead sewer</a>, doing both together may save on permits and floor work.</li>
+<li><strong>Don't wait for a collapse.</strong> A planned repair is usually cheaper than an emergency one with a flooded basement.</li>
+</ul>
+"""
+
+REPLACEMENT_COST_FAQS = [
+    ("How much does it cost to replace a sewer line?",
+     "<p>It depends on length, depth, location and method [VERIFY: local typical total range]. A camera inspection and written quote are the only way to get a real number for your house.</p>"),
+    ("Is it cheaper to repair or replace a sewer line?",
+     "<p>A spot repair is cheaper up front if the rest of the line is sound. If the camera shows multiple failing joints, a full replacement or lining often costs less over time than several separate repairs.</p>"),
+    ("Is trenchless sewer replacement more expensive?",
+     "<p>Per foot, often yes. But because it avoids most restoration costs for lawns, walks, driveways and streets, the total is often competitive, and sometimes lower.</p>"),
+    ("Does homeowners insurance pay for sewer line replacement?",
+     "<p>Usually not under a standard policy. Some insurers offer service line coverage that does. Check with your agent.</p>"),
+    ("Why does a street opening add so much cost?",
+     "<p>Opening the street requires extra permits, traffic control, saw-cutting pavement, and restoring the street to village standards. That's often a significant part of the total when the break is at or near the main.</p>"),
+]
+
+# ===========================================================================
+# OVERHEAD SEWER COST
+# ===========================================================================
+OVERHEAD_COST = """
+<p>Overhead sewer cost depends mostly on your basement: how many fixtures have to be re-piped to the ejector pit, how much concrete floor must be broken, whether the basement is finished, and whether any exterior work is needed. Village rebate programs, where available, can offset part of the cost. Below is what goes into the price, how it compares with a backflow valve, and how to get an accurate quote.</p>
+
+<h2>Overhead Sewer Cost at a Glance</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Item</th><th>Typical range</th></tr></thead>
+<tbody>
+<tr><td>Complete overhead sewer conversion, typical bungalow</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Larger home / more basement fixtures</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Backflow (check) valve installation, for comparison</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Ejector pump replacement (existing system)</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Battery or generator backup for the pit</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Village permit</td><td>[VERIFY: fee per village]</td></tr>
+<tr><td>Village rebate / cost-share (if available)</td><td>[VERIFY: amount per village]</td></tr>
+</tbody></table></div>
+
+<h2>What Drives Overhead Sewer Cost</h2>
+<h3>Number of basement fixtures</h3>
+<p>Every basement fixture (floor drain, laundry tub, washer, toilet, shower, bar sink) has to drain to the ejector pit. More fixtures, spread farther apart, means more trenching through the floor.</p>
+<h3>Floor and finish work</h3>
+<p>An unfinished concrete basement is the simplest. In a finished basement, flooring, walls or built-ins may need to be removed and replaced around the new piping.</p>
+<h3>Pit location</h3>
+<p>The pit is usually placed near the main sewer exit. Obstacles there, such as a furnace, water heater or foundation footings, can complicate the layout.</p>
+<h3>Exterior connection</h3>
+<p>Raising the main exit can mean new pipe outside the foundation to meet the existing lateral. If the outside line is in poor shape, it's often smart to repair it at the same time. A camera inspection beforehand tells you.</p>
+<h3>Electrical</h3>
+<p>The ejector pump needs a dedicated circuit. If your panel is full or old, electrical work adds cost.</p>
+<h3>Equipment quality</h3>
+<p>Pump brand and capacity, a sealed and vented pit, an alarm and backup power all affect price and long-term reliability.</p>
+
+{{IMG:overhead-sewer-cost-basement-trench|Overhead sewer installation trench in a basement floor in Berwyn, IL|Basement concrete floor saw-cut and opened in a line from the floor drain to a new ejector pit}}
+
+<h2>Overhead Sewer vs. Backflow Valve: Cost and Value</h2>
+<p>A backflow valve usually costs considerably less than a full overhead sewer [VERIFY: relative cost]. It can work well, but it relies on a flap that must close tightly every time and needs periodic inspection and cleaning. An overhead sewer costs more but gives the most reliable protection against street sewer surcharge. For finished basements and homes with repeated storm backups, the extra protection is often worth it. Some villages' assistance programs specify which systems qualify [VERIFY].</p>
+
+<h2>Village Rebates and Cost-Sharing</h2>
+<p>Some west suburbs have offered cost-share programs for flood control. Details, funding and eligibility change, so check before you sign:</p>
+<ul>
+<li>Oak Park: [VERIFY: program status and amount]</li>
+<li>Berwyn: [VERIFY: program status and amount]</li>
+<li>Forest Park: [VERIFY: program status and amount]</li>
+<li>River Forest: [VERIFY: program status and amount]</li>
+</ul>
+<p>Most programs require an application and approval before work starts, a permit, and a final inspection. A contractor familiar with your village can help with the paperwork.</p>
+
+<h2>Ongoing Costs</h2>
+<ul>
+<li><strong>Pump replacement:</strong> ejector pumps wear out eventually [VERIFY: typical pump lifespan].</li>
+<li><strong>Electricity:</strong> the pump runs only when basement fixtures drain, so the cost is usually minimal.</li>
+<li><strong>Annual check:</strong> test the alarm and pump, and check the check valve.</li>
+</ul>
+
+<h2>Getting an Accurate Overhead Sewer Quote</h2>
+<p>An accurate quote requires a site visit: the contractor needs to see your basement layout, fixtures, main exit and electrical panel, and ideally camera the outside line. Ask for an itemized scope that covers floor work, piping, pit and pump, electrical, exterior work, permit, restoration and warranty. More on how the system works: <a href="/overhead-sewer/">overhead sewer systems</a>.</p>
+"""
+
+OVERHEAD_COST_FAQS = [
+    ("How much does an overhead sewer cost?",
+     "<p>It depends on the basement layout, number of fixtures, finish level and exterior work [VERIFY: typical local range]. A site visit gives you an itemized quote.</p>"),
+    ("Is an overhead sewer worth the cost?",
+     "<p>For homes with repeated storm backups or finished basements, usually yes. One serious sewer backup in a finished basement can cost as much to clean up and rebuild as the system itself.</p>"),
+    ("Are there rebates for overhead sewers?",
+     "<p>Some villages offer cost-share programs [VERIFY: current programs in Oak Park, Berwyn, Forest Park and River Forest]. Pre-approval is usually required.</p>"),
+    ("Is a backflow valve cheaper than an overhead sewer?",
+     "<p>Generally yes, but it offers less reliable protection and needs regular maintenance. Your village's code and any rebate program may favor one or the other.</p>"),
+    ("Does insurance pay for an overhead sewer?",
+     "<p>Insurance doesn't usually pay for prevention, but some insurers offer discounts or better backup coverage for homes with flood control. Ask your agent.</p>"),
+]
+
+# ===========================================================================
+# TREE ROOTS IN SEWER LINE
+# ===========================================================================
+ROOTS = """
+<p>Tree roots in a sewer line are the most common cause of recurring sewer backups in Oak Park and the older west suburbs. Roots don't break into solid pipe. They find small leaks at the joints of old clay tile pipe, grow inside toward the water and nutrients, and form a dense mat that catches toilet paper and grease. Rodding clears them for a while, but they come back until the leaking joints are sealed or replaced.</p>
+
+<h2>Signs of Tree Roots in Your Sewer Line</h2>
+<ul>
+<li>Slow drains throughout the house, not just one fixture</li>
+<li>Gurgling from toilets or the floor drain</li>
+<li>Backups that come back every few months to a year</li>
+<li>Backups that get worse in late summer and fall, when roots are most active and looking for water [VERIFY: seasonal root activity claim]</li>
+<li>Root fibers on the cutter after rodding</li>
+<li>A very green or soggy strip in the lawn along the sewer route</li>
+</ul>
+<p>The only way to confirm roots, and see how much damage they've done, is a <a href="/sewer-camera-inspection/">sewer camera inspection</a>.</p>
+
+<h2>How Roots Get Into Sewer Pipes</h2>
+<p>Most homes built before the 1960s in these towns have clay tile sewer laterals, laid in short sections and joined together every couple of feet. Over decades, the joint material breaks down and the ground shifts. Warm, moist air and water seep out. Roots follow the moisture, enter through hairline gaps, and keep growing inside, where water and nutrients are constant. As they thicken, they can widen the gap, crack the pipe, and eventually break it.</p>
+<p>The trees doing the damage are often parkway trees. The lateral runs under the parkway to reach the main, right through the root zone.</p>
+
+{{IMG:tree-roots-in-sewer-line-camera|Camera view of tree roots in a sewer line in Oak Park, IL|Sewer camera still showing a dense root mass filling a clay pipe joint}}
+
+<h2>Which Trees Cause the Most Trouble?</h2>
+<p>Any tree near a leaking line can send roots in, but fast-growing, water-seeking trees are known for it, including willows, silver maples, poplars and cottonwoods, and elms. Big, mature trees of any species near the sewer route are a risk. If you're planting, keep new trees well away from the sewer line [VERIFY: village rules on private and parkway tree planting].</p>
+
+<h2>Options for Removing Tree Roots From a Sewer Line</h2>
+<h3>Sewer rodding</h3>
+<p>A cable machine with a root-cutting blade cuts roots back to the pipe wall. It's fast and inexpensive, and it's the right first step in a backup. But it's a trim, not a cure. Roots grow back. <a href="/sewer-rodding/">More on sewer rodding</a>.</p>
+<h3>Hydro jetting</h3>
+<p>High-pressure water scours the pipe and removes finer roots and buildup more completely than a cable. It's useful after rodding on structurally sound lines.</p>
+<h3>Root-control treatments</h3>
+<p>Foaming root-control products can slow regrowth after rodding. Use only products approved for sewer use, and follow local rules [VERIFY: local regulations on chemical root control; avoid recommending specific chemicals without confirmation].</p>
+<h3>Spot repair or sectional liner</h3>
+<p>If roots enter at one or two joints, replacing or lining just those sections can solve the problem for good at a moderate cost.</p>
+<h3>Full lining or replacement</h3>
+<p>If roots are entering at many joints, <a href="/trenchless-sewer-repair/">trenchless lining</a> or <a href="/sewer-line-repair/">replacement</a> removes the joints and ends the cycle permanently.</p>
+
+<h2>Rodding Forever vs. Fixing the Pipe</h2>
+<p>Many homeowners rod every year for a decade. That can make sense when roots are light and the pipe is sound. To decide, compare the yearly cost of rodding (plus the risk of a backup between visits) with the one-time cost of a repair or liner. Cost details: <a href="/guides/sewer-rodding-cost/">rodding cost</a> and <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost</a>. If roots are cracking the pipe, waiting only makes the eventual repair bigger.</p>
+
+<h2>Can I Make the Village Remove the Parkway Tree?</h2>
+<p>Parkway trees are usually village property, and villages generally don't remove healthy trees because of sewer roots [VERIFY: each village's policy]. The practical fix is sealing the pipe, which protects both your sewer and the tree. If excavation near a parkway tree is needed, the village forestry department may need to be involved [VERIFY].</p>
+
+<h2>Preventing Roots From Coming Back</h2>
+<ul>
+<li>Seal or replace leaking joints. That's the only permanent solution.</li>
+<li>Rod on a schedule if you're not ready to repair yet.</li>
+<li>Avoid planting water-loving trees near the sewer route.</li>
+<li>Keep wipes and grease out of the line, so roots have less to catch on.</li>
+</ul>
+"""
+
+ROOTS_FAQS = [
+    ("How do I know if tree roots are in my sewer line?",
+     "<p>Recurring backups, slow drains everywhere, gurgling, and roots on the rodding cutter are strong signs. A sewer camera inspection confirms it and shows exactly where roots are entering.</p>"),
+    ("Will roots come back after rodding?",
+     "<p>Almost always, yes, because rodding cuts roots but doesn't seal the joints they came through. Regrowth can take months to a couple of years.</p>"),
+    ("Can roots break a sewer pipe?",
+     "<p>Yes. Roots enter through small gaps, then thicken and can widen joints, crack pipe and eventually cause sections to break or collapse.</p>"),
+    ("Is root damage covered by homeowners insurance?",
+     "<p>Generally no. Root intrusion is usually treated as maintenance or gradual damage. Service line endorsements may cover some repairs. Check your policy.</p>"),
+    ("What's the permanent fix for roots in a sewer line?",
+     "<p>Sealing or replacing the joints roots use to get in, with a liner, spot repair or full replacement. A camera inspection shows which fits your line.</p>"),
+]
+
+# ===========================================================================
+# SEWER RODDING COST
+# ===========================================================================
+RODDING_COST = """
+<p>Sewer rodding cost depends on how the contractor gets into the line, how long and blocked the line is, whether roots are involved, and whether you need service after hours. A routine main line rodding through an accessible cleanout is the simplest and least expensive case. Pulling a toilet, working through a roof vent, heavy roots, or an emergency call all add to the price. Here's what to expect and when rodding stops being the most economical answer.</p>
+
+<h2>Sewer Rodding Cost at a Glance</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Service</th><th>Typical range</th></tr></thead>
+<tbody>
+<tr><td>Main sewer line rodding (accessible cleanout, business hours)</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Main line rodding through toilet or roof vent</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Kitchen, tub or sink drain rodding</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>After-hours / weekend / holiday</td><td>[VERIFY: premium or range]</td></tr>
+<tr><td>Hydro jetting</td><td>[VERIFY: $ range]</td></tr>
+<tr><td>Camera inspection added after rodding</td><td>[VERIFY: $ range]</td></tr>
+</tbody></table></div>
+
+<h2>What Affects Sewer Rodding Cost</h2>
+<h3>Access</h3>
+<p>A clean, accessible cleanout near where the line leaves the house is the fastest setup. If the cleanout is buried, seized or missing, the tech may need to pull a toilet or go through the roof, which takes more time.</p>
+<h3>Type and severity of the clog</h3>
+<p>Grease and paper clear quickly. Heavy root masses take more passes and may need several blade sizes.</p>
+<h3>Line length</h3>
+<p>Longer laterals, common on deep lots, mean more cable and more time.</p>
+<h3>Time of day</h3>
+<p>Emergency calls at night, on weekends or during storms may carry a premium [VERIFY: network contractor policy].</p>
+<h3>Add-ons</h3>
+<p>A camera inspection, root treatment or hydro jetting adds cost but often saves money by showing whether the problem will just come back.</p>
+
+{{IMG:sewer-rodding-cost-cleanout|Sewer rodding through a basement cleanout in a Forest Park, IL home|Close-up of a rodding cable entering an open basement cleanout fitting}}
+
+<h2>What a Rodding Visit Should Include</h2>
+<ul>
+<li>Clearing the main line to the village main (not just past the clog)</li>
+<li>Testing flow afterward</li>
+<li>Telling you what came back on the cutter: roots, grease, paper or debris</li>
+<li>A recommendation on whether a camera inspection is warranted</li>
+<li>A clear price before work starts</li>
+</ul>
+
+<h2>Watch Out for Bait Pricing</h2>
+<p>A very low advertised rodding price can come with surprise charges for "heavy roots," "difficult access" or required add-ons. Ask for the total expected price, what might change it, and whether there's a guarantee period if the line clogs again soon after [VERIFY: whether network contractors offer a rodding guarantee].</p>
+
+<h2>When Rodding Stops Making Financial Sense</h2>
+<p>Rodding is the right answer for a first-time clog, or for light roots in a sound pipe. It stops being the economical choice when:</p>
+<ul>
+<li>You're rodding more than once a year</li>
+<li>Each backup causes cleanup costs or damage to finished space</li>
+<li>The camera shows cracked, offset or broken pipe, not just roots</li>
+<li>Roots return faster each time</li>
+</ul>
+<p>Add up a few years of rodding, plus the cost and stress of backups between visits, and compare it with a one-time spot repair or liner. See <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost</a> and <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</p>
+
+<h2>Maintenance Rodding</h2>
+<p>If you know you have roots and aren't ready to repair, scheduled rodding before the line fully blocks, typically every 12 to 18 months, is cheaper and far less stressful than an emergency call. Some contractors offer maintenance pricing [VERIFY].</p>
+"""
+
+RODDING_COST_FAQS = [
+    ("How much does sewer rodding cost?",
+     "<p>It depends on access, the clog, line length and timing [VERIFY: typical local range]. You should get a price before work starts. Call {{CALL}}.</p>"),
+    ("Why is rodding more expensive without a cleanout?",
+     "<p>Going through a toilet or roof vent takes more time and setup, and carries more risk. Installing an accessible cleanout can lower future rodding costs.</p>"),
+    ("Is hydro jetting better than rodding?",
+     "<p>Jetting cleans the pipe more thoroughly, especially for grease and fine roots, but it costs more and isn't right for badly damaged clay pipe. Rodding is the standard first step.</p>"),
+    ("How often should I rod my sewer line?",
+     "<p>If you've had root backups, every 12 to 18 months is common for maintenance. If you need it more often, it's time to look at a repair.</p>"),
+    ("Does rodding include a camera inspection?",
+     "<p>Not usually. It's typically a separate service. It's worth adding if the clog is recurring or roots came back on the cutter.</p>"),
+]
+
+# ===========================================================================
+# CLAY SEWER PIPE REPLACEMENT
+# ===========================================================================
+CLAY = """
+<p>Clay sewer pipe replacement is one of the most common sewer projects in older west suburb homes, because most houses built before about the 1960s here were connected to the main with vitrified clay tile pipe. The clay itself can last a century or more. What fails are the joints between its short sections, which let roots in, shift out of line and leak. Your options range from a spot repair of one joint to lining or replacing the whole run.</p>
+
+<h2>Why So Many West Suburb Homes Have Clay Sewer Pipe</h2>
+<p>Vitrified clay was the standard material for residential sewer laterals for most of the 20th century. It resists corrosion and household chemicals, and it was widely available. When Oak Park, Berwyn, Forest Park and River Forest were building out, mostly between the 1890s and 1930s [VERIFY: housing age references], clay tile was the default. Plastic (PVC) pipe became common for residential sewers much later [VERIFY: approximate era PVC became standard locally]. So unless your line has already been replaced, it's probably clay outside the house and cast iron inside.</p>
+
+<h2>How Clay Sewer Pipe Fails</h2>
+<ul>
+<li><strong>Joint failure:</strong> older clay joints were sealed with mortar or packing that deteriorates over time, opening gaps.</li>
+<li><strong>Root intrusion</strong> through those gaps, the most common problem. See <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</li>
+<li><strong>Offset joints:</strong> sections shift as soil settles, freezes and thaws.</li>
+<li><strong>Cracks and breaks</strong> from roots, ground movement or surface loads.</li>
+<li><strong>Sags (bellies)</strong> where the bedding under the pipe settles.</li>
+<li><strong>Collapse</strong> in the worst cases.</li>
+</ul>
+
+{{IMG:clay-sewer-pipe-replacement-old-tile|Old clay tile sewer pipe removed during sewer replacement in Berwyn, IL|Sections of old cracked clay tile sewer pipe lying beside a trench, with new PVC pipe in the trench}}
+
+<h2>Signs Your Clay Sewer Line Needs Attention</h2>
+<ul>
+<li>Recurring clogs that need rodding</li>
+<li>Slow drains throughout the house</li>
+<li>Basement floor drain backups in dry weather</li>
+<li>Sewer odor in the yard or basement</li>
+<li>Sunken or soggy spots over the sewer route</li>
+</ul>
+<p>A <a href="/sewer-camera-inspection/">sewer camera inspection</a> shows the condition of every joint, and it's essential before deciding on any repair.</p>
+
+<h2>Clay Sewer Pipe Replacement Options</h2>
+<h3>Spot repair</h3>
+<p>Replace one or a few failing sections with new pipe and proper couplings. It's best when the damage is limited and the rest of the clay line is in good shape.</p>
+<h3>Sectional (spot) liner</h3>
+<p>Seal one or two bad joints from inside the pipe, without digging. It's good for a root-infested joint under a parkway tree.</p>
+<h3>Full cured-in-place lining</h3>
+<p>Line the entire clay run, which eliminates every joint without trenching. The clay pipe must still hold its shape, and lining won't correct sags. <a href="/trenchless-sewer-repair/">More on trenchless repair</a>.</p>
+<h3>Pipe bursting</h3>
+<p>Split the old clay pipe and pull new pipe in along the same path through two pits.</p>
+<h3>Full open-cut replacement</h3>
+<p>Dig up the clay line and lay new pipe at the correct slope. It's the right choice for collapsed or badly sagging lines. Pipe material must meet local code [VERIFY: approved sewer pipe materials in each village's plumbing code].</p>
+
+<h2>Partial vs. Full Replacement</h2>
+<p>If one joint has failed and the rest look good on camera, a spot repair is reasonable. But if the video shows roots at many joints, several offsets, or cracking along the run, fixing one spot often just moves the problem to the next joint. In that case full lining or replacement is usually better value. Ask the contractor to walk you through the video joint by joint.</p>
+
+<h2>What It Costs</h2>
+<p>Cost depends on how much pipe is involved, depth, method and whether the parkway or street is opened. See our <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost guide</a> for the factors and typical ranges.</p>
+"""
+
+CLAY_FAQS = [
+    ("How long does clay sewer pipe last?",
+     "<p>The clay material can last a century or more, but joints often fail much sooner because of roots, shifting and deteriorating seals. Condition matters more than age, and a camera inspection shows it.</p>"),
+    ("Should I replace my clay sewer line before it fails?",
+     "<p>Not necessarily. If a camera shows sound pipe with tight joints, there's no reason to replace it. If it shows multiple failing joints, planning a repair before a backup is usually cheaper and less stressful.</p>"),
+    ("Can a clay sewer pipe be lined?",
+     "<p>Yes. Clay is one of the most commonly lined pipes, as long as it still holds its shape and doesn't have major sags or collapsed sections.</p>"),
+    ("What replaces clay sewer pipe?",
+     "<p>New sewer laterals are typically PVC for open-cut replacement, or HDPE for pipe bursting, depending on what local code allows [VERIFY: local code]. Lining creates a new resin pipe inside the old clay.</p>"),
+    ("Do I need a permit to replace a clay sewer line?",
+     "<p>Yes, in the towns we serve, sewer replacement requires a village permit and usually an inspection [VERIFY: confirm per village]. Your contractor should pull it.</p>"),
+]
+
+# ===========================================================================
+# GUIDES HUB
+# ===========================================================================
+_cards = "".join(
+    f'<div class="card"><h3><a href="/guides/{g["slug"]}/">{g["name"]}</a></h3><p>{g["blurb"]}</p></div>'
+    for g in C.GUIDES)
+
+HUB = f"""
+<p>These sewer repair guides answer the questions homeowners in Oak Park, Berwyn, Forest Park and River Forest ask most: what things cost, what causes the problem, and what the options are. They're written in plain language, without sales pressure. Where local facts, prices or village rules need confirming, we say so instead of guessing.</p>
+<h2>Sewer Cost Guides &amp; How-To Articles</h2>
+<div class="cards">{_cards}</div>
+<h2>Need Help Right Now?</h2>
+<p>If sewage is backing up, skip the reading: stop running water and call {{{{CALL}}}}. Then see <a href="/sewer-backup-basement/">what to do when your basement floods</a>.</p>
+"""
+
+HUB_FAQS = [
+    ("Where do your cost ranges come from?",
+     "<p>Cost ranges are based on input from licensed contractors serving these towns and are reviewed before publishing. Every house is different, so a camera inspection and written quote are the only way to get your actual price.</p>"),
+    ("Can I get a quote over the phone?",
+     "<p>You can get the price of rodding or a camera inspection over the phone. Repair and replacement prices depend on what the camera finds, so a firm quote comes after the inspection.</p>"),
+    ("Which guide should I start with?",
+     "<p>If you have recurring clogs, start with <a href=\"/guides/tree-roots-in-sewer-line/\">tree roots in sewer lines</a>. If you've been quoted a replacement, read the <a href=\"/guides/sewer-line-replacement-cost/\">sewer line replacement cost</a> guide. If storms flood your basement, see <a href=\"/guides/overhead-sewer-cost/\">overhead sewer cost</a>.</p>"),
+]
+
+
+PAGES = [
+    {
+        "path": "/guides/",
+        "kind": "hub",
+        "crumbs": [("Guides", "/guides/")],
+        "title": "Sewer Repair &amp; Cost Guides | West Suburbs Sewer Pros",
+        "meta": "Plain-language sewer guides for Oak Park &amp; west suburb homeowners: repair costs, tree roots, clay pipe &amp; overhead sewers. Call {{PHONE}}.",
+        "h1": "Sewer Repair Guides for West Suburb Homeowners",
+        "lede": "Costs, causes and options, explained plainly. Have a backup right now? Call {{CALL}}.",
+        "body": HUB, "faqs": HUB_FAQS, "faq_heading": "About Our Guides",
+    },
+    page("sewer-line-replacement-cost", "sewer-line-repair",
+         title="Sewer Line Replacement Cost in the West Suburbs",
+         meta="Sewer line replacement cost &amp; sewer line repair cost in Oak Park &amp; the west suburbs: what drives price, trenchless vs. dig. Call {{PHONE}}.",
+         h1="Sewer Line Replacement Cost: What West Suburb Homeowners Should Expect",
+         lede="What drives the price of sewer line repair and replacement, how trenchless compares, and how to read a quote.",
+         hero_img=("sewer-line-replacement-cost-oak-park", "Sewer line replacement in progress at an Oak Park, IL home",
+                   "Excavation crew replacing a sewer line in front of an older home, with new pipe ready beside the trench"),
+         body=REPLACEMENT_COST, faqs=REPLACEMENT_COST_FAQS, faq_heading="Sewer Line Replacement Cost FAQ",
+         cta_heading="Get a Real Price for Your Sewer Line"),
+    page("overhead-sewer-cost", "overhead-sewer",
+         title="Overhead Sewer Cost: Price Factors &amp; Rebates",
+         meta="Overhead sewer cost for west suburb homes: what drives the price, backflow valve comparison and village rebates. Free estimate: {{PHONE}}.",
+         h1="Overhead Sewer Cost: What Goes Into the Price",
+         lede="Price factors, backflow valve comparison, and how village rebates can offset an overhead sewer conversion.",
+         hero_img=("overhead-sewer-cost-ejector-pump", "Overhead sewer ejector pump and pit in a west suburban basement",
+                   "New sewage ejector pump being lowered into a basement pit, with discharge piping"),
+         body=OVERHEAD_COST, faqs=OVERHEAD_COST_FAQS, faq_heading="Overhead Sewer Cost FAQ",
+         cta_heading="Get an Itemized Overhead Sewer Quote"),
+    page("tree-roots-in-sewer-line", "sewer-rodding",
+         title="Tree Roots in Sewer Line: Signs, Fixes &amp; Prevention",
+         meta="Tree roots in your sewer line? Warning signs, why roots keep coming back, and permanent fixes for older west suburb homes. Call {{PHONE}}.",
+         h1="Tree Roots in Your Sewer Line: Signs, Fixes and Prevention",
+         lede="Why roots keep coming back, and how to stop the yearly rodding cycle for good.",
+         hero_img=("tree-roots-sewer-line-parkway-tree", "Mature parkway tree above a sewer line in Oak Park, IL",
+                   "Large parkway elm or maple in front of an older home, with the sewer route marked on the grass"),
+         body=ROOTS, faqs=ROOTS_FAQS, faq_heading="Tree Roots in Sewer Line FAQ",
+         cta_heading="Roots Back Again? Find a Permanent Fix"),
+    page("sewer-rodding-cost", "sewer-rodding",
+         title="Sewer Rodding Cost: What to Expect in the West Suburbs",
+         meta="Sewer rodding cost in Oak Park &amp; the west suburbs: price factors, what's included, and when rodding stops making sense. Call {{PHONE}}.",
+         h1="Sewer Rodding Cost: What to Expect",
+         lede="What changes the price of a rodding visit, what should be included, and when it's time to fix the pipe instead.",
+         hero_img=("sewer-rodding-cost-technician", "Sewer rodding technician at work in a Berwyn, IL basement",
+                   "Technician operating a drum-style sewer rodding machine in an unfinished basement"),
+         body=RODDING_COST, faqs=RODDING_COST_FAQS, faq_heading="Sewer Rodding Cost FAQ",
+         cta_heading="Get a Rodding Price Before Anyone Comes Out"),
+    page("clay-sewer-pipe-replacement", "sewer-line-repair",
+         title="Clay Sewer Pipe Replacement: Options &amp; What to Expect",
+         meta="Clay sewer pipe replacement for older west suburb homes: how clay fails, spot repair vs. lining vs. replacement. Free quote: {{PHONE}}.",
+         h1="Clay Sewer Pipe Replacement: Your Options",
+         lede="Why so many older homes still drain through clay tile, how it fails, and how to choose between repair, lining and replacement.",
+         hero_img=("clay-sewer-pipe-replacement-trench", "Clay sewer pipe replacement trench at a River Forest, IL home",
+                   "Trench showing old clay tile sewer pipe sections being replaced with new pipe"),
+         body=CLAY, faqs=CLAY_FAQS, faq_heading="Clay Sewer Pipe FAQ",
+         cta_heading="Find Out What Shape Your Clay Line Is In"),
+]
