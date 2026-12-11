@@ -39,7 +39,8 @@ yellow highlight so it can't be missed on the page).
 ## Before launch
 
 1. In `config.py` set `PHONE_DISPLAY`, `PHONE_TEL`, `EMAIL`, `BUSINESS_HOURS`.
-2. Work through `PLACEHOLDERS.md`: confirm or rewrite every `[VERIFY]` item and add real photos.
+2. Work through `PLACEHOLDERS.md`. Real photos go in `assets/images/<name>.webp` (1200x800); the build copies them
+   to `public/images/` and uses them instead of the SVG placeholders. Social image: `assets/images/og-default.jpg` (1200x630).
    Search the rendered site for `VERIFY` before going live. There should be none left.
 3. `python build.py`
 4. **Activate the form:** the form posts to FormSubmit (`https://formsubmit.co/<EMAIL>`).

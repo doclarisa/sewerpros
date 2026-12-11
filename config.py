@@ -19,9 +19,9 @@ BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # to /thank-you/. The first submission triggers a one-time activation email.
 FORM_ACTION = "https://formsubmit.co/" + EMAIL
 
-# Placeholder images are generated as .svg. When you drop in real photos,
-# save them as /public/images/<same-name>.webp and set IMG_EXT = "webp".
-IMG_EXT = "svg"
+# Real photos live in assets/images/<name>.webp (1200x800). Any image without
+# a photo there gets a generated SVG placeholder. Social share image:
+# assets/images/og-default.jpg (1200x630); until it exists, this SVG is used.
 OG_IMAGE = "/images/og-default.svg"
 
 TAGLINE = "Serving Oak Park & the West Suburbs"

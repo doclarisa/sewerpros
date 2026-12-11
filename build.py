@@ -23,6 +23,7 @@ import config as C  # noqa: E402
 from content import home, services, towns, guides, utility, drafts  # noqa: E402
 
 OUT = os.path.join(ROOT, "public")
+PHOTOS = os.path.join(ROOT, "assets", "images")   # real photos: <stem>.webp
 DRAFTS_OUT = os.path.join(ROOT, "drafts")
 
 VERIFY_RE = re.compile(r"\[VERIFY:\s*(.+?)\]")
@@ -51,7 +52,8 @@ def figure(stem, alt, label, eager=False):
     if CURRENT["path"] not in rec["pages"]:
         rec["pages"].append(CURRENT["path"])
     loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<figure class="fig"><img src="/images/{stem}.{C.IMG_EXT}" alt="{esc(alt)}" '
+    ext = "webp" if os.path.isfile(os.path.join(PHOTOS, f"{stem}.webp")) else "svg"
+    return (f'<figure class="fig"><img src="/images/{stem}.{ext}" alt="{esc(alt)}" '
             f'width="1200" height="800" {loading} decoding="async"></figure>')
 
 
@@ -267,7 +269,7 @@ def schema(page):
                   "description": plain(page["meta"]), "mainEntityOfPage": url,
                   "datePublished": C.PUBLISHED, "dateModified": C.PUBLISHED,
                   "author": {"@id": C.DOMAIN + "/#org"}, "publisher": {"@id": C.DOMAIN + "/#org"},
-                  "image": C.DOMAIN + f"/images/{page['hero_img'][0]}.{C.IMG_EXT}" if page.get("hero_img") else None})
+                  "image": C.DOMAIN + f"/images/{page['hero_img'][0]}.webp" if page.get("hero_img") and os.path.isfile(os.path.join(PHOTOS, page['hero_img'][0] + ".webp")) else None})
         if g[-1]["image"] is None:
             del g[-1]["image"]
     if page.get("faqs"):
@@ -374,7 +376,7 @@ def render(page, draft=False):
         draft_banner = ('<div class="draft-banner">DRAFT &ndash; phase 2 template. Not published. '
                         'Write the unique sections, then move this town into TOWNS in config.py.</div>')
 
-    og_img = C.DOMAIN + C.OG_IMAGE
+    og_img = C.DOMAIN + ("/images/og-default.jpg" if os.path.isfile(os.path.join(PHOTOS, "og-default.jpg")) else C.OG_IMAGE)
     word_count = words(body) + sum(words(q) + words(a) for q, a in page.get("faqs", []))
     page["_words"] = word_count
 
@@ -471,7 +473,13 @@ def main():
     IMAGES.setdefault("og-default", {"label": "Social share image 1200x630: West Suburbs Sewer Pros logo + phone on navy",
                                      "alt": "", "pages": ["(Open Graph image, all pages)"]})
     os.makedirs(os.path.join(DRAFTS_OUT, "images"), exist_ok=True)
+    if os.path.isdir(PHOTOS):
+        for fn in os.listdir(PHOTOS):
+            if fn.lower().endswith((".webp", ".jpg", ".png")):
+                shutil.copy2(os.path.join(PHOTOS, fn), os.path.join(OUT, "images", fn))
     for stem, rec in IMAGES.items():
+        if os.path.isfile(os.path.join(PHOTOS, f"{stem}.webp")) or (stem == "og-default" and os.path.isfile(os.path.join(PHOTOS, "og-default.jpg"))):
+            continue
         draft_only = all(p.startswith("drafts:") for p in rec["pages"])
         base = DRAFTS_OUT if draft_only else OUT
         with open(os.path.join(base, "images", f"{stem}.svg"), "w", encoding="utf-8") as fh:
@@ -547,12 +555,15 @@ def write_placeholders(pages, draft_pages):
             total += len(found)
     out.insert(out.index("## 2. [VERIFY] items, by page") + 1, f"\n{total} items on live pages.\n")
     out += ["## 3. [REPLACE IMAGE] items", "",
-            "Each is a generated SVG placeholder in `public/images/`. Save the real photo as "
-            "`public/images/<file>.webp` (about 1200x800, under 120 KB), then set `IMG_EXT = \"webp\"` in config.py. "
+            "Each still shows a generated SVG placeholder. Save the real photo as "
+            "`assets/images/<file>.webp` (1200x800, under about 150 KB) and rebuild; the build uses it automatically. "
+            "The social share image goes in as `assets/images/og-default.jpg` (1200x630). "
             "Use photos you own or have licensed.", "",
             "| File | What the photo should show | Alt text (already set) | Used on |",
             "|---|---|---|---|"]
     for stem, rec in IMAGES.items():
+        if os.path.isfile(os.path.join(PHOTOS, f"{stem}.webp")) or (stem == "og-default" and os.path.isfile(os.path.join(PHOTOS, "og-default.jpg"))):
+            continue
         out.append(f"| `{stem}.webp` | {rec['label']} | {rec['alt']} | {', '.join(rec['pages'])} |")
     out += ["", "## 4. Phase 2 drafts (`/drafts/`, unpublished)", "",
             "Each draft has [WRITE] and [VERIFY] sections to replace with real local detail before "
