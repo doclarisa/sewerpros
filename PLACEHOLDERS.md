@@ -20,8 +20,6 @@ Each still shows a generated SVG placeholder. Save the real photo as `assets/ima
 
 | File | What the photo should show | Alt text (already set) | Used on |
 |---|---|---|---|
-| `sewer-backup-basement-floor-drain-berwyn.webp` | Basement floor drain with standing water around it in an older brick bungalow basement | Sewer backup in a basement floor drain in a Berwyn, IL brick bungalow | /sewer-backup-basement/ |
-| `sewer-line-replacement-cost-trench.webp` | Narrow trench across a front lawn with new PVC sewer pipe, shoring and a small excavator | Sewer line replacement trench in a west suburban front yard near Oak Park, IL | /guides/sewer-line-replacement-cost/ |
 | `sewer-repair-elmhurst-il-hero.webp` | Elmhurst residential street with a sewer contractor at work | Sewer repair crew at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
 | `sewer-repair-elmhurst-il.webp` | Typical Elmhurst house style with parkway trees and a sewer contractor at work | Sewer repair at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
 | `sewer-repair-villa-park-il-hero.webp` | Villa Park residential street with a sewer contractor at work | Sewer repair crew at a home in Villa Park, IL | drafts:/villa-park-il/ |
