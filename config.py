@@ -11,13 +11,21 @@ BRAND = "West Suburbs Sewer Pros"
 # --- PLACEHOLDERS: replace before launch -----------------------------------
 PHONE_DISPLAY = "(773) 946-5858"   # e.g. "(708) 555-0123"
 PHONE_TEL = "+17739465858"                  # e.g. "+17085550123" (used in tel: links + schema)
-EMAIL = "postcardbaboon@gmail.com"                           # lead inbox, e.g. "leads@westsuburbssewerpros.com"
+EMAIL = ""   # FormSubmit inbox. Not needed once FORMSUBMIT_ID is set; kept blank so it stays out of this public repo.
 BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # ----------------------------------------------------------------------------
 
 # Form handler. FormSubmit.co emails each submission to EMAIL and redirects
-# to /thank-you/. The first submission triggers a one-time activation email.
-FORM_ACTION = "https://formsubmit.co/" + EMAIL
+# to /thank-you/. FORMSUBMIT_ID is the random alias from FormSubmit's
+# activation email; it replaces the email address in the form's action so the
+# inbox address never appears in the page source.
+FORMSUBMIT_ID = "cdf28a92423ca6f725daae43336c209e"
+FORM_ACTION = "https://formsubmit.co/" + (FORMSUBMIT_ID or EMAIL)
+
+# Email shown publicly (privacy page + schema). Leave "" to keep the inbox
+# private; set it to a business address (e.g. info@westsuburbssewerpros.com)
+# once you have one.
+PUBLIC_EMAIL = ""
 
 # Real photos live in assets/images/<name>.webp (1200x800). Any image without
 # a photo there gets a generated SVG placeholder. Social share image:
