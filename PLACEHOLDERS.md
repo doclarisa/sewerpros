@@ -36,7 +36,6 @@ Each still shows a generated SVG placeholder. Save the real photo as `assets/ima
 | `sewer-repair-brookfield-il.webp` | Typical Brookfield house style with parkway trees and a sewer contractor at work | Sewer repair at a home in Brookfield, IL | drafts:/brookfield-il/ |
 | `sewer-repair-la-grange-il-hero.webp` | La Grange residential street with a sewer contractor at work | Sewer repair crew at a home in La Grange, IL | drafts:/la-grange-il/ |
 | `sewer-repair-la-grange-il.webp` | Typical La Grange house style with parkway trees and a sewer contractor at work | Sewer repair at a home in La Grange, IL | drafts:/la-grange-il/ |
-| `og-default.webp` | Social share image 1200x630: West Suburbs Sewer Pros logo + phone on navy |  | (Open Graph image, all pages) |
 
 ## 4. Phase 2 drafts (`/drafts/`, unpublished)
 
