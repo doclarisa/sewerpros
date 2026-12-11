@@ -131,7 +131,7 @@ def footer():
         <p class="flogo">West Suburbs <span>Sewer Pros</span></p>
         <p>{C.TAGLINE}</p>
         <p><a class="btn btn-call" href="tel:{C.PHONE_TEL}">{PHONE_ICON} {C.PHONE_DISPLAY}</a></p>
-        <p>Hours: {tokens(C.BUSINESS_HOURS)}</p>
+        <p>Phones answered {tokens(C.BUSINESS_HOURS)}. After hours, leave a message or send the form and we'll call first thing.</p>
       </div>
       <div><h2 class="fh">Services</h2><ul>{svc}</ul></div>
       <div><h2 class="fh">Areas We Serve</h2><ul>{twn}</ul></div>

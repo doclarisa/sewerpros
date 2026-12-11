@@ -72,15 +72,15 @@ REPAIR_BODY = """
 <h2>Sewer Line Replacement: What to Expect</h2>
 <ol class="steps">
 <li><strong>Camera inspection and locate.</strong> The contractor records the line, measures where the problems are, and marks the route and depth with a locator.</li>
-<li><strong>Quote and permit.</strong> You get a written price. The contractor applies for the village sewer permit and, if the parkway or street is involved, a right-of-way permit [VERIFY: local permit names and timing].</li>
+<li><strong>Quote and permit.</strong> You get a written price. The plumber pulls a village plumbing permit, plus a right-of-way permit if the dig reaches the parkway or street. Permits often take a few days to a couple of weeks, depending on the village.</li>
 <li><strong>Utility marking.</strong> Before digging, JULIE (Illinois 811) marks the buried gas, electric and communication lines. This is required by law and is free.</li>
-<li><strong>Excavation and pipe work.</strong> Old pipe comes out and new pipe goes in at the correct slope, with a cleanout so future maintenance is easier. Pipe material must meet the local plumbing code [VERIFY: approved sewer pipe material in each village].</li>
+<li><strong>Excavation and pipe work.</strong> Old pipe comes out and new pipe goes in at the correct slope, with a cleanout so future maintenance is easier. New sewer lines are usually PVC or cast iron, laid to the Illinois Plumbing Code. Your contractor will use whatever your village approves.</li>
 <li><strong>Inspection.</strong> Many villages require the work to be inspected before the trench is backfilled.</li>
 <li><strong>Backfill and restoration.</strong> The trench is filled and compacted. Ask in advance who restores the lawn, walk, parkway and any street patch, and when.</li>
 </ol>
 
 <h2>Repairs Under the Parkway and Street</h2>
-<p>In most of these towns, the homeowner owns the lateral all the way to the main, and the main is often under the street. Repairs there take extra permits, traffic control and street restoration, which adds cost and time. Parkway trees usually belong to the village, and digging near them may need village forestry approval [VERIFY: parkway tree protection rules for each village]. Trenchless methods are often chosen to avoid both problems.</p>
+<p>In most of these towns, the homeowner owns the lateral all the way to the main, and the main is often under the street. Repairs there take extra permits, traffic control and street restoration, which adds cost and time. River Forest helps pay for structural repairs under the street through its Sewer Lateral Repair Reimbursement Program. Parkway trees belong to the village, and villages protect them during digging: Oak Park requires tree protection during construction, and River Forest coordinates parkway work through Public Works. Trenchless methods are often chosen to avoid both problems.</p>
 
 <h2>What Does Sewer Line Repair Cost?</h2>
 <p>A spot repair, a full replacement and a liner can differ by thousands of dollars on the same house. The main factors are the length and depth of the line, whether the street or parkway is involved, the repair method, access to the cleanout, and village permit and restoration fees. We cover typical local ranges in our <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost guide</a>, and the fair way to get a real price is a camera inspection and a written quote.</p>
@@ -89,7 +89,7 @@ REPAIR_BODY = """
 <ul>
 <li>Ask for a copy of the camera video and a marked-up explanation of what it shows.</li>
 <li>Get the scope in writing: method, length, pipe material, permit, restoration and warranty.</li>
-<li>Confirm license and insurance [VERIFY: which Illinois/village licenses apply to sewer contractors: Illinois plumbing license, village contractor registration, etc.].</li>
+<li>Confirm license and insurance. Sewer work in Illinois must be done by a plumber licensed by the Illinois Department of Public Health. Plumbing contractors must also register with the state every year. Some villages, like Berwyn and River Forest, add their own contractor registration.</li>
 <li>Ask who pulls the permit. It should be the contractor, not you.</li>
 <li>If you're told you need a full replacement, ask whether a spot repair or lining was considered and why it was ruled out.</li>
 </ul>
@@ -101,7 +101,7 @@ REPAIR_FAQS = [
     ("Does homeowners insurance cover sewer line repair?",
      "<p>Standard policies usually don't cover the pipe itself, because it's considered wear and tear, or damage from roots. Some insurers offer a service line endorsement that does. Sewer backup endorsements cover damage inside your home, not the pipe repair. Ask your agent which you have.</p>"),
     ("Who is responsible for the sewer line: me or the village?",
-     "<p>Typically the homeowner owns and maintains the lateral from the house to the public main, including any part under the parkway or street. The village maintains the main [VERIFY: confirm for each village]. A camera inspection with a locator shows whether the problem is in your lateral or the main.</p>"),
+     "<p>In these towns, the homeowner generally owns and maintains the sewer lateral all the way to the village main, which is often under the middle of the street. The village maintains the main itself. River Forest helps pay for some repairs under the street (see the <a href=\"/river-forest-il/\">River Forest page</a>). A camera inspection with a locator shows whether the problem is in your lateral or the main.</p>"),
     ("How long does sewer line replacement take?",
      "<p>A typical residential replacement is often finished in one to three days of work once the permit is issued. Street openings, deep lines, and waiting for a village inspection can add days. Spot repairs are often one day.</p>"),
     ("Can a sewer line be repaired without digging up my yard?",
@@ -109,7 +109,7 @@ REPAIR_FAQS = [
     ("Will my water be shut off during the repair?",
      "<p>Your water supply stays on, but you can't use drains while the sewer is disconnected, usually for part of a day or more. The contractor should tell you when you can and can't use water.</p>"),
     ("Do I need a permit for sewer line repair?",
-     "<p>Yes, in most cases. Sewer repair and replacement usually require a village permit, and work in the parkway or street usually needs a right-of-way permit too. Your contractor should pull it [VERIFY: confirm with each village building department].</p>"),
+     "<p>Yes, in most cases. Sewer repair and replacement usually require a village permit, and work in the parkway or street usually needs a right-of-way permit too. Your contractor should pull it. Rules vary by village. See the <a href=\"/oak-park-il/\">Oak Park</a>, <a href=\"/berwyn-il/\">Berwyn</a>, <a href=\"/forest-park-il/\">Forest Park</a> and <a href=\"/river-forest-il/\">River Forest</a> pages.</p>"),
 ]
 
 # ===========================================================================
@@ -148,7 +148,7 @@ RODDING_BODY = """
 <p>Rodding cuts a path through the clog and is the standard first step for root blockages. Hydro jetting uses high-pressure water to scour the whole inside of the pipe, removing grease, sludge and fine roots more completely. Jetting can work well after rodding on lines with heavy grease or scale. It isn't always recommended for fragile clay pipe with badly broken sections, which is one more reason to put a camera in first on an old line.</p>
 
 <h2>Why Roots Keep Coming Back</h2>
-<p>Rodding cuts roots off at the pipe wall, but it doesn't seal the joint they came through. The root keeps growing, and within months to a couple of years the clog can return. That's why many homeowners in Oak Park and River Forest, where parkway trees are big and old, end up on a yearly rodding schedule. Some contractors offer root-control treatments that slow regrowth [VERIFY: local availability and village rules on root-control chemicals]. The permanent fix is sealing or replacing the damaged section. See <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</p>
+<p>Rodding cuts roots off at the pipe wall, but it doesn't seal the joint they came through. The root keeps growing, and within months to a couple of years the clog can return. That's why many homeowners in Oak Park and River Forest, where parkway trees are big and old, end up on a yearly rodding schedule. Some contractors offer a foaming root treatment after rodding to slow regrowth. Ask whether it's allowed in your village and safe for your pipe. The permanent fix is sealing or replacing the damaged section. See <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</p>
 
 <h2>How Often Should You Rod Your Sewer?</h2>
 <p>If you've had a root backup before, rodding every 12 to 18 months, before the line fully blocks, is a common maintenance approach. It costs less than an emergency call and saves the cleanup. If you're rodding more than once a year, it's usually time to compare that ongoing cost with a <a href="/sewer-line-repair/">sewer line repair</a> or <a href="/trenchless-sewer-repair/">trenchless lining</a>.</p>
@@ -189,7 +189,7 @@ RODDING_FAQS = [
     ("Is sewer rodding covered by insurance?",
      "<p>Routine rodding is usually treated as maintenance and isn't covered. Damage from a sewer backup inside your home may be covered if you have a sewer/water backup endorsement. Check your policy.</p>"),
     ("Do I need a permit for sewer rodding?",
-     "<p>Generally no. Rodding and camera inspections are maintenance and usually don't require a village permit. Repairs and replacements usually do [VERIFY: confirm with each village].</p>"),
+     "<p>Generally no. Rodding and camera inspections are maintenance and usually don't require a village permit. Repairs and replacements do. Rules vary by village. See the <a href=\"/oak-park-il/\">Oak Park</a>, <a href=\"/berwyn-il/\">Berwyn</a>, <a href=\"/forest-park-il/\">Forest Park</a> and <a href=\"/river-forest-il/\">River Forest</a> pages.</p>"),
 ]
 
 # ===========================================================================
@@ -218,7 +218,7 @@ CAMERA_BODY = """
 <h3>Why it's worth it</h3>
 <p>A scope costs a small fraction of what a sewer replacement can, and it's one of the few big-ticket defects you can find before you own it. If the line is in good shape, you have peace of mind. If it isn't, you have video evidence to use in negotiation.</p>
 <h3>When to schedule it</h3>
-<p>Book it as soon as your offer is accepted, so results come back within your inspection or attorney review period [VERIFY: typical inspection/attorney review period in Cook County residential contracts]. Ask the seller's agent to make sure the basement cleanout is accessible.</p>
+<p>Book it as soon as your offer is accepted. In most Chicago-area home sales, the contract gives the buyer about 5 business days for inspections, so the sewer scope needs to happen right away. Ask the seller's agent to make sure the basement cleanout is accessible.</p>
 <h3>What to ask for</h3>
 <ul>
 <li>A copy of the full video, not just a summary</li>
@@ -260,13 +260,13 @@ CAMERA_BODY = """
 
 CAMERA_FAQS = [
     ("How much does a sewer camera inspection cost?",
-     "<p>Prices vary with access and whether the line must be rodded first [VERIFY: local price range for a sewer scope inspection]. The quote is free. Call {{CALL}} and you'll get the price before anyone comes out.</p>"),
+     "<p>A sewer camera inspection usually costs about $250 to $500 when it's booked on its own, and less when it's added to a rodding visit. The price depends on access and whether the line must be rodded first. The quote is free. Call {{CALL}} and you'll get the price before anyone comes out.</p>"),
     ("Does a regular home inspection include the sewer line?",
      "<p>Usually not. Most standard home inspections look at visible plumbing only. A sewer scope is a separate inspection you have to request, and it's strongly recommended for older homes.</p>"),
     ("How long does a sewer scope inspection take?",
      "<p>Typically about 30 minutes to an hour on site, longer if the line needs to be cleared first. You can usually watch and get the video the same day.</p>"),
     ("Can the camera tell me who is responsible for the problem?",
-     "<p>The camera and locator show where the problem is: in your lateral, at the connection, or in the public main. Generally the homeowner is responsible for the lateral and the village for the main [VERIFY: confirm the boundary for each village]. That documentation is what you'd bring to the village.</p>"),
+     "<p>The camera and locator show where the problem is: in your lateral, at the connection, or in the public main. In these towns, the homeowner generally owns the lateral all the way to the village main, which is often under the middle of the street, and the village maintains the main. That documentation is what you'd bring to the village.</p>"),
     ("Should I get a sewer scope on a newer house?",
      "<p>It's most important on older homes with clay or cast iron, but newer homes can have construction debris, bellies or root problems too. If the house is surrounded by large trees or has a history of backups, it's worth it.</p>"),
     ("What if the camera can't get through?",
@@ -274,7 +274,7 @@ CAMERA_FAQS = [
     ("Can I get a copy of the sewer camera video?",
      "<p>You should. Ask for the full recording with distances on screen. It's useful for comparing quotes, for a home purchase negotiation, and for future maintenance.</p>"),
     ("Do I need a permit for a camera inspection?",
-     "<p>No. Camera inspections don't require a permit in the towns we serve [VERIFY: confirm with each village]. Only repairs and replacements do.</p>"),
+     "<p>No. Camera inspections don't require a permit in the towns we serve. Only repairs and replacements do.</p>"),
 ]
 
 # ===========================================================================
@@ -287,7 +287,7 @@ OVERHEAD_BODY = """
 <p>In a typical older home, the main sewer leaves through the basement floor or low on the foundation wall, and the basement floor drain connects directly to it. When heavy rain fills the street sewer, water rises back up the lateral and comes out of the lowest opening, which is usually the floor drain.</p>
 <p>An overhead sewer changes that:</p>
 <ol class="steps">
-<li><strong>The main line is raised.</strong> The house's sewer pipe is re-routed to leave the house higher, often near the basement ceiling or just under grade [VERIFY: typical exit height required by local code].</li>
+<li><strong>The main line is raised.</strong> The house's sewer pipe is re-routed to leave the house higher up the basement wall.</li>
 <li><strong>Upstairs fixtures drain by gravity</strong> into that raised line, as they always have.</li>
 <li><strong>Basement fixtures drain into an ejector pit</strong>: the floor drain, laundry, basement toilet or shower.</li>
 <li><strong>An ejector pump</strong> pushes that water up and into the overhead line.</li>
@@ -305,10 +305,10 @@ OVERHEAD_BODY = """
 <li>A high-water alarm</li>
 <li>A dedicated electrical circuit</li>
 </ul>
-<p><strong>About power outages:</strong> if the power goes out, the ejector pump stops. Upstairs fixtures still drain, but don't use basement fixtures until power is back. Street sewage still can't get in. Some homeowners add a generator connection or battery backup for the pit [VERIFY: whether contractors in our network offer battery backup for ejector pumps].</p>
+<p><strong>About power outages:</strong> if the power goes out, the ejector pump stops. Upstairs fixtures still drain, but don't use basement fixtures until power is back. Street sewage still can't get in. Ask the contractor about a battery or water-powered backup pump, so the system keeps working during a power outage.</p>
 
 <h2>What an Overhead Sewer Conversion Involves</h2>
-<p>An overhead sewer conversion is a real construction project, usually several days [VERIFY: typical duration], and it requires a permit and inspection. A typical job:</p>
+<p>An overhead sewer conversion is a real construction project. Most take 2 to 5 days, plus inspection scheduling, and they require a permit and inspection. A typical job:</p>
 <ul>
 <li>Camera inspection of the existing line to the main</li>
 <li>Permit application to the village</li>
@@ -328,9 +328,9 @@ OVERHEAD_BODY = """
 <tr><td>Protection level</td><td>Highest</td><td>Good when maintained</td><td>Limited; can fail under pressure</td></tr>
 <tr><td>Weak spots</td><td>Needs power for basement fixtures</td><td>Debris can keep it from sealing; needs regular checks</td><td>Water can come up other low fixtures</td></tr>
 <tr><td>Cost</td><td>Highest</td><td>Moderate</td><td>Lowest</td></tr>
-<tr><td>Rebate eligible?</td><td colspan="3">Depends on the village [VERIFY: which systems each village's program covers]</td></tr>
+<tr><td>Rebate eligible?</td><td colspan="3">Oak Park, Berwyn and River Forest programs all cover both overhead sewers and backflow valves</td></tr>
 </tbody></table></div>
-<p>A backflow valve can be a good middle ground for some houses, but local code and village programs may favor one approach over another [VERIFY: whether each village permits backwater valves as an alternative].</p>
+<p>A backflow valve can be a good middle ground for some houses. Backflow valves are an accepted alternative in Oak Park, Berwyn and River Forest, which all help pay for them.</p>
 
 <h2>When Is an Overhead Sewer Worth It?</h2>
 <p>It's most worth it if:</p>
@@ -346,10 +346,10 @@ OVERHEAD_BODY = """
 <h2>Village Rebate and Cost-Share Programs</h2>
 <p>Several west suburbs have offered programs that pay part of the cost of flood control such as overhead sewers or backflow valves. Programs change, fill up, or pause, so check before you sign a contract, and know that many require approval before work begins.</p>
 <ul>
-<li><strong>Oak Park:</strong> [VERIFY: current Village of Oak Park sewer backup / flood control cost-share program, amount, eligibility, how to apply]</li>
-<li><strong>Berwyn:</strong> [VERIFY: current City of Berwyn overhead sewer or backflow program, amount, eligibility]</li>
-<li><strong>Forest Park:</strong> [VERIFY: current Village of Forest Park flood control assistance, if any]</li>
-<li><strong>River Forest:</strong> [VERIFY: current Village of River Forest flood control / overhead sewer program, if any]</li>
+<li><strong><a href="/oak-park-il/">Oak Park</a>:</strong> the Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 4 units.</li>
+<li><strong><a href="/berwyn-il/">Berwyn</a>:</strong> the Residential Flood Mitigation Shared Cost Program has paid 50%, up to $3,500, for owner-occupied homes of 1 to 3 units. Ask whether it's taking applications now.</li>
+<li><strong><a href="/forest-park-il/">Forest Park</a>:</strong> no flood control cost-share program is listed online. Call the village before you start work, in case one is offered.</li>
+<li><strong><a href="/river-forest-il/">River Forest</a>:</strong> pays 50% of the cost, up to $4,000. High-risk locations get 80%, up to $6,000, or up to $7,500 where access is limited.</li>
 </ul>
 <p>The contractor you're connected with can usually help with the paperwork and the inspection the program requires.</p>
 
@@ -367,11 +367,11 @@ OVERHEAD_FAQS = [
     ("What happens to my overhead sewer when the power goes out?",
      "<p>The ejector pump stops, so you shouldn't use basement fixtures until power returns. Upstairs fixtures still drain, and street sewage still can't enter. A generator or battery backup can keep the pump running.</p>"),
     ("Do I need a permit for an overhead sewer conversion?",
-     "<p>Yes. Overhead sewer conversions require a plumbing permit and inspection in the towns we serve, and rebate programs typically require that permit too [VERIFY: confirm permit and inspection requirements per village].</p>"),
+     "<p>Yes. Each of the four villages requires a plumbing permit and inspection for an overhead sewer conversion, and the rebate programs require the permits and a passed final inspection.</p>"),
     ("Does my village offer an overhead sewer rebate?",
-     "<p>Some west suburbs offer cost-sharing for flood control, but programs change [VERIFY: current programs in Oak Park, Berwyn, Forest Park and River Forest]. Check with your village before signing a contract, since many programs require pre-approval.</p>"),
+     "<p>Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500 (check whether it's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Check with your village before signing a contract, since many programs require pre-approval.</p>"),
     ("How long does an overhead sewer installation take?",
-     "<p>Typically several working days, depending on the basement layout and inspection scheduling [VERIFY: typical duration]. You'll have limited basement plumbing during the work.</p>"),
+     "<p>Most take 2 to 5 days, plus inspection scheduling, depending on the basement layout. You'll have limited basement plumbing during the work.</p>"),
 ]
 
 # ===========================================================================
@@ -391,7 +391,7 @@ BACKUP_BODY = """
 <li><strong>Air it out</strong> if it's safe: open windows and run fans or a dehumidifier once the electrical is safe.</li>
 </ol>
 
-<div class="callout"><p><strong>Is it raining hard right now?</strong> If the backup started during a heavy storm and your neighbors have water too, the street sewer may be overloaded. Rodding can't fix that while it's happening. Stop using water and wait for the sewer to recede, and when it's safe, report it to your village's public works department [VERIFY: public works non-emergency numbers for each village]. Prevention, such as an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve, is the long-term answer.</p></div>
+<div class="callout"><p><strong>Is it raining hard right now?</strong> If the backup started during a heavy storm and your neighbors have water too, the street sewer may be overloaded. Rodding can't fix that while it's happening. Stop using water and wait for the sewer to recede, and when it's safe, report it to your village's public works department: Oak Park Public Works, 708-358-5700. Forest Park Streets and Public Improvements, 708-615-6266. River Forest Public Works, 708-366-8500 (weekdays 8 am–4:30 pm). Berwyn Public Works, [VERIFY: Berwyn Public Works phone number]. Prevention, such as an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve, is the long-term answer.</p></div>
 
 <h2>Sewer Backup or Groundwater? How to Tell</h2>
 <p>A <strong>sewer backup</strong> usually comes up through the floor drain, basement toilet, shower or laundry tub. It's often dark or gray, smells like sewage, and may contain toilet paper.</p>
@@ -404,7 +404,7 @@ BACKUP_BODY = """
 <h3>A blocked sewer lateral</h3>
 <p>This is the most common cause in dry weather. Tree roots, grease, wipes and debris build up in the line between your house and the main, and eventually nothing gets through. It often shows up first as gurgling or a slow floor drain, and it's fixed by <a href="/sewer-rodding/">sewer rodding</a>, then a camera.</p>
 <h3>Overloaded combined sewers during heavy rain</h3>
-<p>In much of this area, one sewer main carries both stormwater and household wastewater [VERIFY: combined vs. separate sewers by town]. A big storm can fill it faster than it drains, and the water rises up house laterals into basements. This is why whole blocks can flood at once.</p>
+<p>All four towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. A big storm can fill it faster than it drains, and the water rises up house laterals into basements. This is why whole blocks can flood at once.</p>
 <h3>A broken or collapsed sewer line</h3>
 <p>A cracked, sagging or collapsed pipe slows flow until it backs up. The camera finds it. The fix is <a href="/sewer-line-repair/">sewer line repair</a> or <a href="/trenchless-sewer-repair/">trenchless lining</a>.</p>
 <h3>Ejector or sump pump failure</h3>
@@ -433,7 +433,7 @@ BACKUP_BODY = """
 <li><strong>Rod on a schedule</strong> if you have roots, before the line fully blocks.</li>
 <li><strong>Fix the pipe</strong> if the camera shows breaks, sags or heavy root entry.</li>
 <li><strong>Keep wipes, grease and paper towels out of drains.</strong></li>
-<li><strong>Manage roof water.</strong> Downspouts that drain into the sewer add to the load in storms. Some villages require or encourage disconnecting them [VERIFY: downspout disconnection rules or programs in each village].</li>
+<li><strong>Manage roof water.</strong> Downspouts that drain into the sewer add to the load in storms. Oak Park and Berwyn both ask homeowners to disconnect downspouts from the sewer, and both flood-control grants require it (or a waiver).</li>
 <li><strong>Back up the backup.</strong> A battery backup for sump and ejector pumps covers the storms that knock out power.</li>
 </ul>
 """
@@ -448,9 +448,9 @@ BACKUP_FAQS = [
     ("Does homeowners insurance cover sewer backup in a basement?",
      "<p>Usually only if you have a sewer/water backup endorsement. Standard policies typically exclude it. Check your policy, call your agent promptly, and document all damage before cleanup.</p>"),
     ("Who is responsible for a sewer backup: me or the village?",
-     "<p>If the blockage is in your private lateral, which is common with roots, it's typically the homeowner's responsibility. If the village main is blocked or overloaded, report it to public works [VERIFY: each village's policy on backups caused by the public main]. A camera inspection shows which it is.</p>"),
+     "<p>If the blockage is in your private lateral, which is common with roots, it's typically the homeowner's responsibility. If the camera shows the blockage or damage is in the village main, report it to the village's public works department. The village is responsible for the main. A camera inspection shows which it is.</p>"),
     ("How can I stop my basement from flooding again?",
-     "<p>Find the cause first. Root or pipe problems are fixed with rodding, repair or lining. Storm surcharge is fixed with an overhead sewer or backflow valve. Many older homes need both. Some villages offer rebates for flood control [VERIFY: current programs].</p>"),
+     "<p>Find the cause first. Root or pipe problems are fixed with rodding, repair or lining. Storm surcharge is fixed with an overhead sewer or backflow valve. Many older homes need both. Oak Park, Berwyn and River Forest help pay for overhead sewers and backflow valves. See your town page for details.</p>"),
     ("Can I use bleach to clean up after a sewer backup?",
      "<p>You can disinfect hard surfaces with a diluted bleach solution after cleaning them, but never mix bleach with ammonia or other cleaners. For anything beyond a small area of bare concrete, professional cleanup is safer.</p>"),
 ]
@@ -473,13 +473,13 @@ TRENCHLESS_BODY = """
 <li><strong>Cure.</strong> Air pressure holds the liner against the old pipe while the resin hardens, using hot water, steam, UV light or ambient cure depending on the system.</li>
 <li><strong>Reopen and verify.</strong> Any branch connections are reopened and a final camera run confirms the result.</li>
 </ol>
-<p>The result is a smooth, seamless pipe with no joints for roots to get into. Expected service life and warranty depend on the product and installer [VERIFY: liner manufacturer's rated life and the warranty offered by contractors in the network].</p>
+<p>The result is a smooth, seamless pipe with no joints for roots to get into. Liner makers rate CIPP liners for about 50 years. Ask each contractor for their written warranty on the work.</p>
 <h3>Limits of lining</h3>
 <ul>
 <li>The old pipe must still hold its basic shape. A collapsed section has to be dug up first.</li>
 <li>Lining follows the old pipe, so <strong>it doesn't fix sags (bellies)</strong>.</li>
 <li>It slightly reduces the inside diameter. That's rarely a problem on residential lines, but it's worth knowing.</li>
-<li>Village acceptance of lining varies [VERIFY: whether each village allows/permits CIPP lining of private laterals and any inspection requirements].</li>
+<li>Lining a private lateral still needs a village plumbing permit and inspection. Ask your contractor to confirm the village accepts lining for your line before you sign.</li>
 </ul>
 
 {{IMG:trenchless-sewer-lining-oak-park|Trenchless sewer lining crew installing a pipe liner at an Oak Park, IL home|Crew feeding a resin-soaked liner into a small access pit beside a front walk, with mature parkway tree nearby}}
@@ -527,18 +527,18 @@ TRENCHLESS_BODY = """
 </tbody></table></div>
 
 <h2>Protecting Parkway Trees</h2>
-<p>The big elms, oaks and maples along these streets are often village-owned, and they're the reason roots got into your pipe in the first place. Open trenching near them can damage their roots, and villages may restrict it [VERIFY: parkway tree protection rules and forestry contacts per village]. Trenchless repair seals the joints roots were using without cutting through the tree's root zone, which is one of the main reasons homeowners here choose it.</p>
+<p>The big elms, oaks and maples along these streets are often village-owned, and they're the reason roots got into your pipe in the first place. Open trenching near them can damage their roots, and villages protect them: Oak Park requires tree protection during construction, and River Forest coordinates parkway work through Public Works. Trenchless repair seals the joints roots were using without cutting through the tree's root zone, which is one of the main reasons homeowners here choose it.</p>
 
 <h2>What to Expect on Lining Day</h2>
 <p>Most residential lining jobs follow the same pattern. In the morning the crew sets up near the cleanout or access pit and cleans the line, rodding or jetting out roots and buildup. They camera the pipe again to confirm it's ready and measure the exact length. The liner is wet out with resin, installed, and held against the old pipe while it cures. Depending on the system, that takes from under an hour to several hours. Once it's cured, the crew trims the ends, reopens any connections, and runs a final camera so you can see the finished pipe. You won't be able to use your drains during the work, so plan on being without plumbing for most of the day. Ask the contractor when you can start using water again, and get a copy of the before-and-after video for your records.</p>
 
 <h2>Permits and Inspections</h2>
-<p>Trenchless sewer repair is still sewer work, so expect a permit. If an access pit is in the parkway or street, a right-of-way permit is usually needed too [VERIFY: permit requirements for lining vs. replacement in each village]. Your contractor should handle the paperwork and give you the before-and-after camera video.</p>
+<p>Trenchless sewer repair is still sewer work, so expect a permit. If an access pit is in the parkway or street, a right-of-way permit is usually needed too. Lining a private lateral still needs a village plumbing permit and inspection, so confirm the village accepts lining for your line before you sign. Your contractor should handle the paperwork and give you the before-and-after camera video.</p>
 """
 
 TRENCHLESS_FAQS = [
     ("How long does trenchless sewer lining last?",
-     "<p>Modern CIPP liners are designed for decades of service, but rated life and warranty depend on the product and installer [VERIFY: rated life/warranty from network contractors]. Ask for the warranty in writing.</p>"),
+     "<p>Liner makers rate CIPP liners for about 50 years. The warranty on the work comes from the installer, so ask each contractor for it in writing.</p>"),
     ("Is trenchless sewer repair cheaper than digging?",
      "<p>Sometimes. The lining itself isn't always cheaper, but you avoid most of the cost of restoring lawns, walks, driveways and street surfaces. On long or deep lines, or lines under hardscape and trees, trenchless is often the better value.</p>"),
     ("Can tree roots get through a pipe liner?",
@@ -548,7 +548,7 @@ TRENCHLESS_FAQS = [
     ("How long does trenchless sewer repair take?",
      "<p>Many residential lining jobs are completed in a day, plus time for permits. Pipe bursting may take one to two days. You'll have limited drain use during the work.</p>"),
     ("Do I need a permit for sewer lining?",
-     "<p>Usually yes. Most villages treat lining as sewer repair, and access pits in the parkway need a right-of-way permit [VERIFY: confirm per village]. Your contractor should pull it.</p>"),
+     "<p>Usually yes. Most villages treat lining as sewer repair, and access pits in the parkway need a right-of-way permit. Your contractor should pull it. Rules vary by village. See the <a href=\"/oak-park-il/\">Oak Park</a>, <a href=\"/berwyn-il/\">Berwyn</a>, <a href=\"/forest-park-il/\">Forest Park</a> and <a href=\"/river-forest-il/\">River Forest</a> pages.</p>"),
     ("Does trenchless repair work on clay sewer pipe?",
      "<p>Yes. Root-damaged clay tile is one of the most common pipes lined, as long as the pipe still holds its shape. See our guide to <a href=\"/guides/clay-sewer-pipe-replacement/\">clay sewer pipe replacement</a>.</p>"),
 ]

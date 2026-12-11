@@ -39,9 +39,9 @@ BODY = f"""
 
 <section>
 <h2>Why Older West Suburb Homes Have Sewer Problems</h2>
-<p>Most sewer trouble in Oak Park and the surrounding suburbs comes down to age. The pipes under many of these houses are about as old as the houses, and a lot of them went in between roughly 1900 and 1930 [VERIFY: share of homes built before 1930 in Oak Park, Berwyn, Forest Park and River Forest (U.S. Census ACS "year structure built")]. Here's what that means underground.</p>
+<p>Most sewer trouble in Oak Park and the surrounding suburbs comes down to age. The pipes under many of these houses are about as old as the houses, and a lot of them went in before 1940. In Oak Park, Berwyn and Forest Park, about half or more of all homes were built before 1940. In River Forest, it's about 4 in 10. Here's what that means underground.</p>
 
-<h3>Homes built 1900–1930 still have their original sewer laterals</h3>
+<h3>Homes built before 1940 still have their original sewer laterals</h3>
 <p>The pipe from your house to the main sewer is called the lateral, and it is usually the homeowner's responsibility. Many of the bungalows, Foursquares, Victorians and two-flats in these towns are still on their original lateral. A hundred-year-old pipe can work fine for decades, then start failing once it cracks, shifts or fills with roots.</p>
 
 <h3>Clay tile pipe and its weak joints</h3>
@@ -51,7 +51,7 @@ BODY = f"""
 <p>These towns are known for their old street trees, and the parkway is often exactly where your sewer line runs. Roots find the moisture leaking from clay joints, grow inside, and catch toilet paper and grease until the line clogs. Rodding cuts the roots back, but they usually grow back, so repeat backups are common. See <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</p>
 
 <h3>Combined sewers and heavy-rain backups</h3>
-<p>Much of this area is served by combined sewers, where one pipe carries both household wastewater and street stormwater [VERIFY: confirm combined vs. separate sewer service for each town]. In a heavy storm, those mains can fill faster than they drain. When the sewer under the street fills above the level of your basement floor drain, sewage can push back up into the house, even if your own pipe is in perfect shape. That's why flood control such as an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve matters here.</p>
+<p>All four towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. In a heavy storm, those mains can fill faster than they drain. When the sewer under the street fills above the level of your basement floor drain, sewage can push back up into the house, even if your own pipe is in perfect shape. That's why flood control such as an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve matters here.</p>
 
 <h3>Cast iron inside the house</h3>
 <p>Inside the house, older homes usually have cast iron stacks and drain lines under the basement floor. After many decades, cast iron can scale up inside, rust through along the bottom, or crack, which causes slow drains and odors even when the outside line is fine. A camera inspection shows which section is actually causing the trouble.</p>
@@ -82,7 +82,7 @@ BODY = f"""
 
 FAQS = [
     ("Who is responsible for the sewer line: me or the village?",
-     "<p>In most west suburbs, the homeowner is responsible for the private sewer lateral from the house all the way to where it connects to the public main, which often includes the section under the parkway and sometimes under the street. The village maintains the main itself [VERIFY: confirm the responsibility boundary for Oak Park, Berwyn, Forest Park and River Forest]. If the camera shows the problem is in the public main, the contractor can document it so you can report it to the village.</p>"),
+     "<p>In these towns, the homeowner generally owns and maintains the sewer lateral all the way to the village main, which is often under the middle of the street. The village maintains the main itself. River Forest helps pay for some repairs under the street (see the <a href=\"/river-forest-il/\">River Forest page</a>). If the camera shows the problem is in the public main, the contractor can document it so you can report it to the village.</p>"),
     ("Does homeowners insurance cover sewer line repair?",
      "<p>Usually not by default. Standard homeowners policies generally exclude sewer backup damage and wear-and-tear on the pipe itself. Many insurers sell a separate water/sewer backup endorsement for damage inside the house, and some offer service line coverage for the buried pipe. Check your policy or call your agent, and take photos and video of any damage before cleanup.</p>"),
     ("How do I know if tree roots are in my sewer line?",
@@ -90,7 +90,7 @@ FAQS = [
     ("How long does sewer line replacement take?",
      "<p>Many residential sewer repairs and replacements are done in one to three days once permits are in hand. Rodding is usually one visit of an hour or two. Trenchless lining is often a one-day job. Longer runs, deep lines, street openings and village inspection scheduling can add time.</p>"),
     ("Do I need a permit for sewer repair?",
-     "<p>In most cases, yes, for repairing or replacing a sewer line, and a separate right-of-way permit is often needed to dig in the parkway or street. Rodding and camera inspections usually don't need a permit. The contractor typically pulls the permit [VERIFY: confirm permit requirements and fees with each village's building department]. See each town page for local notes.</p>"),
+     "<p>Yes. Sewer repair and replacement need a village plumbing permit, pulled by a licensed plumber. Digging in the parkway or street usually needs a separate right-of-way permit. Rodding and camera inspections don't need a permit. Rules vary by village. See the <a href=\"/oak-park-il/\">Oak Park</a>, <a href=\"/berwyn-il/\">Berwyn</a>, <a href=\"/forest-park-il/\">Forest Park</a> and <a href=\"/river-forest-il/\">River Forest</a> pages.</p>"),
     ("Is rodding the same as fixing the sewer line?",
      "<p>No. Rodding clears the blockage and gets water flowing, but it doesn't repair cracked joints, sags or broken pipe. If roots or the same clog keep coming back, a camera inspection will show whether a repair, lining or replacement makes more sense than rodding every year.</p>"),
     ("Can you come out today?",

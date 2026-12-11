@@ -23,35 +23,35 @@ def page(slug, **kw):
 # OAK PARK
 # ===========================================================================
 OAK_PARK = """
-<p>Sewer repair in Oak Park usually means working on an old clay or cast iron line under a big old house and an even bigger parkway tree. Much of Oak Park's housing was built between the 1890s and 1920s [VERIFY: Oak Park housing age figures], and many of those homes still drain through their original sewer laterals. If your floor drain is backing up, or the same root clog comes back every year, a licensed local contractor can rod the line, put a camera in it, and give you written options, usually starting the same day.</p>
+<p>Sewer repair in Oak Park usually means working on an old clay or cast iron line under a big old house and an even bigger parkway tree. About 59% of Oak Park homes were built before 1940, and many of those homes still drain through their original sewer laterals. If your floor drain is backing up, or the same root clog comes back every year, a licensed local contractor can rod the line, put a camera in it, and give you written options, usually starting the same day.</p>
 
 <h2>Oak Park Homes and Their Sewer Lines</h2>
 <p>Oak Park's housing is unusually varied, and the house style tells you a lot about what's underground.</p>
 <h3>Victorian and Prairie School homes</h3>
 <p>The large Queen Anne, Stick-style and Prairie School homes in the north and central parts of the village, including the Frank Lloyd Wright–Prairie School of Architecture Historic District, often sit on deep lots set well back from the street. Their sewer laterals are long, and every extra foot of clay pipe means more joints where roots can get in.</p>
 <h3>Foursquares and the Gunderson district</h3>
-<p>South Oak Park has blocks of American Foursquares, including the Gunderson Historic District, built on standard lots with front-yard laterals running straight to the street [VERIFY: Gunderson district build years]. These are classic candidates for a single bad joint under the parkway, which is often a good fit for a spot repair or sectional liner.</p>
+<p>South Oak Park has blocks of American Foursquares, including the Gunderson Historic District, whose early-1900s houses sit on standard lots with front-yard laterals running straight to the street. These are classic candidates for a single bad joint under the parkway, which is often a good fit for a spot repair or sectional liner.</p>
 <h3>Two-flats, apartments and condos</h3>
-<p>Oak Park also has many two-flats and courtyard buildings, especially near Madison Street, Washington Boulevard and the east side [VERIFY: neighborhood references]. Several units sharing one lateral means a single blockage affects everyone, and the lowest unit gets the backup.</p>
+<p>Oak Park also has many two-flats and courtyard buildings, especially near Madison Street, Washington Boulevard and the east side. Several units sharing one lateral means a single blockage affects everyone, and the lowest unit gets the backup.</p>
 
 {{IMG:oak-park-victorian-home-sewer-line|Sewer line inspection at a Victorian home in Oak Park, IL|Large Victorian or Prairie-style house in Oak Park with a deep front yard and mature parkway trees}}
 
 <h2>Common Sewer Problems in Oak Park</h2>
 <h3>Parkway tree roots</h3>
-<p>Oak Park is known for its tree-lined streets, and the village maintains thousands of parkway trees [VERIFY: number of village parkway trees / Tree City USA status]. Those trees grow right over your lateral. Root intrusion at clay joints is the most common reason Oak Park homeowners call for <a href="/sewer-rodding/">sewer rodding</a>, and the reason many end up rodding yearly.</p>
+<p>Oak Park is known for its tree-lined streets. The village has nearly 18,000 trees on its parkways and public land, and in 2015 it became Illinois's first municipal arboretum. Those trees grow right over your lateral. Root intrusion at clay joints is the most common reason Oak Park homeowners call for <a href="/sewer-rodding/">sewer rodding</a>, and the reason many end up rodding yearly.</p>
 <h3>Storm backups through the floor drain</h3>
-<p>Oak Park is served largely by combined sewers, which carry both stormwater and wastewater [VERIFY: Oak Park combined sewer system]. During intense rain, those mains can fill and push water back up into basements. Major storms have caused widespread basement backups in the area, including in 2010 and 2013 [VERIFY: dates and scope of significant Oak Park flooding events]. If your floor drain only backs up in heavy rain, flood control, not rodding, is the fix.</p>
+<p>Oak Park's sewers are mostly combined and drain into the Metropolitan Water Reclamation District system. In heavy rain, the mains can back up into basements. Major storms in 2010 flooded basements across the village and led to the village's sewer backup grant program. If your floor drain only backs up in heavy rain, flood control, not rodding, is the fix.</p>
 <h3>Old cast iron under the basement floor</h3>
 <p>In century-old homes, the cast iron drain under the basement slab can rust through or scale shut. A camera run from the cleanout shows whether the problem is inside the house or out in the yard, which can save you from replacing the wrong section.</p>
 
 <h2>Sewer Work in Oak Park's Historic Districts</h2>
-<p>Oak Park has several large historic districts. Underground sewer work doesn't usually change a home's appearance, but if a project disturbs visible exterior features such as a historic walk, steps or a foundation detail, check whether Historic Preservation review applies before work starts [VERIFY: whether Oak Park Historic Preservation Commission review applies to any part of sewer projects]. Trenchless methods help here because they leave the front of the house almost untouched.</p>
+<p>Oak Park has several large historic districts. Underground sewer work doesn't usually change a home's appearance. If your home is in a historic district and the work changes anything visible outside, such as a historic walk or steps, ask the village whether Historic Preservation review applies. Trenchless methods help here because they leave the front of the house almost untouched.</p>
 
 <h2>Oak Park Permits and Inspections</h2>
-<p>Sewer repair and replacement in Oak Park requires a village permit, and the work is typically inspected before backfill [VERIFY: Village of Oak Park permit requirements, issuing department, typical fees and turnaround]. Digging in the parkway or street requires right-of-way approval [VERIFY: Oak Park right-of-way permit process], and work near a parkway tree may involve the village's forestry staff [VERIFY: Oak Park forestry contact/tree protection rules]. Your contractor should pull the permits and schedule inspections. Rodding and camera inspections don't need a permit.</p>
+<p>Sewer work in Oak Park needs a plumbing permit from the village's Permits Processing Division (708-358-5430, building@oak-park.us). The plumber pulls it, and the work is inspected before backfill. Fees depend on the scope of the job. Digging in the parkway or street also needs a village right-of-way permit. The village requires tree protection around parkway trees during construction, and questions go to Public Works at 708-358-5700. Your contractor should pull the permits and schedule inspections. Rodding and camera inspections don't need a permit.</p>
 
 <h2>Overhead Sewer and Flood Control Help in Oak Park</h2>
-<p>If storms are your problem, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Oak Park has offered financial assistance for sewer backup prevention in the past [VERIFY: whether a Village of Oak Park flood control / sewer backup cost-share program is currently offered, the amount, and how to apply]. Programs usually require approval before work begins, so check first, then schedule your estimate.</p>
+<p>If storms are your problem, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Oak Park's Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500. It's open to owner-occupied homes of 1 to 4 units, regardless of income. The work needs village permits and a passed final inspection, and the village asks homeowners to disconnect downspouts from the sewer as part of the program (or get a waiver). Call Neighborhood Services at 708-358-5410 or apply online.</p>
 
 <h2>Oak Park Neighborhoods We Serve</h2>
 <p>Contractors in our network work throughout Oak Park (ZIP codes 60301, 60302 and 60304), including:</p>
@@ -69,15 +69,15 @@ OAK_PARK = """
 
 OAK_PARK_FAQS = [
     ("Do I need a permit for sewer repair in Oak Park?",
-     "<p>Yes. Sewer repair and replacement in Oak Park require a village permit, and parkway or street work needs right-of-way approval [VERIFY: Oak Park permit details]. Rodding and camera inspections don't. Your contractor should handle permits.</p>"),
+     "<p>Yes. Sewer work needs a plumbing permit from the village's Permits Processing Division (708-358-5430), and parkway or street work needs a right-of-way permit. Rodding and camera inspections don't. Your contractor should handle permits.</p>"),
     ("Who is responsible for the sewer line in Oak Park: me or the village?",
-     "<p>Generally the homeowner is responsible for the private lateral from the house to the village main, including the section under the parkway [VERIFY: Village of Oak Park policy on lateral responsibility]. A camera inspection with a locator shows exactly where a problem is.</p>"),
+     "<p>The homeowner generally owns and maintains the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is.</p>"),
     ("Does Oak Park offer an overhead sewer rebate?",
-     "<p>Oak Park has offered sewer backup prevention assistance before [VERIFY: current program status and amount]. Check with the village before you sign a contract, since pre-approval is usually required.</p>"),
+     "<p>Yes. The Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 4 units. The work needs village permits and a passed final inspection. Call Neighborhood Services at 708-358-5410.</p>"),
     ("Can the village remove the parkway tree whose roots are in my sewer?",
-     "<p>Parkway trees in Oak Park are typically village property [VERIFY], and removal is a village decision. Most homeowners fix the pipe instead: lining or a spot repair seals the joints so roots can't get back in, and the tree stays.</p>"),
+     "<p>Parkway trees in Oak Park belong to the village, and villages generally won't remove a healthy tree because of sewer roots. Call Public Works (708-358-5700) if you think a tree is dying or dangerous. Most homeowners fix the pipe instead: lining or a spot repair seals the joints so roots can't get back in, and the tree stays.</p>"),
     ("My Oak Park house is in a historic district. Does that affect sewer work?",
-     "<p>Underground work usually isn't affected, but if exterior features will be disturbed, check with the village first [VERIFY: Historic Preservation review triggers]. Trenchless repair keeps surface disruption to a minimum.</p>"),
+     "<p>Underground work usually isn't affected, but if exterior features will be disturbed, ask the village whether Historic Preservation review applies. Trenchless repair keeps surface disruption to a minimum.</p>"),
     ("How fast can someone get to my house in Oak Park?",
      "<p>For active backups, same-day service is often available. Call {{CALL}} and we'll connect you with the first available licensed contractor serving Oak Park.</p>"),
 ]
@@ -86,10 +86,10 @@ OAK_PARK_FAQS = [
 # BERWYN
 # ===========================================================================
 BERWYN = """
-<p>Sewer repair in Berwyn often starts with a backed-up floor drain in a brick bungalow basement. Berwyn is known for its block after block of Chicago-style bungalows and two-flats, most built in the 1910s through 1930s [VERIFY: Berwyn housing age figures], and many still have their original clay sewer laterals and cast iron under the basement floor. Whether the cause is roots, a broken pipe or a storm-overloaded sewer, a licensed local contractor can clear the line, camera it, and give you a written plan, often the same day.</p>
+<p>Sewer repair in Berwyn often starts with a backed-up floor drain in a brick bungalow basement. Berwyn is known for its block after block of Chicago-style bungalows and two-flats, and more than 62% of its homes were built in 1939 or earlier. Many still have their original clay sewer laterals and cast iron under the basement floor. Whether the cause is roots, a broken pipe or a storm-overloaded sewer, a licensed local contractor can clear the line, camera it, and give you a written plan, often the same day.</p>
 
 <h2>Berwyn Bungalows and Their Sewer Lines</h2>
-<p>Berwyn is one of the best-known bungalow towns in the Chicago area [VERIFY: Berwyn bungalow count or Historic Chicago Bungalow Association reference]. Most of those homes sit on narrow city-style lots with a short front yard and an alley garage, and the sewer typically runs from the front of the basement straight out under the parkway to the main.</p>
+<p>Berwyn is known for its brick Chicago bungalows. Most of those homes sit on narrow city-style lots with a short front yard and an alley garage, and the sewer typically runs from the front of the basement straight out under the parkway to the main.</p>
 <h3>What that means for your sewer</h3>
 <ul>
 <li><strong>Short, shallow laterals:</strong> often less pipe to repair than on a deep suburban lot, which can keep costs down.</li>
@@ -101,7 +101,7 @@ BERWYN = """
 {{IMG:berwyn-brick-bungalow-sewer-repair|Sewer repair at a brick bungalow in Berwyn, IL|Classic Chicago-style brick bungalow in Berwyn with a front parkway tree and small front lawn}}
 
 <h2>Basement Flooding in Berwyn</h2>
-<p>Much of Berwyn is served by combined sewers [VERIFY: Berwyn combined sewer system], and heavy summer storms have caused widespread basement backups here. The July 2023 storms flooded many basements in Berwyn and neighboring Cicero [VERIFY: date and scope of July 2023 flooding in Berwyn]. When a whole block floods during a storm, the street sewer is surcharging, and only flood control keeps it out.</p>
+<p>Like its neighbors, Berwyn is served by combined sewers that can fill up in heavy storms. Storms on July 2, 2023 flooded basements across Berwyn, and the city collected flood reports from residents afterward. When a whole block floods during a storm, the street sewer is surcharging, and only flood control keeps it out.</p>
 <h3>Does your bungalow already have an overhead sewer?</h3>
 <p>Many Berwyn homes were converted to overhead sewers after earlier floods. Signs you have one:</p>
 <ul>
@@ -124,10 +124,10 @@ BERWYN = """
 </ul>
 
 <h2>Berwyn Permits and Inspections</h2>
-<p>Berwyn is a city, so permits go through the City of Berwyn rather than a village hall [VERIFY: City of Berwyn building department permit requirements for sewer repair, overhead sewer, fees and inspection process]. Work in the parkway or street generally needs city approval as well [VERIFY]. Your contractor should obtain the permit and schedule the inspection. You shouldn't have to go to City Hall yourself.</p>
+<p>Berwyn is a city, so permits go through the City of Berwyn rather than a village hall. Sewer work needs permits from the Berwyn Building Department (buildingpermits@berwyn-il.gov). The plumber must hold an Illinois license and be registered with the City of Berwyn, and city inspections are required. Work in the parkway or street generally needs city approval as well. Your contractor should obtain the permit and schedule the inspection. You shouldn't have to go to City Hall yourself.</p>
 
 <h2>Overhead Sewer Rebates in Berwyn</h2>
-<p>Berwyn has offered assistance for flood control improvements in the past [VERIFY: whether the City of Berwyn currently offers an overhead sewer or backflow cost-share program, the amount, eligibility and application steps]. If a program is active, get pre-approval before work starts.</p>
+<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 3 units, and the city waives the building permit fee for program projects. The program also asks homeowners to disconnect downspouts from the sewer (or get a waiver). Apply before any work starts, and ask the Engineering Division whether it's taking applications now.</p>
 
 <h2>Berwyn Neighborhoods We Serve</h2>
 <p>Contractors in our network serve all of Berwyn (ZIP code 60402), including:</p>
@@ -144,15 +144,15 @@ BERWYN = """
 
 BERWYN_FAQS = [
     ("Do I need a permit for sewer repair in Berwyn?",
-     "<p>Yes, sewer repair, replacement and overhead sewer conversions generally require a City of Berwyn permit and inspection [VERIFY: City of Berwyn requirements]. Rodding and camera inspections don't. Your contractor should pull it.</p>"),
+     "<p>Yes, sewer repair, replacement and overhead sewer conversions require permits from the Berwyn Building Department and city inspections, and the plumber must be registered with the city. Rodding and camera inspections don't. Your contractor should pull it.</p>"),
     ("Why does my Berwyn basement flood when it storms but not otherwise?",
      "<p>That pattern points to the street sewer surcharging during heavy rain, not a blockage in your own line. An overhead sewer or backflow valve is the fix. If it also backs up in dry weather, you likely have roots or a broken pipe as well.</p>"),
     ("Does Berwyn have an overhead sewer rebate program?",
-     "<p>Berwyn has offered flood control assistance before [VERIFY: current program status]. Check with the city before signing a contract, since most programs require approval first.</p>"),
+     "<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 3 units. Ask the Engineering Division whether it's taking applications, and apply before any work starts.</p>"),
     ("Who pays for the sewer repair in a Berwyn two-flat?",
      "<p>Typically the building owner, since the lateral serves the whole building. If you rent, report the backup to your landlord right away and stop using water until the line is cleared.</p>"),
     ("Who is responsible for the sewer line in Berwyn: me or the city?",
-     "<p>Homeowners are generally responsible for the lateral from the house to the city main, including under the parkway [VERIFY: City of Berwyn policy]. The city maintains the main. A camera inspection shows which side the problem is on.</p>"),
+     "<p>Berwyn says the homeowner owns the sewer service from the house to the main, usually under the center of the street, and is responsible for its upkeep. The city maintains the main. A camera inspection shows which side the problem is on.</p>"),
     ("My bungalow already has an overhead sewer, so why did water come up?",
      "<p>The ejector pump, its check valve or the float may have failed, or the power may have gone out. These are usually smaller repairs than a new system. A contractor can test the pit and pump.</p>"),
 ]
@@ -161,7 +161,7 @@ BERWYN_FAQS = [
 # FOREST PARK
 # ===========================================================================
 FOREST_PARK = """
-<p>Sewer repair in Forest Park often involves tight lots, shared lines and buildings with more than one household. Forest Park is a compact village of worker cottages, bungalows, two-flats and apartment and condo buildings, much of it built before 1940 [VERIFY: Forest Park housing age figures], and a large share of its land is cemeteries and forest preserve. If water is coming up through a floor drain or every drain in the building is slow, a licensed local contractor can rod the line, run a camera, and give you clear options, often the same day.</p>
+<p>Sewer repair in Forest Park often involves tight lots, shared lines and buildings with more than one household. Forest Park is a compact village of worker cottages, bungalows, two-flats and apartment and condo buildings, with about 48% of its homes built before 1940, and a large share of its land is cemeteries and forest preserve. If water is coming up through a floor drain or every drain in the building is slow, a licensed local contractor can rod the line, run a camera, and give you clear options, often the same day.</p>
 
 <h2>Forest Park Homes and Their Sewer Lines</h2>
 <h3>Worker cottages and bungalows</h3>
@@ -182,18 +182,18 @@ FOREST_PARK = """
 <li><strong>Grease and wipe blockages</strong> in shared building lines with many kitchens and bathrooms</li>
 <li><strong>Root intrusion</strong> from parkway trees, especially on residential side streets</li>
 <li><strong>Old clay and cast iron</strong> failing at joints and where the line leaves the building</li>
-<li><strong>Storm surcharge</strong> during heavy rain, pushing water up through basement drains [VERIFY: Forest Park combined vs. separate sewers]</li>
+<li><strong>Storm surcharge</strong> during heavy rain, pushing water up through basement drains. Forest Park has a combined sewer system, with about 70 miles of mains carrying both rainwater and household waste.</li>
 <li><strong>Failed ejector or sump pumps</strong> in buildings that already have flood control</li>
 </ul>
 
 <h2>Sewer Backup vs. River Flooding Near the Des Plaines</h2>
-<p>Forest Park's western edge borders the Des Plaines River and forest preserve land. Homes near the river can face overland or groundwater flooding during high water, which is a different problem from a sewer backup [VERIFY: FEMA flood zone areas within Forest Park]. Sewer backups come up through drains and smell like sewage. River and groundwater flooding come through walls, floors and windows. Many homes near the river deal with both, and the fixes are different: flood control for the sewer, and sump pumps, grading and waterproofing for groundwater.</p>
+<p>Forest Park's western edge borders the Des Plaines River and forest preserve land. Homes near the river can face overland or groundwater flooding during high water, which is a different problem from a sewer backup. Some areas near the river are in FEMA flood zones, and you can check your address on FEMA's Flood Map Service Center. Sewer backups come up through drains and smell like sewage. River and groundwater flooding come through walls, floors and windows. Many homes near the river deal with both, and the fixes are different: flood control for the sewer, and sump pumps, grading and waterproofing for groundwater.</p>
 
 <h2>Forest Park Permits and Inspections</h2>
-<p>Sewer repairs and replacements in Forest Park require a village permit and inspection [VERIFY: Village of Forest Park permit requirements, issuing department and fees]. Work in the parkway or street, or a connection at the main, typically requires additional public works approval [VERIFY]. Multi-unit and mixed-use buildings may have extra requirements [VERIFY]. Your contractor should pull permits and coordinate inspections.</p>
+<p>Sewer work in Forest Park needs a permit from the Forest Park Building Department (708-615-6285, building@forestpark.net), and contractors must register with the village. Work in the parkway or street, or a connection at the main, typically involves the Department of Streets and Public Improvements (708-615-6266) as well. Multi-unit and mixed-use buildings may have extra requirements, so ask the Building Department. Your contractor should pull permits and coordinate inspections.</p>
 
 <h2>Flood Control Assistance in Forest Park</h2>
-<p>If storm backups are your issue, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. [VERIFY: whether the Village of Forest Park currently offers any flood control, overhead sewer or backflow valve assistance program.] Ask before signing a contract, since programs usually require pre-approval.</p>
+<p>If storm backups are your issue, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Forest Park doesn't list a flood control or overhead sewer cost-share program online. Call the village before you start work, in case one is offered.</p>
 
 <h2>Forest Park Neighborhoods We Serve</h2>
 <p>Contractors in our network serve all of Forest Park (ZIP code 60130), including:</p>
@@ -209,11 +209,11 @@ FOREST_PARK = """
 
 FOREST_PARK_FAQS = [
     ("Do I need a permit for sewer repair in Forest Park?",
-     "<p>Yes, sewer repair and replacement generally require a Village of Forest Park permit and inspection [VERIFY: Forest Park permit requirements]. Rodding and camera inspections don't. Your contractor should obtain it.</p>"),
+     "<p>Yes, sewer repair and replacement require a permit from the Forest Park Building Department (708-615-6285) and an inspection. Rodding and camera inspections don't. Your contractor should obtain it.</p>"),
     ("I own a condo in Forest Park. Am I responsible for the sewer line?",
      "<p>Usually the shared sewer lateral is a common element maintained by the condo association, not individual owners, but it depends on your declaration. Report backups to the board or management right away and stop using water.</p>"),
     ("Who is responsible for the sewer line in Forest Park: me or the village?",
-     "<p>Property owners are generally responsible for the lateral from the building to the village main [VERIFY: Village of Forest Park policy]. The village maintains the main. A camera inspection shows where the problem is.</p>"),
+     "<p>Property owners generally own and maintain the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. For main-line problems, call the Department of Streets and Public Improvements at 708-615-6266. A camera inspection shows where the problem is.</p>"),
     ("Is the water in my basement from the sewer or the Des Plaines River?",
      "<p>Sewer backups come up through floor drains and smell like sewage. River or groundwater flooding usually seeps through walls or the floor and is clearer. The fixes are different, so it's worth knowing which you have.</p>"),
     ("Can one tenant cause a backup for the whole building?",
@@ -226,7 +226,7 @@ FOREST_PARK_FAQS = [
 # RIVER FOREST
 # ===========================================================================
 RIVER_FOREST = """
-<p>Sewer repair in River Forest usually means a long, old sewer line under a deep lot and some of the largest trees in the west suburbs. River Forest's homes, including Prairie School, Tudor Revival, Colonial Revival and Queen Anne houses, many from the 1890s through the 1930s [VERIFY: River Forest housing age figures], often sit well back from the street with mature landscaping, stone walks and long driveways. When the sewer acts up, a camera inspection first, and trenchless repair where possible, protects both the house and the grounds.</p>
+<p>Sewer repair in River Forest usually means a long, old sewer line under a deep lot and some of the largest trees in the west suburbs. River Forest's homes, including Prairie School, Tudor Revival, Colonial Revival and Queen Anne houses, about 42% of them built before 1940, often sit well back from the street with mature landscaping, stone walks and long driveways. When the sewer acts up, a camera inspection first, and trenchless repair where possible, protects both the house and the grounds.</p>
 
 <h2>River Forest Homes and Their Sewer Lines</h2>
 <h3>Long laterals on deep lots</h3>
@@ -247,16 +247,16 @@ RIVER_FOREST = """
 <li>Roots grow back and the line needs rodding every year</li>
 <li>A camera shows root-damaged joints. Lining or a spot repair seals them and ends the cycle without cutting the tree's roots.</li>
 </ol>
-<p>Parkway trees are typically village property, and digging near them may require village approval [VERIFY: River Forest parkway tree protection rules and forestry contact]. Trenchless methods usually avoid the issue.</p>
+<p>Parkway trees belong to the village, and work near them should be coordinated with the village's Public Works Department (708-366-8500). Trenchless methods usually avoid the issue.</p>
 
 <h2>Storm Backups in River Forest</h2>
-<p>Heavy rain can overload the sewers serving River Forest and push water up through basement floor drains [VERIFY: River Forest sewer type (combined/separate) and history of storm backups]. The village has undertaken sewer and stormwater improvements in recent years [VERIFY: description of recent River Forest sewer/stormwater projects]. If your basement backs up only during big storms, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term solution. Homes near the Des Plaines River may also deal with groundwater, which needs a sump pump and waterproofing rather than sewer work.</p>
+<p>River Forest's combined sewer system can back up into basements during heavy storms. That's why the village helps pay for flood control. In 2025, the village published a Stormwater Master Plan to reduce flooding. If your basement backs up only during big storms, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term solution. Homes near the Des Plaines River may also deal with groundwater, which needs a sump pump and waterproofing rather than sewer work.</p>
 
 <h2>River Forest Permits and Inspections</h2>
-<p>Sewer repair, replacement and flood control installations in River Forest require a village permit and inspection [VERIFY: Village of River Forest permit requirements, issuing department, fees and inspection steps]. Work in the right-of-way needs separate approval [VERIFY]. Your contractor should obtain permits, coordinate with village staff, and schedule inspections.</p>
+<p>Sewer repairs and cleanouts need a River Forest plumbing permit, signed by an Illinois-licensed plumber and applied for online. Plumbers working in the street or parkway must also post a $25,000 bond and carry at least $1 million in liability insurance. Questions go to Building &amp; Zoning at 708-714-3552. Your contractor should obtain permits, coordinate with village staff, and schedule inspections.</p>
 
 <h2>Flood Control Programs in River Forest</h2>
-<p>[VERIFY: whether the Village of River Forest currently offers a cost-share or rebate program for overhead sewers, backflow valves or other flood control, the amount, and how to apply.] If a program is available, get approval before work starts. The contractor can help with documentation.</p>
+<p>River Forest pays 50% of the cost of an overhead sewer or backflow valve, up to $4,000. High-risk locations get 80%, up to $6,000, or up to $7,500 where access is limited. The village also reimburses up to $7,500 for structural lateral repairs under the street through its Sewer Lateral Repair Reimbursement Program. Get approval before work starts. The contractor can help with documentation.</p>
 
 <h2>River Forest Neighborhoods We Serve</h2>
 <p>Contractors in our network serve all of River Forest (ZIP code 60305), including:</p>
@@ -272,15 +272,15 @@ RIVER_FOREST = """
 
 RIVER_FOREST_FAQS = [
     ("Do I need a permit for sewer repair in River Forest?",
-     "<p>Yes, sewer repair and replacement generally require a Village of River Forest permit and inspection, and right-of-way work needs separate approval [VERIFY: River Forest permit requirements]. Rodding and camera inspections don't.</p>"),
+     "<p>Yes, sewer repair and replacement need a River Forest plumbing permit and an inspection. The permit is signed by an Illinois-licensed plumber. Plumbers working in the street or parkway must also post a bond and carry liability insurance. Rodding and camera inspections don't.</p>"),
     ("Why does my River Forest sewer line keep getting roots?",
      "<p>Old clay pipe has joints every few feet, and large trees send roots into any joint that leaks. Rodding cuts them back but doesn't seal the joint. Lining or spot repairs seal the joints so roots can't return.</p>"),
     ("Is trenchless sewer repair a good option for River Forest homes?",
      "<p>Often, yes. Long laterals under mature trees, stone walks and driveways are exactly where trenchless repair saves the most. A camera inspection tells you if your line qualifies. Collapsed or sagging sections still need a dig.</p>"),
     ("Who is responsible for the sewer line in River Forest: me or the village?",
-     "<p>Homeowners are generally responsible for the lateral from the house to the village main [VERIFY: Village of River Forest policy]. The village maintains the main. A camera inspection with a locator shows where any problem is.</p>"),
+     "<p>The homeowner is generally responsible for the lateral. The village maintains the main and helps pay for structural repairs to the section under the roadway, up to $7,500, through its Sewer Lateral Repair Reimbursement Program. A camera inspection with a locator shows where any problem is.</p>"),
     ("Does River Forest offer an overhead sewer rebate?",
-     "<p>[VERIFY: current River Forest flood control program status.] If a program is available, pre-approval is usually required, so check before you sign a contract.</p>"),
+     "<p>Yes. River Forest pays 50% of the cost of an overhead sewer or backflow valve, up to $4,000, and 80% in high-risk locations, up to $6,000 (or $7,500 where access is limited). Get approval before work starts.</p>"),
     ("How long is a typical sewer line in a River Forest home?",
      "<p>It varies widely with the lot and setback. Many are longer than typical city laterals. A camera inspection measures the exact length and finds where each problem is.</p>"),
 ]

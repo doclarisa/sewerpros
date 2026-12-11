@@ -28,7 +28,7 @@ CONTACT = f"""
 
 CONTACT_FAQS = [
     ("How quickly will someone call me back?",
-     "<p>Within 15 minutes during business hours ({{HOURS}}). After hours, call {{CALL}} for the fastest response.</p>"),
+     "<p>Within 15 minutes during business hours ({{HOURS}}). After hours, leave a message at {{CALL}} or send the form, and we'll call first thing.</p>"),
     ("Is the estimate really free?",
      "<p>Yes. Talking through your problem and getting a quote is free. Paid services such as rodding are priced up front before any work begins.</p>"),
     ("Do you serve towns outside Oak Park, Berwyn, Forest Park and River Forest?",
@@ -50,8 +50,8 @@ ABOUT = f"""
 <h2>How We Choose Contractors</h2>
 <p>We only work with contractors who:</p>
 <ul>
-<li>Hold the licenses required for sewer work in Illinois and the towns they serve [VERIFY: describe the specific licenses checked]</li>
-<li>Carry current liability insurance [VERIFY: insurance minimums required of partners]</li>
+<li>Hold an Illinois plumbing license or work under a licensed plumber, as state law requires for sewer work, and are registered where the village requires it</li>
+<li>Carry general liability insurance (at least [VERIFY: your required minimum per occurrence, e.g. $1,000,000]) and workers' comp for their crew</li>
 <li>Pull permits for work that requires them</li>
 <li>Give written quotes before starting work</li>
 <li>Share camera footage with homeowners</li>
@@ -74,17 +74,17 @@ ABOUT_FAQS = [
     ("Who warranties the work?",
      "<p>The contractor who does the work provides the warranty. Get it in writing before work begins.</p>"),
     ("How do I verify a contractor's license?",
-     "<p>Ask for their license and certificate of insurance. You can check Illinois plumbing licenses through the Illinois Department of Public Health [VERIFY: correct state licensing lookup for sewer/plumbing contractors].</p>"),
+     "<p>Ask for their license and certificate of insurance. You can check an Illinois plumbing license with the Illinois Department of Public Health's Plumbing License Verification tool.</p>"),
 ]
 
 PRIVACY = f"""
-<p><strong>Effective date:</strong> [VERIFY: effective date]. This policy explains what information {C.BRAND} ("we," "us") collects through westsuburbssewerpros.com and by phone, how we use it, and your choices. [VERIFY: have this policy reviewed by a qualified attorney before launch.]</p>
+<p><strong>Effective date:</strong> [VERIFY: launch date, e.g. January 2, 2027]. This policy explains what information {C.BRAND} ("we," "us") collects through westsuburbssewerpros.com and by phone, how we use it, and your choices. [VERIFY: have this policy reviewed by a qualified attorney before launch.]</p>
 
 <h2>Information We Collect</h2>
 <ul>
 <li><strong>Information you give us</strong> through the estimate form: name, phone number, town, the problem you're having, urgency and your message.</li>
-<li><strong>Phone calls.</strong> We use a call-tracking phone number. Calls may be recorded for quality and lead-tracking purposes [VERIFY: whether calls are recorded; if so, keep this disclosure and add an in-call notice].</li>
-<li><strong>Technical data</strong> collected automatically, such as IP address, browser type, pages visited and referring site, through server logs and any analytics tools we use [VERIFY: list analytics/ad tools actually installed, e.g. Google Analytics].</li>
+<li><strong>Phone calls.</strong> We use a call-tracking phone number. Calls may be recorded for quality and lead-tracking purposes. If a call is recorded, you'll hear a notice at the start of the call, because Illinois requires consent from everyone on a recorded call. [VERIFY: if calls are not recorded, delete this item; if they are, turn on the in-call notice]</li>
+<li><strong>Technical data</strong> collected automatically, such as IP address, browser type, pages visited and referring site, through server logs. This site doesn't currently use analytics tools. If we add any, we'll list them here.</li>
 </ul>
 
 <h2>How We Use Your Information</h2>
@@ -96,16 +96,16 @@ PRIVACY = f"""
 </ul>
 
 <h2>How We Share Your Information</h2>
-<p>We share your request details with the independent contractor who will service it. That contractor uses your information to contact you and provide services, under their own privacy practices. We also use service providers that help operate the site, such as hosting, form delivery and call tracking, who process data on our behalf. We do not sell your personal information. [VERIFY: confirm no sale/sharing for cross-context advertising; update if ad pixels are added.]</p>
+<p>We share your request details with the independent contractor who will service it. That contractor uses your information to contact you and provide services, under their own privacy practices. We also use service providers that help operate the site, such as hosting, form delivery and call tracking, who process data on our behalf. We do not sell your personal information or share it for cross-context advertising.</p>
 
 <h2>Form Processing</h2>
-<p>Our estimate form is delivered by a third-party form service that emails your submission to us [VERIFY: name the form provider actually used, e.g. FormSubmit].</p>
+<p>Form submissions are delivered by FormSubmit (formsubmit.co), which emails your submission to us.</p>
 
 <h2>Cookies</h2>
 <p>The site itself does not require cookies to work. Analytics or advertising tools, if used, may set cookies. You can block or delete cookies in your browser settings.</p>
 
 <h2>Data Retention</h2>
-<p>We keep lead information only as long as needed to handle your request and for reasonable business records [VERIFY: retention period].</p>
+<p>We keep request details for up to 24 months, then delete them.</p>
 
 <h2>Your Choices</h2>
 <p>To ask what information we have about you, or to ask us to delete it or stop contacting you, call {{{{CALL}}}} or email {{{{EMAIL}}}}. We'll respond within a reasonable time.</p>
