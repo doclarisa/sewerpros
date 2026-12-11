@@ -4,3 +4,6 @@ __pycache__/
 Thumbs.db
 .claude/settings.local.json
 photos-original/
+/*.png
+/*.jpg
+/*.jpeg

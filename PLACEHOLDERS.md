@@ -22,7 +22,6 @@ Each still shows a generated SVG placeholder. Save the real photo as `assets/ima
 |---|---|---|---|
 | `sewer-line-repair-excavation-berwyn.webp` | Open trench in a front yard showing an old clay tile sewer pipe next to new PVC pipe | Sewer line repair excavation exposing old clay tile pipe in Berwyn, IL | /sewer-line-repair/ |
 | `sewer-backup-basement-floor-drain-berwyn.webp` | Basement floor drain with standing water around it in an older brick bungalow basement | Sewer backup in a basement floor drain in a Berwyn, IL brick bungalow | /sewer-backup-basement/ |
-| `sewer-repair-oak-park-il.webp` | Oak Park street with a Victorian or Prairie home, parkway trees and a sewer contractor truck | Sewer repair crew working at an older home in Oak Park, IL | /oak-park-il/ |
 | `sewer-line-replacement-cost-trench.webp` | Narrow trench across a front lawn with new PVC sewer pipe, shoring and a small excavator | Sewer line replacement trench in a west suburban front yard near Oak Park, IL | /guides/sewer-line-replacement-cost/ |
 | `overhead-sewer-cost-ejector-pump.webp` | New sewage ejector pump being lowered into a basement pit, with discharge piping | Overhead sewer ejector pump and pit in a west suburban basement | /guides/overhead-sewer-cost/ |
 | `overhead-sewer-cost-basement-trench.webp` | Basement concrete floor saw-cut and opened in a line from the floor drain to a new ejector pit | Overhead sewer installation trench in a basement floor in Berwyn, IL | /guides/overhead-sewer-cost/ |
