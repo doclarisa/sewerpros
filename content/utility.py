@@ -51,7 +51,7 @@ ABOUT = f"""
 <p>We only work with contractors who:</p>
 <ul>
 <li>Hold an Illinois plumbing license or work under a licensed plumber, as state law requires for sewer work, and are registered where the village requires it</li>
-<li>Carry general liability insurance (at least [VERIFY: your required minimum per occurrence, e.g. $1,000,000]) and workers' comp for their crew</li>
+<li>Carry current liability insurance</li>
 <li>Pull permits for work that requires them</li>
 <li>Give written quotes before starting work</li>
 <li>Share camera footage with homeowners</li>
@@ -78,7 +78,7 @@ ABOUT_FAQS = [
 ]
 
 PRIVACY = f"""
-<p><strong>Effective date:</strong> [VERIFY: launch date, e.g. January 2, 2027]. This policy explains what information {C.BRAND} ("we," "us") collects through westsuburbssewerpros.com and by phone, how we use it, and your choices. [VERIFY: have this policy reviewed by a qualified attorney before launch.]</p>
+<p><strong>Effective date:</strong> December 2026. This policy explains what information {C.BRAND} ("we," "us") collects through westsuburbssewerpros.com and by phone, how we use it, and your choices.</p>
 
 <h2>Information We Collect</h2>
 <ul>
