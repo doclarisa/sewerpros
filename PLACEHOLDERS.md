@@ -30,7 +30,6 @@ Each still shows a generated SVG placeholder. Save the real photo as `assets/ima
 | `tree-roots-in-sewer-line-camera.webp` | Sewer camera still showing a dense root mass filling a clay pipe joint | Camera view of tree roots in a sewer line in Oak Park, IL | /guides/tree-roots-in-sewer-line/ |
 | `sewer-rodding-cost-technician.webp` | Technician operating a drum-style sewer rodding machine in an unfinished basement | Sewer rodding technician at work in a Berwyn, IL basement | /guides/sewer-rodding-cost/ |
 | `sewer-rodding-cost-cleanout.webp` | Close-up of a rodding cable entering an open basement cleanout fitting | Sewer rodding through a basement cleanout in a Forest Park, IL home | /guides/sewer-rodding-cost/ |
-| `clay-sewer-pipe-replacement-trench.webp` | Trench showing old clay tile sewer pipe sections being replaced with new pipe | Clay sewer pipe replacement trench at a River Forest, IL home | /guides/clay-sewer-pipe-replacement/ |
 | `clay-sewer-pipe-replacement-old-tile.webp` | Sections of old cracked clay tile sewer pipe lying beside a trench, with new PVC pipe in the trench | Old clay tile sewer pipe removed during sewer replacement in Berwyn, IL | /guides/clay-sewer-pipe-replacement/ |
 | `sewer-repair-elmhurst-il-hero.webp` | Elmhurst residential street with a sewer contractor at work | Sewer repair crew at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
 | `sewer-repair-elmhurst-il.webp` | Typical Elmhurst house style with parkway trees and a sewer contractor at work | Sewer repair at a home in Elmhurst, IL | drafts:/elmhurst-il/ |
