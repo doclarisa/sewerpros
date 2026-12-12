@@ -150,6 +150,7 @@ PAGES = [
      "title": "Contact Us | Free Sewer Repair Estimate | West Suburbs",
      "meta": "Contact West Suburbs Sewer Pros for a free sewer repair estimate in Oak Park, Berwyn, Forest Park &amp; River Forest. Call {{PHONE}}.",
      "h1": "Contact West Suburbs Sewer Pros",
+     "hero_img": ("contact-sewer-technician-homeowner-porch", "Local sewer technician talking with a homeowner on the front porch of a brick bungalow", "Technician at a homeowner's front door"),
      "lede": "Call {{CALL}} for the fastest help, or send the form and we'll call you back within 15 minutes during business hours.",
      "body": CONTACT, "faqs": CONTACT_FAQS, "faq_heading": "Contact FAQ",
      "cta_heading": "Ready When You Are"},
