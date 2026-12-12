@@ -311,7 +311,7 @@ def render(page, draft=False):
     hero_img = ""
     if page.get("hero_img"):
         stem, alt, label = page["hero_img"]
-        hero_img = f'<div class="hero-img">{figure(stem, alt, label)}</div>'
+        hero_img = f'<div class="hero-img">{figure(stem, alt, label, eager=True)}</div>'
 
     trust = "".join(f"<li>{t}</li>" for t in C.TRUST)
     hero = f"""
