@@ -158,7 +158,7 @@ def form(page):
     p_opts = "".join(
         f'<option{" selected" if p == sel_problem else ""}>{p}</option>' for p in C.FORM_PROBLEMS)
     u_opts = "".join(
-        f'<label class="radio"><input type="radio" name="Urgent" value="{u}" required> {u}</label>'
+        f'<label class="radio"><input type="radio" name="Urgent" value="{u}"> {u}</label>'
         for u in C.FORM_URGENCY)
     return f"""
 <aside class="estimate" id="estimate" aria-labelledby="estimate-h">
@@ -179,13 +179,14 @@ def form(page):
       <label for="f-email">Email <span class="opt">(optional)</span></label>
       <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email">
       <label for="f-town">Town</label>
-      <select id="f-town" name="Town" required><option value="">Choose your town</option>{t_opts}</select>
+      <select id="f-town" name="Town"><option value="">Choose your town</option>{t_opts}</select>
       <label for="f-problem">Problem</label>
-      <select id="f-problem" name="Problem" required><option value="">What's going on?</option>{p_opts}</select>
+      <select id="f-problem" name="Problem"><option value="">What's going on?</option>{p_opts}</select>
       <fieldset><legend>Urgent?</legend>{u_opts}</fieldset>
       <label for="f-msg">Message <span class="opt">(optional)</span></label>
       <textarea id="f-msg" name="Message" rows="3" placeholder="e.g. water coming up through the floor drain"></textarea>
       <button class="btn btn-submit" type="submit">Get My Free Estimate</button>
+      <p class="form-msg" role="alert" hidden></p>
       <p class="fine">We'll call you within 15 minutes during business hours. By submitting, you agree to be contacted about your request. <a href="/privacy-policy/">Privacy policy</a>.</p>
     </form>
   </div>
@@ -294,16 +295,20 @@ JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(
       "var n=document.getElementById('nav'),o=n.classList.toggle('open');"
       "this.setAttribute('aria-expanded',o)});"
       # Fast form submit: send in the background (keepalive survives navigation)
-      # and go to the thank-you page as soon as FormSubmit confirms, or after
+      # and go to the thank-you page as soon as Web3Forms confirms, or after
       # FORM_MAX_WAIT ms at most. If the request fails, fall back to a normal post.
+      # A missing required field shows a plain message under the button.
       "document.querySelectorAll('form[data-ajax]').forEach(function(f){"
+      "var b=f.querySelector('[type=submit]'),m=f.querySelector('.form-msg');"
+      "function say(t){if(m){m.textContent=t;m.hidden=!t}}"
+      "f.addEventListener('invalid',function(e){say('Please add your '+(e.target.name||'details').toLowerCase()+' so we can call you back.')},true);"
       "f.addEventListener('submit',function(e){"
-      "if(!window.fetch||!window.FormData)return;e.preventDefault();"
-      "var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending\u2026';"
+      "if(!window.fetch||!window.FormData)return;e.preventDefault();say('');"
+      "var done=0;b.disabled=true;b.textContent='Sending\u2026';"
       "function go(){if(!done){done=1;location.href=f.dataset.next}}"
-      "fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
-      ".then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;go()})"
-      ".catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});"
+      "function post(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}}"
+      "try{fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
+      ".then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;go()}).catch(post)}catch(x){post()}"
       "setTimeout(go," + str(C.FORM_MAX_WAIT) + ")})});")
 
 
