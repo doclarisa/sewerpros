@@ -10,7 +10,7 @@ _guide_list = "".join(
     f'<li><a href="/guides/{g["slug"]}/">{g["name"]}</a>: {g["blurb"]}</li>' for g in C.GUIDES)
 
 BODY = f"""
-<p>If you need sewer repair in Oak Park, Berwyn, Forest Park or River Forest, start with a phone call. Tell us what you're seeing: a gurgling floor drain, a slow basement toilet, or water coming up where it shouldn't. We'll connect you with a licensed, insured local sewer contractor who can usually come out the same day. Most people find us by searching "sewer line repair near me" while something is going wrong, so here are the most important things first.</p>
+<p>If you need sewer repair in Oak Park, Berwyn, Forest Park, River Forest or Elmwood Park, start with a phone call. Tell us what you're seeing: a gurgling floor drain, a slow basement toilet, or water coming up where it shouldn't. We'll connect you with a licensed, insured local sewer contractor who can usually come out the same day. Most people find us by searching "sewer line repair near me" while something is going wrong, so here are the most important things first.</p>
 
 <div class="callout">
 <p><strong>If sewage is coming up right now:</strong></p>
@@ -31,8 +31,9 @@ BODY = f"""
 <section id="areas">
 <h2>Sewer Line Repair Near Me: Towns We Serve</h2>
 <p>We focus on a small group of neighboring towns so the contractors in our network know the local housing, the sewer systems and the village permit offices. Each town page covers local details.</p>
+{{{{AREAMAP}}}}
 <div class="cards">{_town_cards}</div>
-<p>Live just outside these towns? Call anyway. If a contractor in our network covers your street, we'll connect you. If not, we'll tell you.</p>
+<p>Live just outside these towns, in Maywood, Melrose Park or another nearby suburb? Call anyway. If a contractor in our network covers your street, we'll connect you. If not, we'll tell you.</p>
 </section>
 
 {{{{IMG:brick-bungalow-sewer-repair-oak-park|Excavation for sewer line repair in front of a brick bungalow in Oak Park, IL|Older brick bungalow on a west-suburb street with a small excavation in the front yard for sewer repair}}}}
@@ -51,7 +52,7 @@ BODY = f"""
 <p>These towns are known for their old street trees, and the parkway is often exactly where your sewer line runs. Roots find the moisture leaking from clay joints, grow inside, and catch toilet paper and grease until the line clogs. Rodding cuts the roots back, but they usually grow back, so repeat backups are common. See <a href="/guides/tree-roots-in-sewer-line/">tree roots in sewer lines</a>.</p>
 
 <h3>Combined sewers and heavy-rain backups</h3>
-<p>All four towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. In a heavy storm, those mains can fill faster than they drain. When the sewer under the street fills above the level of your basement floor drain, sewage can push back up into the house, even if your own pipe is in perfect shape. That's why flood control such as an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve matters here.</p>
+<p>These towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. In a heavy storm, those mains can fill faster than they drain. When the sewer under the street fills above the level of your basement floor drain, sewage can push back up into the house, even if your own pipe is in perfect shape. That's why flood control such as an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve matters here.</p>
 
 <h3>Cast iron inside the house</h3>
 <p>Inside the house, older homes usually have cast iron stacks and drain lines under the basement floor. After many decades, cast iron can scale up inside, rust through along the bottom, or crack, which causes slow drains and odors even when the outside line is fine. A camera inspection shows which section is actually causing the trouble.</p>

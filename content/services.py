@@ -374,6 +374,7 @@ OVERHEAD_BODY = """
 <li><strong><a href="/berwyn-il/">Berwyn</a>:</strong> the Residential Flood Mitigation Shared Cost Program has paid 50%, up to $3,500, for overhead sewers, modified overhead sewers and backflow valves. A Cook County-funded expansion raised the caps for some work and opened it to properties that aren't owner-occupied. Call the Engineering Division at 708-788-2660 ext. 6434 to confirm what's offered now.</li>
 <li><strong><a href="/forest-park-il/">Forest Park</a>:</strong> no flood control cost-share program is listed online. Call the village before you start work, in case one is offered.</li>
 <li><strong><a href="/river-forest-il/">River Forest</a>:</strong> pays 50% of the cost, up to $4,000. High-risk locations get 80%, up to $6,000, or up to $7,500 where access is limited.</li>
+<li><strong><a href="/elmwood-park-il/">Elmwood Park</a>:</strong> the village has helped pay for home flood control systems in the past. Call Village Hall at 708-452-7300 to ask what's offered now before you start work.</li>
 </ul>
 <p>The contractor you're connected with can usually help with the paperwork and the inspection the program requires.</p>
 
@@ -393,7 +394,7 @@ OVERHEAD_FAQS = [
     ("Do I need a permit for an overhead sewer conversion?",
      "<p>Yes. Each of the four villages requires a plumbing permit and inspection for an overhead sewer conversion, and the rebate programs require the permits and a passed final inspection.</p>"),
     ("Does my village offer an overhead sewer rebate?",
-     "<p>Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500, with higher caps under a Cook County-funded expansion (call 708-788-2660 ext. 6434 to confirm what's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Check with your village before signing a contract, since many programs require pre-approval.</p>"),
+     "<p>Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500, with higher caps under a Cook County-funded expansion (call 708-788-2660 ext. 6434 to confirm what's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Elmwood Park: has helped in the past, so call 708-452-7300 to ask. Check with your village before signing a contract, since many programs require pre-approval.</p>"),
     ("What is a modified overhead sewer?",
      "<p>A modified overhead sewer keeps the existing low sewer exit but removes all gravity drains from the basement floor. Basement fixtures drain to an ejector pit and are pumped above flood level before dropping into the existing line. It often needs less outside digging than a full conversion.</p>"),
     ("How do I know if my house has an overhead sewer?",
@@ -432,7 +433,7 @@ BACKUP_BODY = """
 <h3>A blocked sewer lateral</h3>
 <p>This is the most common cause in dry weather. Tree roots, grease, wipes and debris build up in the line between your house and the main, and eventually nothing gets through. It often shows up first as gurgling or a slow floor drain, and it's fixed by <a href="/sewer-rodding/">sewer rodding</a>, then a camera.</p>
 <h3>Overloaded combined sewers during heavy rain</h3>
-<p>All four towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. A big storm can fill it faster than it drains, and the water rises up house laterals into basements. This is why whole blocks can flood at once.</p>
+<p>These towns are served mainly by combined sewers, where one pipe carries both household wastewater and street runoff. A big storm can fill it faster than it drains, and the water rises up house laterals into basements. This is why whole blocks can flood at once.</p>
 <h3>A broken or collapsed sewer line</h3>
 <p>A cracked, sagging or collapsed pipe slows flow until it backs up. The camera finds it. The fix is <a href="/sewer-line-repair/">sewer line repair</a> or <a href="/trenchless-sewer-repair/">trenchless lining</a>.</p>
 <h3>Ejector or sump pump failure</h3>

@@ -22,7 +22,8 @@ CONTACT = f"""
 </ul>
 
 <h2>Service Area</h2>
-<p>{C.TAGLINE}: {_towns}, IL. See <a href="/#areas">all areas we serve</a>.</p>
+<p>{C.TAGLINE}: {_towns}, IL. We can often help in nearby Maywood and Melrose Park too, so call and ask. See <a href="/#areas">all areas we serve</a>.</p>
+{{{{AREAMAP}}}}
 <p>We are a referral service and do not have a public office. {C.DISCLOSURE}</p>
 """
 
@@ -31,7 +32,7 @@ CONTACT_FAQS = [
      "<p>Within 15 minutes during business hours ({{HOURS}}). After hours, leave a message at {{CALL}} or send the form, and we'll call first thing.</p>"),
     ("Is the estimate really free?",
      "<p>Yes. Talking through your problem and getting a quote is free. Paid services such as rodding are priced up front before any work begins.</p>"),
-    ("Do you serve towns outside Oak Park, Berwyn, Forest Park and River Forest?",
+    ("Do you serve towns outside Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park?",
      "<p>Call and ask. If a licensed contractor in our network covers your area, we'll connect you. If not, we'll tell you.</p>"),
     ("Will my information be shared?",
      "<p>Only with the contractor who will handle your request. See our <a href=\"/privacy-policy/\">privacy policy</a>.</p>"),
