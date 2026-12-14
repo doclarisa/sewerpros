@@ -576,7 +576,7 @@ PAGES = [
          service_schema={"name": "Sewer Rodding", "type": "Sewer and drain rodding"},
          cta_heading="Backed Up? Get Your Line Rodded Today"),
     page("sewer-camera-inspection",
-         title="Sewer Camera Inspection &amp; Scope | Oak Park Area",
+         title="Sewer Camera Inspection Near Me | Oak Park Area",
          meta="Sewer camera and sewer scope inspections in Oak Park, Berwyn, Forest Park &amp; River Forest. Buying an older home? Scope it first. Call {{PHONE}}.",
          h1="Sewer Camera Inspection in Oak Park &amp; the West Suburbs",
          lede="See what's really inside your sewer line before you pay for a repair, or before you buy an older home. Free quote: {{CALL}}.",
