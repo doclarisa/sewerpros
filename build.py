@@ -80,9 +80,13 @@ def area_map():
             f'<a href="/{t["slug"]}/"><rect x="{x}" y="{y}" width="{w}" height="{h}" class="town"/>'
             f'<text x="{x + w // 2}" y="{ly}" class="tname">{t["name"]}</text></a>')
     svg = (
-        '<svg viewBox="0 0 430 350" role="img" aria-labelledby="amap-t" class="amap">'
+        '<svg viewBox="-80 0 510 350" role="img" aria-labelledby="amap-t" class="amap">'
         '<title id="amap-t">Service area: River Forest and Forest Park west of Harlem Avenue, '
-        'Oak Park and Berwyn east of Harlem, divided by Roosevelt Road</title>'
+        'Oak Park and Berwyn east of Harlem, divided by Roosevelt Road. Maywood, just west '
+        'across the Des Plaines River, is a nearby town we can often help</title>'
+        '<rect x="-72" y="90" width="100" height="140" class="near"/>'
+        '<text x="-22" y="156" class="nname">Maywood</text>'
+        '<text x="-22" y="174" class="lbl nsub">nearby</text>'
         + "".join(shapes) +
         '<path d="M58 34 q-10 40 0 80 t0 80 t0 80 t0 80" class="river"/>'
         '<text x="40" y="190" class="lbl" transform="rotate(-90 40 190)">Des Plaines River</text>'

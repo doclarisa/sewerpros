@@ -22,7 +22,7 @@ CONTACT = f"""
 </ul>
 
 <h2>Service Area</h2>
-<p>{C.TAGLINE}: {_towns}, IL. See <a href="/#areas">all areas we serve</a>.</p>
+<p>{C.TAGLINE}: {_towns}, IL. We can often help in nearby Maywood too, so call and ask. See <a href="/#areas">all areas we serve</a>.</p>
 {{{{AREAMAP}}}}
 <p>We are a referral service and do not have a public office. {C.DISCLOSURE}</p>
 """
