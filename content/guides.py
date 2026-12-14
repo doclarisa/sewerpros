@@ -144,7 +144,7 @@ OVERHEAD_COST = """
 <p>Some west suburbs have offered cost-share programs for flood control. Details, funding and eligibility change, so check before you sign:</p>
 <ul>
 <li><a href="/oak-park-il/">Oak Park</a>: 50% of the cost, up to $3,500, for owner-occupied homes of 1 to 4 units</li>
-<li><a href="/berwyn-il/">Berwyn</a>: 50%, up to $3,500, for owner-occupied homes of 1 to 3 units (check whether it's taking applications)</li>
+<li><a href="/berwyn-il/">Berwyn</a>: 50%, up to $3,500; a Cook County-funded expansion raised some caps and dropped the owner-occupancy rule (call 708-788-2660 ext. 6434 to confirm what's open)</li>
 <li><a href="/forest-park-il/">Forest Park</a>: no program listed online; call the village before you start</li>
 <li><a href="/river-forest-il/">River Forest</a>: 50% up to $4,000, or 80% up to $6,000 in high-risk locations ($7,500 where access is limited)</li>
 </ul>

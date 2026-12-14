@@ -127,7 +127,7 @@ BERWYN = """
 <p>Berwyn is a city, so permits go through the City of Berwyn rather than a village hall. Sewer work needs permits from the Berwyn Building Department (buildingpermits@berwyn-il.gov). The plumber must hold an Illinois license and be registered with the City of Berwyn, and city inspections are required. Work in the parkway or street generally needs city approval as well. Your contractor should obtain the permit and schedule the inspection. You shouldn't have to go to City Hall yourself.</p>
 
 <h2>Overhead Sewer Rebates in Berwyn</h2>
-<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 3 units, and the city waives the building permit fee for program projects. The program also asks homeowners to disconnect downspouts from the sewer (or get a waiver). Apply before any work starts, and ask the Engineering Division whether it's taking applications now.</p>
+<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, and a Cook County-funded expansion raised some caps and opened it to properties that aren't owner-occupied, and the city waives the building permit fee for program projects. The program also asks homeowners to disconnect downspouts from the sewer (or get a waiver). Apply before any work starts, and ask the Engineering Division whether it's taking applications now.</p>
 
 <h2>Berwyn Neighborhoods We Serve</h2>
 <p>Contractors in our network serve all of Berwyn (ZIP code 60402), including:</p>
@@ -148,7 +148,7 @@ BERWYN_FAQS = [
     ("Why does my Berwyn basement flood when it storms but not otherwise?",
      "<p>That pattern points to the street sewer surcharging during heavy rain, not a blockage in your own line. An overhead sewer or backflow valve is the fix. If it also backs up in dry weather, you likely have roots or a broken pipe as well.</p>"),
     ("Does Berwyn have an overhead sewer rebate program?",
-     "<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 3 units. Ask the Engineering Division whether it's taking applications, and apply before any work starts.</p>"),
+     "<p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, and a Cook County-funded expansion opened it to properties that aren't owner-occupied. Ask the Engineering Division whether it's taking applications, and apply before any work starts.</p>"),
     ("Who pays for the sewer repair in a Berwyn two-flat?",
      "<p>Typically the building owner, since the lateral serves the whole building. If you rent, report the backup to your landlord right away and stop using water until the line is cleared.</p>"),
     ("Who is responsible for the sewer line in Berwyn: me or the city?",
