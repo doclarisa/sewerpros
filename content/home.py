@@ -31,6 +31,7 @@ BODY = f"""
 <section id="areas">
 <h2>Sewer Line Repair Near Me: Towns We Serve</h2>
 <p>We focus on a small group of neighboring towns so the contractors in our network know the local housing, the sewer systems and the village permit offices. Each town page covers local details.</p>
+{{{{AREAMAP}}}}
 <div class="cards">{_town_cards}</div>
 <p>Live just outside these towns? Call anyway. If a contractor in our network covers your street, we'll connect you. If not, we'll tell you.</p>
 </section>

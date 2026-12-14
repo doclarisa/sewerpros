@@ -57,6 +57,52 @@ def figure(stem, alt, label, eager=False):
             f'width="1200" height="800" {loading} decoding="async"></figure>')
 
 
+# --------------------------------------------------------------------------
+# Service-area map: a tiny inline SVG (no requests, no API key). The live
+# Google map loads only when someone taps "Open interactive map".
+# --------------------------------------------------------------------------
+AREA_TOWNS = {  # slug: (x, y, w, h, label_y) in a simplified, not-to-scale layout
+    "river-forest-il": (60, 40, 140, 90, 90),
+    "forest-park-il": (60, 130, 140, 130, 200),
+    "oak-park-il": (200, 40, 140, 170, 130),
+    "berwyn-il": (200, 210, 140, 120, 275),
+}
+MAP_EMBED = "https://www.google.com/maps?q=Oak+Park,+IL&z=12&output=embed"
+
+
+def area_map():
+    shapes = []
+    for t in C.TOWNS:
+        if t["slug"] not in AREA_TOWNS:
+            continue
+        x, y, w, h, ly = AREA_TOWNS[t["slug"]]
+        shapes.append(
+            f'<a href="/{t["slug"]}/"><rect x="{x}" y="{y}" width="{w}" height="{h}" class="town"/>'
+            f'<text x="{x + w // 2}" y="{ly}" class="tname">{t["name"]}</text></a>')
+    svg = (
+        '<svg viewBox="0 0 430 350" role="img" aria-labelledby="amap-t" class="amap">'
+        '<title id="amap-t">Service area: River Forest and Forest Park west of Harlem Avenue, '
+        'Oak Park and Berwyn east of Harlem, divided by Roosevelt Road</title>'
+        + "".join(shapes) +
+        '<path d="M58 34 q-10 40 0 80 t0 80 t0 80 t0 80" class="river"/>'
+        '<text x="40" y="190" class="lbl" transform="rotate(-90 40 190)">Des Plaines River</text>'
+        '<line x1="200" y1="28" x2="200" y2="342" class="st"/>'
+        '<text x="204" y="342" class="lbl">Harlem Ave</text>'
+        '<line x1="50" y1="40" x2="352" y2="40" class="st"/>'
+        '<text x="356" y="44" class="lbl">North Ave</text>'
+        '<line x1="50" y1="210" x2="352" y2="210" class="st"/>'
+        '<text x="356" y="214" class="lbl">Roosevelt Rd</text>'
+        '<text x="356" y="130" class="lbl">Chicago &#8594;</text>'
+        '</svg>')
+    return (
+        '<figure class="area-map">'
+        f'<div class="map-box">{svg}</div>'
+        '<figcaption>Simplified map, not to scale. Tap a town for local details. '
+        f'<button type="button" class="map-load" data-src="{MAP_EMBED}">Open interactive map</button>'
+        f'<noscript><a href="https://www.google.com/maps/search/Oak+Park,+IL">View on Google Maps</a></noscript>'
+        '</figcaption></figure>')
+
+
 def tokens(s):
     """Expand content tokens into HTML."""
     if not s:
@@ -65,6 +111,7 @@ def tokens(s):
     s = s.replace("{{PHONE}}", C.PHONE_DISPLAY).replace("{{TEL}}", C.PHONE_TEL)
     s = s.replace("{{EMAIL}}", C.PUBLIC_EMAIL).replace("{{HOURS}}", C.BUSINESS_HOURS)
     s = IMG_RE.sub(lambda m: figure(m.group(1), m.group(2), m.group(3)), s)
+    s = s.replace("{{AREAMAP}}", area_map())
     s = VERIFY_RE.sub(lambda m: f'<mark class="verify">[VERIFY: {m.group(1)}]</mark>', s)
     return s
 
@@ -298,7 +345,11 @@ def schema(page):
 with open(os.path.join(ROOT, "assets", "style.css"), encoding="utf-8") as fh:
     CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", fh.read(), flags=re.S))
 
-JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(){"
+JS = ("document.querySelectorAll('.map-load').forEach(function(b){b.addEventListener('click',function(){"
+      "var f=document.createElement('iframe');f.src=b.dataset.src;f.title='Map of Oak Park, Berwyn, Forest Park and River Forest, IL';"
+      "f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.className='map-frame';"
+      "var box=b.closest('.area-map').querySelector('.map-box');box.innerHTML='';box.appendChild(f);b.remove()})});"
+      "document.querySelector('.menu-toggle').addEventListener('click',function(){"
       "var n=document.getElementById('nav'),o=n.classList.toggle('open');"
       "this.setAttribute('aria-expanded',o)});"
       # Fast form submit: send in the background (keepalive survives navigation)

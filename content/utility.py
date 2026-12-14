@@ -23,6 +23,7 @@ CONTACT = f"""
 
 <h2>Service Area</h2>
 <p>{C.TAGLINE}: {_towns}, IL. See <a href="/#areas">all areas we serve</a>.</p>
+{{{{AREAMAP}}}}
 <p>We are a referral service and do not have a public office. {C.DISCLOSURE}</p>
 """
 
