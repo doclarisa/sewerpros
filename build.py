@@ -193,13 +193,20 @@ def form(page):
 </aside>"""
 
 
+def heading_case(t):
+    """Title-case a short label for a heading, keeping small words lowercase."""
+    small = {"and", "or", "of", "the", "in", "a", "an", "to", "for"}
+    return " ".join(w if (i and w in small) else w[:1].upper() + w[1:]
+                    for i, w in enumerate(t.split(" ")))
+
+
 def service_town_block(page):
     """Every service page links to every town page."""
     s = page["service_ref"]
     cards = "".join(
         f'<div class="card"><h3><a href="/{t["slug"]}/">{s["short"]} in {t["name"]}, IL</a></h3>'
         f'<p>{t["blurb"]}</p></div>' for t in C.TOWNS)
-    return (f'<section><h2>{s["short"]} Across Oak Park &amp; the West Suburbs</h2>'
+    return (f'<section><h2>{heading_case(s["short"])} Across Oak Park &amp; the West Suburbs</h2>'
             f'<p>Contractors in our network serve these towns. Each town page covers local housing, '
             f'permits and common sewer problems.</p><div class="cards">{cards}</div></section>')
 
