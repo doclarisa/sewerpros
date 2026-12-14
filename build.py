@@ -62,6 +62,7 @@ def figure(stem, alt, label, eager=False):
 # Google map loads only when someone taps "Open interactive map".
 # --------------------------------------------------------------------------
 AREA_TOWNS = {  # slug: (x, y, w, h, label_y) in a simplified, not-to-scale layout
+    "elmwood-park-il": (60, -60, 140, 100, -5),
     "river-forest-il": (60, 40, 140, 90, 90),
     "forest-park-il": (60, 130, 140, 130, 200),
     "oak-park-il": (200, 40, 140, 170, 130),
@@ -80,23 +81,28 @@ def area_map():
             f'<a href="/{t["slug"]}/"><rect x="{x}" y="{y}" width="{w}" height="{h}" class="town"/>'
             f'<text x="{x + w // 2}" y="{ly}" class="tname">{t["name"]}</text></a>')
     svg = (
-        '<svg viewBox="-80 0 510 350" role="img" aria-labelledby="amap-t" class="amap">'
-        '<title id="amap-t">Service area: River Forest and Forest Park west of Harlem Avenue, '
-        'Oak Park and Berwyn east of Harlem, divided by Roosevelt Road. Maywood, just west '
-        'across the Des Plaines River, is a nearby town we can often help</title>'
+        '<svg viewBox="-80 -70 510 420" role="img" aria-labelledby="amap-t" class="amap">'
+        '<title id="amap-t">Service area: Elmwood Park north of North Avenue; River Forest and '
+        'Forest Park west of Harlem Avenue; Oak Park and Berwyn east of Harlem, divided by Roosevelt Road. '
+        'Melrose Park and Maywood, just west across the Des Plaines River, are nearby towns we can often help</title>'
+        '<rect x="-72" y="-50" width="100" height="120" class="near"/>'
+        '<text x="-22" y="0" class="nname">Melrose</text>'
+        '<text x="-22" y="17" class="nname">Park</text>'
+        '<text x="-22" y="34" class="lbl nsub">nearby</text>'
         '<rect x="-72" y="90" width="100" height="140" class="near"/>'
         '<text x="-22" y="156" class="nname">Maywood</text>'
         '<text x="-22" y="174" class="lbl nsub">nearby</text>'
         + "".join(shapes) +
-        '<path d="M58 34 q-10 40 0 80 t0 80 t0 80 t0 80" class="river"/>'
-        '<text x="40" y="190" class="lbl" transform="rotate(-90 40 190)">Des Plaines River</text>'
-        '<line x1="200" y1="28" x2="200" y2="342" class="st"/>'
+        '<path d="M58 -66 q-10 40 0 80 t0 80 t0 80 t0 80 t0 80" class="river"/>'
+        '<text x="40" y="140" class="lbl" transform="rotate(-90 40 140)">Des Plaines River</text>'
+        '<line x1="200" y1="-66" x2="200" y2="342" class="st"/>'
         '<text x="204" y="342" class="lbl">Harlem Ave</text>'
         '<line x1="50" y1="40" x2="352" y2="40" class="st"/>'
         '<text x="356" y="44" class="lbl">North Ave</text>'
         '<line x1="50" y1="210" x2="352" y2="210" class="st"/>'
         '<text x="356" y="214" class="lbl">Roosevelt Rd</text>'
         '<text x="356" y="130" class="lbl">Chicago &#8594;</text>'
+        '<text x="212" y="-5" class="lbl">Chicago &#8594;</text>'
         '</svg>')
     return (
         '<figure class="area-map">'
@@ -279,7 +285,7 @@ def guide_service_box(page):
     s = page["service_ref"]
     return (f'<div class="note"><strong>Need help now?</strong> See our '
             f'<a href="/{s["slug"]}/">{s["name"]}</a> page, or call {{{{CALL}}}} '
-            f'for a free estimate in Oak Park, Berwyn, Forest Park or River Forest.</div>')
+            f'for a free estimate in Oak Park, Berwyn, Forest Park, River Forest or Elmwood Park.</div>')
 
 
 # --------------------------------------------------------------------------
@@ -350,7 +356,7 @@ with open(os.path.join(ROOT, "assets", "style.css"), encoding="utf-8") as fh:
     CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", fh.read(), flags=re.S))
 
 JS = ("document.querySelectorAll('.map-load').forEach(function(b){b.addEventListener('click',function(){"
-      "var f=document.createElement('iframe');f.src=b.dataset.src;f.title='Map of Oak Park, Berwyn, Forest Park and River Forest, IL';"
+      "var f=document.createElement('iframe');f.src=b.dataset.src;f.title='Map of Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park, IL';"
       "f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.className='map-frame';"
       "var box=b.closest('.area-map').querySelector('.map-box');box.innerHTML='';box.appendChild(f);b.remove()})});"
       "document.querySelector('.menu-toggle').addEventListener('click',function(){"

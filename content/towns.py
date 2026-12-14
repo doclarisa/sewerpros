@@ -285,6 +285,58 @@ RIVER_FOREST_FAQS = [
      "<p>It varies widely with the lot and setback. Many are longer than typical city laterals. A camera inspection measures the exact length and finds where each problem is.</p>"),
 ]
 
+# ===========================================================================
+# ELMWOOD PARK
+# ===========================================================================
+ELMWOOD_PARK = """
+<p>Sewer repair in Elmwood Park usually means an old clay or cast iron line under a brick bungalow or two-flat, and a floor drain that backs up when a big storm hits. The village grew fast in the 1920s, from about 1,400 people in 1920 to more than 11,000 by 1930, and about 59% of its homes were built before 1960. Many still drain through their original sewer laterals. If your basement drain is backing up or your line needs rodding every year, a licensed local contractor can rod it, put a camera in it, and give you written options, usually the same day.</p>
+
+<h2>Elmwood Park Homes and Their Sewer Lines</h2>
+<h3>Westwood and the 1920s bungalow blocks</h3>
+<p>Much of Elmwood Park was built in one burst. The Westwood subdivision alone laid out about 1,680 home lots on 245 acres, and blocks of brick bungalows went up on standard city-size lots. On these homes the lateral runs a fairly short, straight path from the basement to the main under the street. That's good news for repairs: a single bad joint under the parkway is often a fit for a spot repair or a sectional liner instead of a full replacement.</p>
+<h3>Two-flats and apartment buildings</h3>
+<p>About half of Elmwood Park's housing is single-family. The rest is mostly two-flats, small apartment buildings and condos. When several units share one lateral, one blockage affects everyone, and the garden or lowest unit gets the backup first. If you own a condo, check whether the association handles the shared line.</p>
+<h3>Old cast iron under the basement floor</h3>
+<p>In homes from the 1920s through the 1950s, the cast iron drain under the basement slab can rust, scale up or crack. A camera run from the cleanout shows whether the problem is inside the house or out under the yard, which keeps you from paying to replace the wrong section.</p>
+
+<h2>Storm Backups and Flooding in Elmwood Park</h2>
+<p>Heavy rain is the most common reason Elmwood Park basements take on water. Like its neighbors, much of the village drains through older sewers that can fill faster than they empty in a big storm. When the main under the street rises above your floor drain, sewage can come up into the basement even if your own pipe is fine. Flash flooding in 2011 put several feet of water on some village streets, and the area around 73rd Avenue and Bloomingdale Avenue has flooded repeatedly.</p>
+<p>The village has invested heavily in flood control, including a large sewer project meant to reduce basement backups. Street-level fixes help, but they don't fully protect a house. If your floor drain backs up only in heavy rain, an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve is the long-term fix, not rodding. If it backs up in dry weather too, the problem is probably in your own line, and <a href="/sewer-rodding/">rodding</a> plus a <a href="/sewer-camera-inspection/">camera inspection</a> is the place to start.</p>
+
+<h2>Elmwood Park Permits and Inspections</h2>
+<p>Sewer repair and replacement in Elmwood Park go through the village's Code Administration / Building Department at Village Hall, 11 Conti Parkway (708-452-3920, code@elmwoodpark.org). The department handles permits, plan review and inspection scheduling. Your contractor should pull the permit and schedule the inspection, and digging in the parkway or street may need village approval too. Rodding and camera inspections are maintenance and don't usually need a permit.</p>
+<p>Elmwood Park also does pre-sale inspections when a property changes hands. If you're selling, or buying an older home, a <a href="/sewer-camera-inspection/">sewer camera inspection</a> before closing tells you what's underground before it becomes your problem.</p>
+
+<h2>Flood Control Help in Elmwood Park</h2>
+<p>Elmwood Park has helped homeowners pay to retrofit homes with approved flood control systems in the past. Programs open, pause and change, so call Village Hall at 708-452-7300 before you sign a contract to ask what's offered now and whether you need approval before work starts. The contractor you're connected with can help with permits and paperwork.</p>
+
+<h2>Elmwood Park Neighborhoods We Serve</h2>
+<p>Contractors in our network work throughout Elmwood Park (ZIP code 60707), including:</p>
+<ul class="linklist">
+<li>The Westwood bungalow blocks</li>
+<li>The Circle and Conti Parkway, around Village Hall and the library</li>
+<li>The Grand Avenue corridor</li>
+<li>Homes near the Elmwood Park Metra station</li>
+<li>Blocks near 73rd Avenue and Bloomingdale Avenue</li>
+<li>South Elmwood Park, near North Avenue and the River Forest line</li>
+</ul>
+"""
+
+ELMWOOD_PARK_FAQS = [
+    ("Do I need a permit for sewer repair in Elmwood Park?",
+     "<p>Yes, sewer repair and replacement go through the village's Code Administration / Building Department (708-452-3920). Rodding and camera inspections usually don't need one. Your contractor should pull the permit and schedule the inspection.</p>"),
+    ("Who is responsible for the sewer line in Elmwood Park: me or the village?",
+     "<p>The homeowner generally owns and maintains the lateral from the house to the village main, which is often under the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is.</p>"),
+    ("Does Elmwood Park offer an overhead sewer rebate?",
+     "<p>The village has helped pay for home flood control systems in the past. Call Village Hall at 708-452-7300 to ask what's offered now, and get approval before work starts if a program requires it.</p>"),
+    ("Why does my Elmwood Park basement flood only when it rains hard?",
+     "<p>In a heavy storm, the sewer main under the street can fill above the level of your floor drain and push water back into the house. That's a surcharge problem, and the fix is an overhead sewer or backflow valve. Rodding won't stop it.</p>"),
+    ("I'm selling my Elmwood Park home. Should I scope the sewer first?",
+     "<p>It's a good idea. Elmwood Park does pre-sale inspections, and buyers of older homes often ask for a sewer scope. Knowing the condition of your line ahead of time avoids surprises late in the sale.</p>"),
+    ("How quickly can a contractor get to Elmwood Park?",
+     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll connect you with the first available licensed contractor.</p>"),
+]
+
 
 PAGES = [
     page("oak-park-il",
@@ -319,4 +371,10 @@ PAGES = [
                    "River Forest home with deep front lawn and large oak trees, with trenchless equipment at the curb"),
          body=RIVER_FOREST, faqs=RIVER_FOREST_FAQS, faq_heading="River Forest Sewer Repair FAQ",
          cta_heading="Sewer Trouble in River Forest? Call Today"),
+    page("elmwood-park-il",
+         title="Sewer Repair in Elmwood Park, IL | Rodding &amp; Repair",
+         meta="Sewer repair in Elmwood Park, IL for bungalows &amp; two-flats: rodding, camera inspection, line repair &amp; flood control. Call {{PHONE}}.",
+         lede="Floor drain backing up in your Elmwood Park bungalow or two-flat? A licensed local contractor can rod, camera and fix the line, often the same day. Call {{CALL}}.",
+         body=ELMWOOD_PARK, faqs=ELMWOOD_PARK_FAQS, faq_heading="Elmwood Park Sewer Repair FAQ",
+         cta_heading="Sewer Backup in Elmwood Park? Call Today"),
 ]

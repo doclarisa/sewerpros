@@ -51,6 +51,8 @@ TOWNS = [
      "blurb": "Worker cottages, two-flats and bungalows on tight lots near Madison Street."},
     {"slug": "river-forest-il", "name": "River Forest", "gov": "Village of River Forest",
      "blurb": "Larger historic homes, deep lots and mature elms and oaks with roots to match."},
+    {"slug": "elmwood-park-il", "name": "Elmwood Park", "gov": "Village of Elmwood Park",
+     "blurb": "1920s brick bungalows and two-flats just north of River Forest, with storm backups after heavy rain."},
 ]
 
 # Phase 2 towns: draft templates are built into /drafts/ (not published,

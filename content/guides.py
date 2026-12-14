@@ -83,7 +83,7 @@ REPLACEMENT_COST = """
 <li><strong>Camera first.</strong> Don't approve a full replacement without seeing the video yourself.</li>
 <li><strong>Ask about a spot repair or sectional liner</strong> if the damage is limited to one or two joints.</li>
 <li><strong>Check your insurance</strong> for a service line endorsement.</li>
-<li><strong>Ask your village</strong> about sewer or flood control assistance. Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500 (check whether it's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online.</li>
+<li><strong>Ask your village</strong> about sewer or flood control assistance. Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500 (check whether it's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Elmwood Park: call 708-452-7300 to ask.</li>
 <li><strong>Bundle the work.</strong> If you're also planning an <a href="/overhead-sewer/">overhead sewer</a>, doing both together may save on permits and floor work.</li>
 <li><strong>Don't wait for a collapse.</strong> A planned repair is usually cheaper than an emergency one with a flooded basement.</li>
 </ul>
@@ -118,7 +118,7 @@ OVERHEAD_COST = """
 <tr><td>Ejector pump replacement (existing system)</td><td>$800–$2,000</td></tr>
 <tr><td>Battery or generator backup for the pit</td><td>$500–$1,500</td></tr>
 <tr><td>Village permit</td><td>A few hundred dollars. Berwyn waives the building permit fee for program projects.</td></tr>
-<tr><td>Village rebate / cost-share (if available)</td><td>Oak Park up to $3,500, Berwyn up to $3,500, River Forest up to $4,000–$7,500, Forest Park none listed</td></tr>
+<tr><td>Village rebate / cost-share (if available)</td><td>Oak Park up to $3,500, Berwyn up to $3,500, River Forest up to $4,000–$7,500, Forest Park none listed, Elmwood Park ask the village</td></tr>
 </tbody></table></div>
 
 <h2>What Drives Overhead Sewer Cost</h2>
@@ -147,6 +147,7 @@ OVERHEAD_COST = """
 <li><a href="/berwyn-il/">Berwyn</a>: 50%, up to $3,500; a Cook County-funded expansion raised some caps and dropped the owner-occupancy rule (call 708-788-2660 ext. 6434 to confirm what's open)</li>
 <li><a href="/forest-park-il/">Forest Park</a>: no program listed online; call the village before you start</li>
 <li><a href="/river-forest-il/">River Forest</a>: 50% up to $4,000, or 80% up to $6,000 in high-risk locations ($7,500 where access is limited)</li>
+<li><a href="/elmwood-park-il/">Elmwood Park</a>: has helped pay for home flood control in the past; call Village Hall at 708-452-7300 to ask what's offered now</li>
 </ul>
 <p>Most programs require an application and approval before work starts, a permit, and a final inspection. A contractor familiar with your village can help with the paperwork.</p>
 
@@ -167,7 +168,7 @@ OVERHEAD_COST_FAQS = [
     ("Is an overhead sewer worth the cost?",
      "<p>For homes with repeated storm backups or finished basements, usually yes. One serious sewer backup in a finished basement can cost as much to clean up and rebuild as the system itself.</p>"),
     ("Are there rebates for overhead sewers?",
-     "<p>Yes, in three of the four towns. Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500 (check whether it's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Pre-approval is usually required.</p>"),
+     "<p>Yes, in most of the towns we serve. Oak Park: 50% up to $3,500. Berwyn: 50% up to $3,500 (check whether it's open). River Forest: 50% up to $4,000, or 80% up to $6,000 in high-risk spots ($7,500 where access is limited). Forest Park: none listed online. Elmwood Park: has helped in the past, so call 708-452-7300. Pre-approval is usually required.</p>"),
     ("Is a backflow valve cheaper than an overhead sewer?",
      "<p>Generally yes, but it offers less reliable protection and needs regular maintenance. Your village's code and any rebate program may favor one or the other.</p>"),
     ("Does insurance pay for an overhead sewer?",
@@ -382,7 +383,7 @@ _cards = "".join(
     for g in C.GUIDES)
 
 HUB = f"""
-<p>These sewer repair guides answer the questions homeowners in Oak Park, Berwyn, Forest Park and River Forest ask most: what things cost, what causes the problem, and what the options are. They're written in plain language, without sales pressure. Where local facts, prices or village rules need confirming, we say so instead of guessing.</p>
+<p>These sewer repair guides answer the questions homeowners in Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park ask most: what things cost, what causes the problem, and what the options are. They're written in plain language, without sales pressure. Where local facts, prices or village rules need confirming, we say so instead of guessing.</p>
 <h2>Sewer Cost Guides &amp; How-To Articles</h2>
 <div class="cards">{_cards}</div>
 <h2>Need Help Right Now?</h2>
