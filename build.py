@@ -315,6 +315,11 @@ def crumbs_of(page):
     return [("Home", "/")] + page.get("crumbs", [])
 
 
+def lastmod(page):
+    """Last-modified date: a page's own "updated" date, else the site-wide update date."""
+    return page.get("updated") or getattr(C, "UPDATED", None) or page.get("published") or C.PUBLISHED
+
+
 def schema(page):
     g = [org_schema()]
     url = C.DOMAIN + page["path"]
@@ -336,7 +341,7 @@ def schema(page):
     if page.get("kind") == "guide":
         g.append({"@type": "Article", "headline": plain(page["h1"]),
                   "description": plain(page["meta"]), "mainEntityOfPage": url,
-                  "datePublished": C.PUBLISHED, "dateModified": C.PUBLISHED,
+                  "datePublished": page.get("published", C.PUBLISHED), "dateModified": lastmod(page),
                   "author": {"@id": C.DOMAIN + "/#org"}, "publisher": {"@id": C.DOMAIN + "/#org"},
                   "image": C.DOMAIN + f"/images/{page['hero_img'][0]}.webp" if page.get("hero_img") and os.path.isfile(os.path.join(PHOTOS, page['hero_img'][0] + ".webp")) else None})
         if g[-1]["image"] is None:
@@ -588,7 +593,7 @@ def main():
     with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as fh:
         fh.write(f"User-agent: *\nAllow: /\nDisallow: /thank-you/\n\nSitemap: {C.DOMAIN}/sitemap.xml\n")
     urls = "".join(
-        f"  <url><loc>{C.DOMAIN}{p['path']}</loc><lastmod>{C.PUBLISHED}</lastmod></url>\n"
+        f"  <url><loc>{C.DOMAIN}{p['path']}</loc><lastmod>{lastmod(p)}</lastmod></url>\n"
         for p in pages if not p.get("noindex") and p["path"].endswith("/"))
     with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'

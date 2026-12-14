@@ -51,7 +51,7 @@ OAK_PARK = """
 <p>Sewer work in Oak Park needs a plumbing permit from the village's Permits Processing Division (708-358-5430, building@oak-park.us). The plumber pulls it, and the work is inspected before backfill. Fees depend on the scope of the job. Digging in the parkway or street also needs a village right-of-way permit. The village requires tree protection around parkway trees during construction, and questions go to Public Works at 708-358-5700. Your contractor should pull the permits and schedule inspections. Rodding and camera inspections don't need a permit.</p>
 
 <h2>Overhead Sewer and Flood Control Help in Oak Park</h2>
-<p>If storms are your problem, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Oak Park's Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500. It's open to owner-occupied homes of 1 to 4 units, regardless of income. The work needs village permits and a passed final inspection, and the village asks homeowners to disconnect downspouts from the sewer as part of the program (or get a waiver). Call Neighborhood Services at 708-358-5410 or apply online.</p>
+<p>If storms are your problem, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Oak Park's Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or <a href="/guides/backwater-valve-installation-cost/">backflow valve</a>, up to $3,500. It's open to owner-occupied homes of 1 to 4 units, regardless of income. The work needs village permits and a passed final inspection, and the village asks homeowners to disconnect downspouts from the sewer as part of the program (or get a waiver). Call Neighborhood Services at 708-358-5410 or apply online.</p>
 
 <h2>Oak Park Neighborhoods We Serve</h2>
 <p>Contractors in our network work throughout Oak Park (ZIP codes 60301, 60302 and 60304), including:</p>
@@ -109,7 +109,7 @@ BERWYN = """
 <li>A large drain pipe running along the basement ceiling or high on the front wall</li>
 <li>No open floor drain, or a floor drain that runs to the pit</li>
 </ul>
-<p>If you have one and still get water, the ejector pump, check valve or alarm may have failed. That's a much smaller repair. If you don't, see <a href="/overhead-sewer/">how overhead sewers work</a>.</p>
+<p>If you have one and still get water, the ejector pump, check valve or alarm may have failed. That's a much smaller repair. See <a href="/guides/ejector-pump-replacement-cost/">ejector pump replacement cost</a>. If you don't, see <a href="/overhead-sewer/">how overhead sewers work</a>.</p>
 
 <h2>Two-Flats: One Sewer, Two Households</h2>
 <p>Berwyn has many two-flats, and both units usually drain through a single lateral. When it clogs, the upstairs unit's water comes out downstairs or in the basement. If you're the owner, make sure both households know to stop using water during a backup. Repair costs for the shared line typically fall on the building owner.</p>
@@ -183,7 +183,7 @@ FOREST_PARK = """
 <li><strong>Root intrusion</strong> from parkway trees, especially on residential side streets</li>
 <li><strong>Old clay and cast iron</strong> failing at joints and where the line leaves the building</li>
 <li><strong>Storm surcharge</strong> during heavy rain, pushing water up through basement drains. Forest Park has a combined sewer system, with about 70 miles of mains carrying both rainwater and household waste.</li>
-<li><strong>Failed ejector or sump pumps</strong> in buildings that already have flood control</li>
+<li><strong>Failed ejector or sump pumps</strong> in buildings that already have flood control (see <a href="/guides/ejector-pump-replacement-cost/">ejector pump replacement cost</a>)</li>
 </ul>
 
 <h2>Sewer Backup vs. River Flooding Near the Des Plaines</h2>
@@ -253,7 +253,7 @@ RIVER_FOREST = """
 <p>River Forest's combined sewer system can back up into basements during heavy storms. That's why the village helps pay for flood control. In 2025, the village published a Stormwater Master Plan to reduce flooding. If your basement backs up only during big storms, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term solution. Homes near the Des Plaines River may also deal with groundwater, which needs a sump pump and waterproofing rather than sewer work.</p>
 
 <h2>River Forest Permits and Inspections</h2>
-<p>Sewer repairs and cleanouts need a River Forest plumbing permit, signed by an Illinois-licensed plumber and applied for online. Plumbers working in the street or parkway must also post a $25,000 bond and carry at least $1 million in liability insurance. Questions go to Building &amp; Zoning at 708-714-3552. Your contractor should obtain permits, coordinate with village staff, and schedule inspections.</p>
+<p>Sewer repairs and <a href="/guides/sewer-cleanout-installation-cost/">cleanouts</a> need a River Forest plumbing permit, signed by an Illinois-licensed plumber and applied for online. Plumbers working in the street or parkway must also post a $25,000 bond and carry at least $1 million in liability insurance. Questions go to Building &amp; Zoning at 708-714-3552. Your contractor should obtain permits, coordinate with village staff, and schedule inspections.</p>
 
 <h2>Flood Control Programs in River Forest</h2>
 <p>River Forest pays 50% of the cost of an overhead sewer or backflow valve, up to $4,000. High-risk locations get 80%, up to $6,000, or up to $7,500 where access is limited. The village also reimburses up to $7,500 for structural lateral repairs under the street through its Sewer Lateral Repair Reimbursement Program. Get approval before work starts. The contractor can help with documentation.</p>
@@ -301,7 +301,7 @@ ELMWOOD_PARK = """
 
 <h2>Storm Backups and Flooding in Elmwood Park</h2>
 <p>Heavy rain is the most common reason Elmwood Park basements take on water. Like its neighbors, much of the village drains through older sewers that can fill faster than they empty in a big storm. When the main under the street rises above your floor drain, sewage can come up into the basement even if your own pipe is fine. Flash flooding in 2011 put several feet of water on some village streets, and the area around 73rd Avenue and Bloomingdale Avenue has flooded repeatedly.</p>
-<p>The village has invested heavily in flood control, including a large sewer project meant to reduce basement backups. Street-level fixes help, but they don't fully protect a house. If your floor drain backs up only in heavy rain, an <a href="/overhead-sewer/">overhead sewer</a> or a backflow valve is the long-term fix, not rodding. If it backs up in dry weather too, the problem is probably in your own line, and <a href="/sewer-rodding/">rodding</a> plus a <a href="/sewer-camera-inspection/">camera inspection</a> is the place to start.</p>
+<p>The village has invested heavily in flood control, including a large sewer project meant to reduce basement backups. Street-level fixes help, but they don't fully protect a house. If your floor drain backs up only in heavy rain, an <a href="/overhead-sewer/">overhead sewer</a> or a <a href="/guides/backwater-valve-installation-cost/">backflow valve</a> is the long-term fix, not rodding. If it backs up in dry weather too, the problem is probably in your own line, and <a href="/sewer-rodding/">rodding</a> plus a <a href="/sewer-camera-inspection/">camera inspection</a> is the place to start.</p>
 
 <h2>Elmwood Park Permits and Inspections</h2>
 <p>Sewer repair and replacement in Elmwood Park go through the village's Code Administration / Building Department at Village Hall, 11 Conti Parkway (708-452-3920, code@elmwoodpark.org). The department handles permits, plan review and inspection scheduling. Your contractor should pull the permit and schedule the inspection, and digging in the parkway or street may need village approval too. Rodding and camera inspections are maintenance and don't usually need a permit.</p>

@@ -74,7 +74,7 @@ REPAIR_BODY = """
 <li><strong>Camera inspection and locate.</strong> The contractor records the line, measures where the problems are, and marks the route and depth with a locator.</li>
 <li><strong>Quote and permit.</strong> You get a written price. The plumber pulls a village plumbing permit, plus a right-of-way permit if the dig reaches the parkway or street. Permits often take a few days to a couple of weeks, depending on the village.</li>
 <li><strong>Utility marking.</strong> Before digging, JULIE (Illinois 811) marks the buried gas, electric and communication lines. This is required by law and is free.</li>
-<li><strong>Excavation and pipe work.</strong> Old pipe comes out and new pipe goes in at the correct slope, with a cleanout so future maintenance is easier. New sewer lines are usually PVC or cast iron, laid to the Illinois Plumbing Code. Your contractor will use whatever your village approves.</li>
+<li><strong>Excavation and pipe work.</strong> Old pipe comes out and new pipe goes in at the correct slope, with a <a href="/guides/sewer-cleanout-installation-cost/">cleanout</a> so future maintenance is easier. New sewer lines are usually PVC or cast iron, laid to the Illinois Plumbing Code. Your contractor will use whatever your village approves.</li>
 <li><strong>Inspection.</strong> Many villages require the work to be inspected before the trench is backfilled.</li>
 <li><strong>Backfill and restoration.</strong> The trench is filled and compacted. Ask in advance who restores the lawn, walk, parkway and any street patch, and when.</li>
 </ol>
@@ -171,7 +171,7 @@ RODDING_BODY = """
 <li>Don't flush wipes, even ones labeled "flushable." They don't break down like toilet paper and they snag on roots.</li>
 <li>Keep grease and oil out of the kitchen sink. Let it cool and put it in the trash.</li>
 <li>Keep a screen on the basement floor drain and laundry tub to catch lint.</li>
-<li>Know where your cleanout is and keep it accessible, so a contractor can get to it quickly.</li>
+<li>Know where your cleanout is and keep it accessible, so a contractor can get to it quickly. No cleanout? See <a href="/guides/sewer-cleanout-installation-cost/">sewer cleanout installation cost</a>.</li>
 </ul>
 """
 
@@ -306,6 +306,7 @@ OVERHEAD_BODY = """
 <li>A high-water alarm</li>
 <li>A dedicated electrical circuit</li>
 </ul>
+<p>Ejector pumps usually last about 7 to 10 years. When yours wears out, see <a href="/guides/ejector-pump-replacement-cost/">ejector pump replacement cost</a> for what a new pump, alarm or backup costs.</p>
 <p><strong>About power outages:</strong> if the power goes out, the ejector pump stops. Upstairs fixtures still drain, but don't use basement fixtures until power is back. Street sewage still can't get in. Ask the contractor about a battery or water-powered backup pump, so the system keeps working during a power outage.</p>
 
 <h2>Modified Overhead Sewer</h2>
@@ -334,7 +335,7 @@ OVERHEAD_BODY = """
 <tr><td>Cost</td><td>Highest</td><td>Moderate</td><td>Lowest</td></tr>
 <tr><td>Rebate eligible?</td><td colspan="3">Oak Park, Berwyn and River Forest programs all cover both overhead sewers and backflow valves</td></tr>
 </tbody></table></div>
-<p>A backflow valve can be a good middle ground for some houses. Backflow valves are an accepted alternative in Oak Park, Berwyn and River Forest, which all help pay for them.</p>
+<p>A backflow valve can be a good middle ground for some houses. Backflow valves are an accepted alternative in Oak Park, Berwyn and River Forest, which all help pay for them. See <a href="/guides/backwater-valve-installation-cost/">backwater valve installation cost</a> for typical prices.</p>
 
 <h2>When Is an Overhead Sewer Worth It?</h2>
 <p>It's most worth it if:</p>
@@ -437,7 +438,7 @@ BACKUP_BODY = """
 <h3>A broken or collapsed sewer line</h3>
 <p>A cracked, sagging or collapsed pipe slows flow until it backs up. The camera finds it. The fix is <a href="/sewer-line-repair/">sewer line repair</a> or <a href="/trenchless-sewer-repair/">trenchless lining</a>.</p>
 <h3>Ejector or sump pump failure</h3>
-<p>If your home already has an ejector pit or sump pump, a failed pump, a stuck float or a power outage can cause water in the basement. Check whether the pump is running and whether its alarm is on.</p>
+<p>If your home already has an ejector pit or sump pump, a failed pump, a stuck float or a power outage can cause water in the basement. Check whether the pump is running and whether its alarm is on. If it needs replacing, see <a href="/guides/ejector-pump-replacement-cost/">ejector pump replacement cost</a>.</p>
 <h3>A blockage in the village main</h3>
 <p>Less common, but it happens. If a camera shows your line is clear to the main and the main is full, call the village.</p>
 
@@ -457,7 +458,7 @@ BACKUP_BODY = """
 <h2>How to Prevent Basement Flooding From the Sewer</h2>
 <ul>
 <li><strong>Install an overhead sewer</strong>, the most reliable protection against street sewer surcharge. <a href="/overhead-sewer/">How it works</a>.</li>
-<li><strong>Install a backflow (check) valve</strong> where allowed by code, and have it checked regularly.</li>
+<li><strong>Install a backflow (check) valve</strong> where allowed by code, and have it checked regularly. See <a href="/guides/backwater-valve-installation-cost/">what a backwater valve costs</a>.</li>
 <li><strong>Use a floor-drain standpipe or plug</strong> as a low-cost, partial measure.</li>
 <li><strong>Rod on a schedule</strong> if you have roots, before the line fully blocks.</li>
 <li><strong>Fix the pipe</strong> if the camera shows breaks, sags or heavy root entry.</li>

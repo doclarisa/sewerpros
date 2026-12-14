@@ -69,7 +69,7 @@ REPLACEMENT_COST = """
 <h2>What a Good Quote Includes</h2>
 <ul>
 <li>The method and the exact length of pipe being repaired or replaced</li>
-<li>Pipe material and fittings, plus a new cleanout if needed</li>
+<li>Pipe material and fittings, plus a new <a href="/guides/sewer-cleanout-installation-cost/">cleanout</a> if needed</li>
 <li>Permit and inspection fees, and who pulls them</li>
 <li>Excavation, backfill and compaction</li>
 <li>Restoration: what's included (seed, sod, concrete, street patch) and what isn't</li>
@@ -114,8 +114,8 @@ OVERHEAD_COST = """
 <tbody>
 <tr><td>Complete overhead sewer conversion, typical bungalow</td><td>$10,000–$15,000</td></tr>
 <tr><td>Larger home / more basement fixtures</td><td>$15,000–$25,000</td></tr>
-<tr><td>Backflow (check) valve installation, for comparison</td><td>$3,000–$7,000</td></tr>
-<tr><td>Ejector pump replacement (existing system)</td><td>$800–$2,000</td></tr>
+<tr><td><a href="/guides/backwater-valve-installation-cost/">Backflow (check) valve installation</a>, for comparison</td><td>$3,000–$7,000</td></tr>
+<tr><td><a href="/guides/ejector-pump-replacement-cost/">Ejector pump replacement</a> (existing system)</td><td>$800–$2,500</td></tr>
 <tr><td>Battery or generator backup for the pit</td><td>$500–$1,500</td></tr>
 <tr><td>Village permit</td><td>A few hundred dollars. Berwyn waives the building permit fee for program projects.</td></tr>
 <tr><td>Village rebate / cost-share (if available)</td><td>Oak Park up to $3,500, Berwyn up to $3,500, River Forest up to $4,000–$7,500, Forest Park none listed, Elmwood Park ask the village</td></tr>
@@ -153,7 +153,7 @@ OVERHEAD_COST = """
 
 <h2>Ongoing Costs</h2>
 <ul>
-<li><strong>Pump replacement:</strong> ejector pumps usually last about 7 to 10 years.</li>
+<li><strong>Pump replacement:</strong> ejector pumps usually last about 7 to 10 years. See <a href="/guides/ejector-pump-replacement-cost/">ejector pump replacement cost</a>.</li>
 <li><strong>Electricity:</strong> the pump runs only when basement fixtures drain, so the cost is usually minimal.</li>
 <li><strong>Annual check:</strong> test the alarm and pump, and check the check valve.</li>
 </ul>
@@ -261,7 +261,7 @@ RODDING_COST = """
 
 <h2>What Affects Sewer Rodding Cost</h2>
 <h3>Access</h3>
-<p>A clean, accessible cleanout near where the line leaves the house is the fastest setup. If the cleanout is buried, seized or missing, the tech may need to pull a toilet or go through the roof, which takes more time.</p>
+<p>A clean, accessible cleanout near where the line leaves the house is the fastest setup. If the cleanout is buried, seized or missing, the tech may need to pull a toilet or go through the roof, which takes more time. Adding a proper cleanout can make every future visit cheaper. See <a href="/guides/sewer-cleanout-installation-cost/">sewer cleanout installation cost</a>.</p>
 <h3>Type and severity of the clog</h3>
 <p>Grease and paper clear quickly. Heavy root masses take more passes and may need several blade sizes.</p>
 <h3>Line length</h3>
@@ -376,6 +376,235 @@ CLAY_FAQS = [
 ]
 
 # ===========================================================================
+# EJECTOR PUMP REPLACEMENT COST
+# ===========================================================================
+EJECTOR_COST = """
+<p>Ejector pump replacement cost depends on whether only the pump is swapped or the check valve, float, alarm, pit or wiring also needs work, and on whether it's an emergency call with sewage in the basement. In Oak Park, Berwyn, River Forest and Elmwood Park, thousands of homes with overhead sewers rely on a basement ejector pump, and most of them will need a new pump every 7 to 15 years. Here's what goes into the price, how to tell if you need a pump or a whole new pit, and how to avoid paying emergency rates.</p>
+
+<h2>Ejector Pump Replacement Cost at a Glance</h2>
+<p>These are approximate ranges for homes in Oak Park and the west suburbs. A site visit and a written quote set your actual price.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Job</th><th>Typical range</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Sewage ejector pump replacement, like for like</td><td>$800–$2,500</td><td>Existing pit, piping and wiring reused</td></tr>
+<tr><td>Emergency or after-hours replacement</td><td>$2,500–$4,000</td><td>Often includes cleanup of the pit area</td></tr>
+<tr><td>New check valve on the discharge line</td><td>$150–$400</td><td>Often replaced with the pump</td></tr>
+<tr><td>Float switch replacement only</td><td>$150–$350</td><td>When the pump is fine but won't turn on</td></tr>
+<tr><td>High-water alarm, added or replaced</td><td>$150–$400</td><td>Cheap insurance for a finished basement</td></tr>
+<tr><td>Battery or water-powered backup</td><td>$500–$1,500</td><td>Keeps basement fixtures usable in an outage</td></tr>
+<tr><td>New sealed basin (pit) with pump</td><td>$2,500–$4,500</td><td>Cracked, undersized or unsealed pits</td></tr>
+<tr><td>New ejector system where none existed</td><td>$3,500–$6,500+</td><td>See <a href="/guides/overhead-sewer-cost/">overhead sewer cost</a> for full conversions</td></tr>
+</tbody></table></div>
+
+<h2>What Drives Ejector Pump Replacement Cost</h2>
+<h3>Pump type and size</h3>
+<p>A sewage ejector pump has to pass solids, usually 2 inches, so it costs more than a sump pump. Cast iron pumps cost more up front than thermoplastic ones but usually last longer. The new pump should match the horsepower and lift your system needs. Undersizing it to save money shortens its life.</p>
+<h3>What else has failed</h3>
+<p>Many "dead pump" calls are really a stuck float, a tripped breaker or a worn check valve. A good contractor tests those first. If the pump is 10 or more years old, replacing the check valve and float with it usually makes sense, because you're already paying for the visit.</p>
+<h3>Condition of the pit</h3>
+<p>An old pit with a cracked basin, a lid that isn't sealed, or no vent should be fixed while the pump is out. That's when the price jumps from a swap to a basin replacement.</p>
+<h3>Access</h3>
+<p>Pits in a finished basement, under stairs or behind built-ins take longer. A pit in an open utility area is the quickest job.</p>
+<h3>Emergency timing</h3>
+<p>If the pump fails during a storm with water rising, you'll pay for a same-day visit, often at night or on a weekend. Replacing an aging pump on your schedule is almost always cheaper.</p>
+<h3>Permits</h3>
+<p>A like-for-like pump swap often doesn't need a permit, but a new pit, new wiring or re-piping may. Rules differ by village, so ask your contractor who pulls the permit and what it costs.</p>
+
+{{IMG:overhead-sewer-ejector-pit-oak-park|Sewage ejector pit and pump in an Oak Park, IL basement with an overhead sewer|Basement corner with a sealed ejector pit, pump discharge pipe and new overhead sewer line along the ceiling}}
+
+<h2>Signs Your Ejector Pump Needs Replacing</h2>
+<ul>
+<li>The high-water alarm goes off, or water rises in the floor drain or basement toilet</li>
+<li>The pump runs constantly, cycles on and off quickly, or never shuts off</li>
+<li>Loud grinding, rattling or humming without water moving</li>
+<li>A sewage smell near the pit, which can mean a failed lid seal or vent</li>
+<li>The pump is more than 10 years old and has never been serviced</li>
+<li>The breaker trips whenever the pump starts</li>
+</ul>
+<p>If the alarm is going off, stop using basement fixtures, such as the washer, basement toilet and laundry tub, until it's checked. Upstairs fixtures on an overhead sewer still drain normally.</p>
+
+<h2>Ejector Pump vs. Sump Pump: Not the Same Job</h2>
+<p>Sump pumps handle clear groundwater from drain tile around the foundation. Ejector pumps handle sewage from basement fixtures. They're priced differently and aren't interchangeable. Putting a sump pump in a sewage pit is a common cause of early failure. Many west suburb basements have both, so make sure the quote names the right one.</p>
+
+<h2>Repair or Replace?</h2>
+<p>Repair makes sense when the pump is under about 7 years old and the problem is a float, switch or check valve. Replace it when the motor has failed, the pump is past 10 years, or it has been run dry or burned out. When a pump is replaced, ask the contractor to inspect the pit, lid seal, vent and discharge piping and tell you in writing if anything else is near the end of its life.</p>
+
+<h2>Keeping Ejector Pump Costs Down</h2>
+<ul>
+<li><strong>Test it twice a year.</strong> Run water into a basement fixture and watch the pump start and stop. Test the alarm button.</li>
+<li><strong>Keep wipes and grease out.</strong> "Flushable" wipes, paper towels and grease are the top causes of clogged ejector pumps.</li>
+<li><strong>Replace on your schedule.</strong> If the pump is past 10 years, replacing it before storm season costs less than an emergency call in July.</li>
+<li><strong>Add a backup.</strong> A battery backup costs less than one cleanup after a power outage.</li>
+<li><strong>Ask about village programs.</strong> Pump swaps usually aren't covered, but new flood control often is. Oak Park, Berwyn and River Forest help pay for overhead sewers and backflow valves. See <a href="/guides/overhead-sewer-cost/">overhead sewer cost</a> for details.</li>
+</ul>
+"""
+
+EJECTOR_COST_FAQS = [
+    ("How much does it cost to replace a sewage ejector pump?",
+     "<p>A like-for-like replacement in an existing pit usually costs about $800 to $2,500. Emergency calls, a new check valve, alarm or backup, or a new basin raise the total. A new pit and pump together often run $2,500 to $4,500.</p>"),
+    ("How long does a sewage ejector pump last?",
+     "<p>Most last about 7 to 10 years. Well-maintained cast iron pumps can last 15 years or more. Wipes, grease and running the pump dry shorten its life.</p>"),
+    ("Can I replace an ejector pump myself?",
+     "<p>It involves sewage, a sealed gas-tight lid and electrical work, and some villages require a licensed plumber or a permit for this work. Most homeowners hire a licensed plumber, who can also check the vent, seal and check valve.</p>"),
+    ("What happens if my ejector pump stops working?",
+     "<p>Basement fixtures that drain to the pit, like the floor drain, washer or basement toilet, can't empty, and water can rise in the pit and back up. Upstairs fixtures still drain on an overhead sewer. Stop using basement fixtures and call for service.</p>"),
+    ("Does homeowners insurance cover ejector pump replacement?",
+     "<p>Usually not the pump itself, because it's treated as wear and tear. A water backup or sump/ejector overflow endorsement may cover damage from a failed pump. Check your policy before you need it.</p>"),
+]
+
+# ===========================================================================
+# BACKWATER VALVE INSTALLATION COST
+# ===========================================================================
+BACKWATER_COST = """
+<p>Backwater valve installation cost in the west suburbs depends mostly on where the valve goes, how much basement floor has to be cut open, how deep the building drain is, and whether your village helps pay. A backwater valve (villages here usually call it a backflow valve) is a one-way gate in your sewer line that closes when the street sewer surcharges, so storm water and sewage can't push up through the basement floor drain. It costs much less than an <a href="/overhead-sewer/">overhead sewer</a>, and Oak Park, Berwyn and River Forest all help pay for one.</p>
+
+<h2>Backwater Valve Installation Cost at a Glance</h2>
+<p>These are approximate ranges for older homes in Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park. The valve is cheap. Most of the cost is cutting concrete, digging to the pipe and restoring the floor.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Item</th><th>Typical range</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Main-line backwater valve, installed in the basement floor</td><td>$3,000–$7,000</td><td>Includes saw-cutting, excavation, access box, concrete patch</td></tr>
+<tr><td>Valve installed outside in the yard</td><td>$4,000–$8,000+</td><td>Deeper dig, needs an access riser</td></tr>
+<tr><td>Valve on the floor-drain branch only</td><td>$1,000–$2,500</td><td>Protects one opening, not the whole house</td></tr>
+<tr><td>Floor-drain standpipe or float plug</td><td>$50–$300</td><td>Low-cost, partial protection</td></tr>
+<tr><td>Camera inspection before installing</td><td>$250–$500</td><td>Finds the right spot and checks the pipe</td></tr>
+<tr><td>Village plumbing permit</td><td>Usually a few hundred dollars</td><td>Required for rebate programs</td></tr>
+<tr><td>Annual inspection and cleaning</td><td>$150–$300</td><td>Keeps the flap sealing</td></tr>
+<tr><td>Village cost-share (where offered)</td><td>Oak Park up to $3,500; Berwyn up to $3,500; River Forest up to $4,000–$7,500</td><td>Pre-approval usually required</td></tr>
+</tbody></table></div>
+
+<h2>What Drives Backwater Valve Cost</h2>
+<h3>Where the valve goes</h3>
+<p>Most valves here go in the basement floor on the building drain, just inside the front wall, so they protect every basement opening at once. That means saw-cutting the slab, digging down to the pipe, cutting in the valve and building an access box so it can be cleaned. An outdoor installation means a deeper dig in the yard and an access riser to grade.</p>
+<h3>Depth and pipe condition</h3>
+<p>A deep building drain, or old cast iron or clay that crumbles when it's cut, adds labor and pipe. A camera inspection first tells the contractor what they'll find and whether the line needs repair anyway.</p>
+<h3>Floor and finish work</h3>
+<p>Unfinished concrete is the simplest. Finished floors, walls or built-ins near the pipe have to come out and go back.</p>
+<h3>Plumbing layout</h3>
+<p>Some older homes have several drains entering the line in different places, or an old house trap. Each one can change where the valve has to go to protect the whole basement.</p>
+<h3>Permits and paperwork</h3>
+<p>The work needs a village plumbing permit and inspection. If you're using a village program, the paperwork and pre-approval add a step but often cut your cost in half.</p>
+
+{{IMG:sewer-backup-basement-floor-drain-berwyn|Basement floor drain in a Berwyn, IL bungalow where a backwater valve can stop storm backups|Close-up of a basement floor drain in an older brick bungalow, with a wet concrete floor around it}}
+
+<h2>Backwater Valve vs. Overhead Sewer: Which Is Worth It?</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th></th><th>Backwater valve</th><th>Overhead sewer</th></tr></thead>
+<tbody>
+<tr><td>Typical cost</td><td>$3,000–$7,000</td><td>$10,000–$20,000</td></tr>
+<tr><td>How it protects</td><td>A flap closes when the street sewer backs up</td><td>No low opening for sewage to come up through</td></tr>
+<tr><td>Maintenance</td><td>Clean and inspect yearly</td><td>Test the ejector pump and alarm yearly</td></tr>
+<tr><td>Use fixtures during a storm?</td><td>Limit water use while the valve is closed</td><td>Yes, upstairs fixtures drain normally</td></tr>
+<tr><td>Village cost-share?</td><td colspan="2">Oak Park, Berwyn and River Forest cover both</td></tr>
+</tbody></table></div>
+<p>A backwater valve is a strong choice for an unfinished or lightly finished basement, a tight budget, or a house where raising the sewer is hard. An overhead sewer is better for a finished basement, repeated serious backups, or a household that can't be careful about water use during a storm. For more, see <a href="/guides/overhead-sewer-cost/">overhead sewer cost</a>.</p>
+
+<h2>Village Cost-Share Programs</h2>
+<ul>
+<li><a href="/oak-park-il/">Oak Park</a>: the Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 4 units</li>
+<li><a href="/berwyn-il/">Berwyn</a>: the Residential Flood Mitigation Shared Cost Program has paid 50%, up to $3,500, for backflow valves and overhead sewers (call 708-788-2660 ext. 6434 to confirm what's open)</li>
+<li><a href="/river-forest-il/">River Forest</a>: 50% up to $4,000, or 80% up to $6,000 in high-risk locations ($7,500 where access is limited)</li>
+<li><a href="/forest-park-il/">Forest Park</a>: no program listed online; call the village before you start</li>
+<li><a href="/elmwood-park-il/">Elmwood Park</a>: has helped pay for home flood control in the past; call Village Hall at 708-452-7300 to ask what's offered now</li>
+</ul>
+<p>Most programs require approval before any work starts, a permit and a passed final inspection. Don't sign a contract until you know whether your village needs to approve it first.</p>
+
+<h2>Living With a Backwater Valve</h2>
+<ul>
+<li><strong>During a big storm,</strong> go easy on water. When the valve is closed, water from your own house can't leave either, so skip laundry and long showers until the rain eases.</li>
+<li><strong>Once a year,</strong> open the access cover and have the flap and seat cleaned and checked. Debris that keeps the flap from closing is the most common cause of failure.</li>
+<li><strong>Keep the access box clear</strong> so it can be reached quickly.</li>
+<li><strong>Rod through the right access.</strong> Tell anyone rodding your line that there's a valve, so the cable doesn't damage the flap.</li>
+</ul>
+"""
+
+BACKWATER_COST_FAQS = [
+    ("How much does it cost to install a backwater valve?",
+     "<p>A main-line backwater valve installed in the basement floor of an older west suburb home usually costs about $3,000 to $7,000, mostly for concrete cutting, excavation and restoration. Village programs in Oak Park, Berwyn and River Forest can cover up to half or more.</p>"),
+    ("Is a backwater valve the same as a backflow valve?",
+     "<p>In this context, yes. Villages and plumbers here often say backflow valve or check valve for a valve that stops sewer water from coming into the house. It's different from the backflow preventer on your water supply, which protects drinking water.</p>"),
+    ("Does a backwater valve stop all basement flooding?",
+     "<p>It stops sewage and storm water from coming up through drains connected to the sewer. It doesn't stop groundwater seeping through walls or water from overland flooding, which are sump pump and grading problems.</p>"),
+    ("How long does it take to install a backwater valve?",
+     "<p>Usually one to two days, plus time for the concrete patch to cure and for the village inspection.</p>"),
+    ("Do I need a permit for a backwater valve?",
+     "<p>Yes, a plumbing permit and inspection are standard, and village cost-share programs require them. Your contractor should pull the permit.</p>"),
+]
+
+# ===========================================================================
+# SEWER CLEANOUT INSTALLATION COST
+# ===========================================================================
+CLEANOUT_COST = """
+<p>Sewer cleanout installation cost depends on whether the cleanout goes inside on an exposed pipe or outside in the yard, how deep the sewer is, and whether it's a one-way or two-way cleanout. Many older homes in Oak Park, Berwyn, Forest Park and River Forest have no usable cleanout at all, so every rodding or camera visit starts by pulling a toilet or working through the floor drain. A proper cleanout usually pays for itself in cheaper, faster service calls. Here's what it costs and when it's worth adding.</p>
+
+<h2>Sewer Cleanout Installation Cost at a Glance</h2>
+<p>These are approximate ranges for homes in Oak Park and the west suburbs. A camera inspection and written quote set the real price.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Type of cleanout</th><th>Typical range</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Interior cleanout on an exposed pipe</td><td>$300–$900</td><td>Cut in a fitting where the pipe is reachable</td></tr>
+<tr><td>Interior cleanout under the basement floor</td><td>$1,000–$2,500</td><td>Saw-cut and patch the slab</td></tr>
+<tr><td>Exterior one-way cleanout</td><td>$1,400–$2,500</td><td>Excavation to the lateral, riser to grade</td></tr>
+<tr><td>Exterior two-way cleanout</td><td>$2,000–$5,000</td><td>Access toward the house and toward the street</td></tr>
+<tr><td>Added during a sewer repair or replacement</td><td>$300–$800 extra</td><td>The trench is already open</td></tr>
+<tr><td>Replacing a broken or seized cap</td><td>$50–$250</td><td>When the old cap won't come off</td></tr>
+<tr><td>Camera inspection with it</td><td>$250–$500</td><td>Often done right after the cleanout goes in</td></tr>
+<tr><td>Village plumbing permit</td><td>Usually a few hundred dollars</td><td>Usually pulled by the contractor</td></tr>
+</tbody></table></div>
+
+<h2>What Drives Sewer Cleanout Cost</h2>
+<h3>Inside vs. outside</h3>
+<p>If the main drain is exposed in the basement, adding a cleanout fitting is a short job. If it's under the slab, the floor must be cut and patched. An outside cleanout means digging down to the lateral, which is the most expensive option but gives the best access.</p>
+<h3>Depth</h3>
+<p>Laterals in these towns are often several feet down. Deeper digs need more labor, more shoring and more restoration.</p>
+<h3>One-way vs. two-way</h3>
+<p>A one-way cleanout points toward the street. A two-way cleanout lets a contractor rod or camera both toward the house and toward the main, which is the most useful setup for future work.</p>
+<h3>What's on top</h3>
+<p>Lawn is cheap to restore. Concrete walks, pavers and landscaping cost more. Ask whether restoration is in the quote.</p>
+<h3>Pipe condition</h3>
+<p>When old clay or cast iron is opened up, it sometimes turns out to need more repair than expected. A camera inspection first reduces surprises.</p>
+
+{{IMG:sewer-rodding-cost-cleanout|Basement sewer cleanout used for rodding in a Forest Park, IL home|Close-up of a rodding cable entering an open basement cleanout fitting}}
+
+<h2>Is a Sewer Cleanout Worth It?</h2>
+<p>For a house that needs rodding every year or two because of roots, usually yes. Without one, many visits start by pulling a toilet and resetting it, which adds time and cost, and some lines can't be cleared fully from inside the house. A cleanout also makes a <a href="/sewer-camera-inspection/">sewer camera inspection</a> faster and more accurate, and gives a crew quick access in an emergency. Signs you'd benefit:</p>
+<ul>
+<li>Rodding visits that start by pulling a toilet or going through the roof</li>
+<li>A cleanout cap that's buried, seized, cracked or painted over</li>
+<li>Root backups that come back regularly</li>
+<li>A planned sewer repair or replacement, when adding one costs little extra</li>
+</ul>
+<p>See <a href="/guides/sewer-rodding-cost/">sewer rodding cost</a> for how access changes the price of each visit.</p>
+
+<h2>Where Cleanouts Are in Older West Suburb Homes</h2>
+<p>In many older homes here, the main access is a capped fitting near the front basement wall where the sewer leaves the house, or a plug inside the floor drain. Some houses have an old house trap with two caps in the floor. These work for some jobs, but they're often small, rusted shut or awkwardly placed. A modern cleanout at the building drain or just outside the foundation gives full-size access to the lateral.</p>
+
+<h2>Permits</h2>
+<p>A new cleanout is plumbing work on the sewer and usually needs a permit and inspection. In <a href="/river-forest-il/">River Forest</a>, for example, cleanouts need a plumbing permit signed by an Illinois-licensed plumber. Your contractor should pull the permit for whichever village you're in.</p>
+
+<h2>Ways to Keep the Cost Down</h2>
+<ul>
+<li><strong>Add it during other work.</strong> If you're replacing or lining the sewer, a cleanout costs far less while the line is open. See <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost</a>.</li>
+<li><strong>Go inside when it's enough.</strong> If the pipe is exposed in the basement, an interior cleanout may give all the access you need.</li>
+<li><strong>Camera first.</strong> Know the depth and pipe condition before anyone digs.</li>
+<li><strong>Get the scope in writing,</strong> including the cleanout type, location, restoration and permit.</li>
+</ul>
+"""
+
+CLEANOUT_COST_FAQS = [
+    ("How much does it cost to install a sewer cleanout?",
+     "<p>An interior cleanout on an exposed pipe often costs about $300 to $900. An exterior cleanout usually runs $1,400 to $2,500 for one-way and $2,000 to $5,000 for two-way, depending on depth and what has to be restored.</p>"),
+    ("Do I need a sewer cleanout?",
+     "<p>It isn't always required for an existing home, but it makes rodding and camera inspections faster and cheaper. If your line clogs regularly or every visit means pulling a toilet, it's usually worth adding.</p>"),
+    ("What is a two-way cleanout?",
+     "<p>A two-way cleanout has openings that point both toward the house and toward the street, so the whole line can be rodded or inspected from one spot outside.</p>"),
+    ("Can a cleanout be added without digging up the yard?",
+     "<p>Often, yes. If the main drain is exposed in the basement, a cleanout can be cut in there. An outside cleanout needs a small excavation down to the lateral.</p>"),
+    ("Where is my sewer cleanout?",
+     "<p>In older west suburb homes, look for a capped pipe near the front basement wall where the sewer leaves the house, a plug in the floor drain, or two caps in the floor from an old house trap. Some homes have an outside cleanout near the foundation.</p>"),
+]
+
+# ===========================================================================
 # GUIDES HUB
 # ===========================================================================
 _cards = "".join(
@@ -396,7 +625,7 @@ HUB_FAQS = [
     ("Can I get a quote over the phone?",
      "<p>You can get the price of rodding or a camera inspection over the phone. Repair and replacement prices depend on what the camera finds, so a firm quote comes after the inspection.</p>"),
     ("Which guide should I start with?",
-     "<p>If you have recurring clogs, start with <a href=\"/guides/tree-roots-in-sewer-line/\">tree roots in sewer lines</a>. If you've been quoted a replacement, read the <a href=\"/guides/sewer-line-replacement-cost/\">sewer line replacement cost</a> guide. If storms flood your basement, see <a href=\"/guides/overhead-sewer-cost/\">overhead sewer cost</a>.</p>"),
+     "<p>If you have recurring clogs, start with <a href=\"/guides/tree-roots-in-sewer-line/\">tree roots in sewer lines</a>. If you've been quoted a replacement, read the <a href=\"/guides/sewer-line-replacement-cost/\">sewer line replacement cost</a> guide. If storms flood your basement, see <a href=\"/guides/overhead-sewer-cost/\">overhead sewer cost</a> or <a href=\"/guides/backwater-valve-installation-cost/\">backwater valve installation cost</a>. If your ejector pump alarm is going off, read <a href=\"/guides/ejector-pump-replacement-cost/\">ejector pump replacement cost</a>.</p>"),
 ]
 
 
@@ -456,4 +685,37 @@ PAGES = [
                    "Trench showing old clay tile sewer pipe sections being replaced with new pipe"),
          body=CLAY, faqs=CLAY_FAQS, faq_heading="Clay Sewer Pipe FAQ",
          cta_heading="Find Out What Shape Your Clay Line Is In"),
+    page("ejector-pump-replacement-cost", "overhead-sewer",
+         title="Ejector Pump Replacement Cost in the West Suburbs",
+         meta="Sewage ejector pump replacement cost in Oak Park &amp; the west suburbs: pump, pit, alarm &amp; backup prices, and repair vs. replace. Call {{PHONE}}.",
+         h1="Ejector Pump Replacement Cost: What to Expect",
+         lede="What a new sewage ejector pump costs, what else may need replacing, and how to avoid paying emergency rates.",
+         hero_img=("overhead-sewer-cost-ejector-pump", "Sewage ejector pump replacement in a west suburban basement pit",
+                   "New sewage ejector pump being lowered into a basement pit, with discharge piping"),
+         service_schema={"name": "Sewage Ejector Pump Replacement", "type": "Ejector pump replacement"},
+         published="2026-12-14",
+         body=EJECTOR_COST, faqs=EJECTOR_COST_FAQS, faq_heading="Ejector Pump Replacement Cost FAQ",
+         cta_heading="Get a Price on a New Ejector Pump"),
+    page("backwater-valve-installation-cost", "sewer-backup-basement",
+         title="Backwater Valve Installation Cost &amp; Village Rebates",
+         meta="Backwater valve installation cost for Oak Park &amp; west suburb homes: price factors, overhead sewer comparison and village cost-share. Call {{PHONE}}.",
+         h1="Backwater Valve Installation Cost: Prices, Rebates and Options",
+         lede="What a backwater (backflow) valve costs to install in an older basement, how it compares with an overhead sewer, and how village programs cut the price.",
+         hero_img=("basement-flooding-sewer-backup-oak-park", "Basement sewer backup in an Oak Park, IL home that a backwater valve can prevent",
+                   "Water pooled around a basement floor drain after a heavy storm in an older home"),
+         service_schema={"name": "Backwater Valve Installation", "type": "Backwater valve / backflow valve installation"},
+         published="2026-12-14",
+         body=BACKWATER_COST, faqs=BACKWATER_COST_FAQS, faq_heading="Backwater Valve Cost FAQ",
+         cta_heading="Find Out What a Backwater Valve Costs for Your Home"),
+    page("sewer-cleanout-installation-cost", "sewer-line-repair",
+         title="Sewer Cleanout Installation Cost in the West Suburbs",
+         meta="Sewer cleanout installation cost in Oak Park &amp; the west suburbs: inside vs. outside, one-way vs. two-way, and when it's worth it. Call {{PHONE}}.",
+         h1="Sewer Cleanout Installation Cost: What to Expect",
+         lede="What it costs to add a sewer cleanout to an older home, inside or out, and why it can make every future service call cheaper.",
+         hero_img=("sewer-rodding-machine-basement-forest-park", "Sewer cleanout access in a Forest Park, IL basement",
+                   "Sewer rodding cable machine set up next to a basement floor cleanout in an older home"),
+         service_schema={"name": "Sewer Cleanout Installation", "type": "Sewer cleanout installation"},
+         published="2026-12-14",
+         body=CLEANOUT_COST, faqs=CLEANOUT_COST_FAQS, faq_heading="Sewer Cleanout Cost FAQ",
+         cta_heading="Get a Cleanout Quote"),
 ]
