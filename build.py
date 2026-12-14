@@ -176,6 +176,8 @@ def form(page):
       <input id="f-name" name="Name" type="text" autocomplete="name" required>
       <label for="f-phone">Phone</label>
       <input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" required>
+      <label for="f-email">Email <span class="opt">(optional)</span></label>
+      <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email">
       <label for="f-town">Town</label>
       <select id="f-town" name="Town" required><option value="">Choose your town</option>{t_opts}</select>
       <label for="f-problem">Problem</label>
