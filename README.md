@@ -39,15 +39,13 @@ yellow highlight so it can't be missed on the page).
 
 ## Before launch
 
-1. In `config.py` set `PHONE_DISPLAY`, `PHONE_TEL`, `EMAIL`, `BUSINESS_HOURS`.
+1. In `config.py` set `PHONE_DISPLAY`, `PHONE_TEL`, `WEB3FORMS_KEY`, `BUSINESS_HOURS`.
 2. Work through `PLACEHOLDERS.md`. Real photos go in `assets/images/<name>.webp` (1200x800); the build copies them
    to `public/images/` and uses them instead of the SVG placeholders. Social image: `assets/images/og-default.jpg` (1200x630).
    Search the rendered site for `VERIFY` before going live. There should be none left.
 3. `python build.py`
-4. **Activate the form:** the form posts to FormSubmit (`https://formsubmit.co/<EMAIL>`).
-   Submit the form once on the live site, then click the activation link FormSubmit emails you.
-   After activation, FormSubmit gives you a random alias string. Using it in `FORM_ACTION`
-   keeps your email address out of the page source.
+4. **Form:** the form posts to Web3Forms with `WEB3FORMS_KEY` (get one free at web3forms.com; leads go to
+   the email you sign up with). No activation step. Send one test after deploying and check spam the first time.
 5. Deploy `public/` (Netlify, Cloudflare Pages or Vercel: set the publish directory to `public`, no build command
    needed if you commit the built output, or build command `python build.py`).
 6. Submit `https://westsuburbssewerpros.com/sitemap.xml` in Google Search Console.

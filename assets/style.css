@@ -102,7 +102,7 @@ mark.verify{background:#fff1a6;color:#5c4400;font-weight:600;font-size:.88em;pad
 .opt{font-weight:400;color:var(--muted)}
 .btn-submit{width:100%;margin-top:16px;background:var(--orange);color:#fff;font-size:1.12rem;padding:15px}
 .btn-submit:hover{background:var(--orange-d)}
-.fine{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+.form-msg{margin:10px 0 0;color:#b00020;font-weight:700}.fine{font-size:.8rem;color:var(--muted);margin:10px 0 0}
 .hp{position:absolute!important;left:-5000px!important;height:1px;width:1px;opacity:0}
 
 /* FAQ */

@@ -63,7 +63,7 @@ def tokens(s):
         return ""
     s = s.replace("{{CALL}}", f'<a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a>')
     s = s.replace("{{PHONE}}", C.PHONE_DISPLAY).replace("{{TEL}}", C.PHONE_TEL)
-    s = s.replace("{{EMAIL}}", C.EMAIL).replace("{{HOURS}}", C.BUSINESS_HOURS)
+    s = s.replace("{{EMAIL}}", C.PUBLIC_EMAIL).replace("{{HOURS}}", C.BUSINESS_HOURS)
     s = IMG_RE.sub(lambda m: figure(m.group(1), m.group(2), m.group(3)), s)
     s = VERIFY_RE.sub(lambda m: f'<mark class="verify">[VERIFY: {m.group(1)}]</mark>', s)
     return s
@@ -74,7 +74,7 @@ def plain(s):
     if not s:
         return ""
     s = s.replace("{{CALL}}", C.PHONE_DISPLAY).replace("{{PHONE}}", C.PHONE_DISPLAY)
-    s = s.replace("{{TEL}}", C.PHONE_TEL).replace("{{EMAIL}}", C.EMAIL)
+    s = s.replace("{{TEL}}", C.PHONE_TEL).replace("{{EMAIL}}", C.PUBLIC_EMAIL)
     s = s.replace("{{HOURS}}", C.BUSINESS_HOURS)
     s = IMG_RE.sub("", s)
     s = TAG_RE.sub(" ", s)
@@ -158,32 +158,35 @@ def form(page):
     p_opts = "".join(
         f'<option{" selected" if p == sel_problem else ""}>{p}</option>' for p in C.FORM_PROBLEMS)
     u_opts = "".join(
-        f'<label class="radio"><input type="radio" name="Urgent" value="{u}" required> {u}</label>'
+        f'<label class="radio"><input type="radio" name="Urgent" value="{u}"> {u}</label>'
         for u in C.FORM_URGENCY)
     return f"""
 <aside class="estimate" id="estimate" aria-labelledby="estimate-h">
   <div class="form-card">
     <h2 id="estimate-h">Get a Free Estimate</h2>
     <p class="form-sub">Rather talk now? Call <a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a></p>
-    <form action="{C.FORM_ACTION}" method="POST">
-      <input type="hidden" name="_subject" value="New sewer lead: {esc(plain(page['h1']))}">
-      <input type="hidden" name="_next" value="{C.DOMAIN}/thank-you/">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
+    <form action="{C.FORM_ACTION}" method="POST" data-ajax="{C.FORM_ACTION}" data-next="{C.DOMAIN}/thank-you/">
+      <input type="hidden" name="access_key" value="{C.WEB3FORMS_KEY}">
+      <input type="hidden" name="subject" value="New sewer lead: {esc(plain(page['h1']))}">
+      <input type="hidden" name="from_name" value="{C.BRAND} website">
+      <input type="hidden" name="redirect" value="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="Page" value="{C.DOMAIN}{path}">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="f-name">Name</label>
       <input id="f-name" name="Name" type="text" autocomplete="name" required>
       <label for="f-phone">Phone</label>
       <input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" required>
+      <label for="f-email">Email <span class="opt">(optional)</span></label>
+      <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email">
       <label for="f-town">Town</label>
-      <select id="f-town" name="Town" required><option value="">Choose your town</option>{t_opts}</select>
+      <select id="f-town" name="Town"><option value="">Choose your town</option>{t_opts}</select>
       <label for="f-problem">Problem</label>
-      <select id="f-problem" name="Problem" required><option value="">What's going on?</option>{p_opts}</select>
+      <select id="f-problem" name="Problem"><option value="">What's going on?</option>{p_opts}</select>
       <fieldset><legend>Urgent?</legend>{u_opts}</fieldset>
       <label for="f-msg">Message <span class="opt">(optional)</span></label>
       <textarea id="f-msg" name="Message" rows="3" placeholder="e.g. water coming up through the floor drain"></textarea>
       <button class="btn btn-submit" type="submit">Get My Free Estimate</button>
+      <p class="form-msg" role="alert" hidden></p>
       <p class="fine">We'll call you within 15 minutes during business hours. By submitting, you agree to be contacted about your request. <a href="/privacy-policy/">Privacy policy</a>.</p>
     </form>
   </div>
@@ -225,13 +228,12 @@ def guide_service_box(page):
 # Schema
 # --------------------------------------------------------------------------
 def org_schema():
-    return {
+    org = {
         "@type": "Organization",
         "@id": C.DOMAIN + "/#org",
         "name": C.BRAND,
         "url": C.DOMAIN + "/",
         "telephone": C.PHONE_TEL,
-        "email": C.EMAIL,
         "description": ("Connects homeowners in Oak Park and the west suburbs of Chicago with "
                         "independent, licensed and insured local sewer contractors."),
         "areaServed": [{"@type": "City", "name": f"{t['name']}, IL",
@@ -240,6 +242,9 @@ def org_schema():
                          "contactType": "customer service", "areaServed": "US-IL",
                          "availableLanguage": "English"},
     }
+    if C.PUBLIC_EMAIL:
+        org["email"] = C.PUBLIC_EMAIL
+    return org
 
 
 def crumbs_of(page):
@@ -288,7 +293,23 @@ with open(os.path.join(ROOT, "assets", "style.css"), encoding="utf-8") as fh:
 
 JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(){"
       "var n=document.getElementById('nav'),o=n.classList.toggle('open');"
-      "this.setAttribute('aria-expanded',o)});")
+      "this.setAttribute('aria-expanded',o)});"
+      # Fast form submit: send in the background (keepalive survives navigation)
+      # and go to the thank-you page as soon as Web3Forms confirms, or after
+      # FORM_MAX_WAIT ms at most. If the request fails, fall back to a normal post.
+      # A missing required field shows a plain message under the button.
+      "document.querySelectorAll('form[data-ajax]').forEach(function(f){"
+      "var b=f.querySelector('[type=submit]'),m=f.querySelector('.form-msg');"
+      "function say(t){if(m){m.textContent=t;m.hidden=!t}}"
+      "f.addEventListener('invalid',function(e){say('Please add your '+(e.target.name||'details').toLowerCase()+' so we can call you back.')},true);"
+      "f.addEventListener('submit',function(e){"
+      "if(!window.fetch||!window.FormData)return;e.preventDefault();say('');"
+      "var done=0;b.disabled=true;b.textContent='Sending\u2026';"
+      "function go(){if(!done){done=1;location.href=f.dataset.next}}"
+      "function post(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}}"
+      "try{fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
+      ".then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;go()}).catch(post)}catch(x){post()}"
+      "setTimeout(go," + str(C.FORM_MAX_WAIT) + ")})});")
 
 
 def render(page, draft=False):
@@ -547,7 +568,8 @@ def write_placeholders(pages, draft_pages):
            "## 1. Global settings (config.py)", "",
            f"- `PHONE_DISPLAY` = `{C.PHONE_DISPLAY}` (shown on every page, all CTAs)",
            f"- `PHONE_TEL` = `{C.PHONE_TEL}` (tel: links + schema)",
-           f"- `EMAIL` = `{C.EMAIL}` (form delivery via FormSubmit + schema)",
+           f"- `WEB3FORMS_KEY` = `{C.WEB3FORMS_KEY}` (form delivery via Web3Forms)",
+           f"- `PUBLIC_EMAIL` = `{C.PUBLIC_EMAIL}` (shown on privacy page + schema; blank = hidden)",
            f"- `BUSINESS_HOURS` = `{C.BUSINESS_HOURS}`", "",
            "## 2. [VERIFY] items, by page", ""]
     total = 0

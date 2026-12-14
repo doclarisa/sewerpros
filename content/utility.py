@@ -77,6 +77,10 @@ ABOUT_FAQS = [
      "<p>Ask for their license and certificate of insurance. You can check an Illinois plumbing license with the Illinois Department of Public Health's Plumbing License Verification tool.</p>"),
 ]
 
+_PRIV_CONTACT = (" or email {{EMAIL}}" if C.PUBLIC_EMAIL
+                 else ' or send a message through our <a href="/contact/">contact form</a>')
+_PRIV_FOOTER = " &middot; {{EMAIL}}" if C.PUBLIC_EMAIL else ""
+
 PRIVACY = f"""
 <p><strong>Effective date:</strong> December 2026. This policy explains what information {C.BRAND} ("we," "us") collects through westsuburbssewerpros.com and by phone, how we use it, and your choices.</p>
 
@@ -98,7 +102,7 @@ PRIVACY = f"""
 <p>We share your request details with the independent contractor who will service it. That contractor uses your information to contact you and provide services, under their own privacy practices. We also use service providers that help operate the site, such as hosting, form delivery and call tracking, who process data on our behalf. We do not sell your personal information or share it for cross-context advertising.</p>
 
 <h2>Form Processing</h2>
-<p>Form submissions are delivered by FormSubmit (formsubmit.co), which emails your submission to us.</p>
+<p>Form submissions are delivered by Web3Forms (web3forms.com), which emails your submission to us.</p>
 
 <h2>Cookies</h2>
 <p>The site itself does not require cookies to work. Analytics or advertising tools, if used, may set cookies. You can block or delete cookies in your browser settings.</p>
@@ -107,7 +111,7 @@ PRIVACY = f"""
 <p>We keep request details for up to 24 months, then delete them.</p>
 
 <h2>Your Choices</h2>
-<p>To ask what information we have about you, or to ask us to delete it or stop contacting you, call {{{{CALL}}}} or email {{{{EMAIL}}}}. We'll respond within a reasonable time.</p>
+<p>To ask what information we have about you, or to ask us to delete it or stop contacting you, call {{{{CALL}}}}{_PRIV_CONTACT}. We'll respond within a reasonable time.</p>
 
 <h2>Children</h2>
 <p>This site is intended for adults and is not directed to children under 13.</p>
@@ -116,7 +120,7 @@ PRIVACY = f"""
 <p>We may update this policy. The effective date above shows when it last changed.</p>
 
 <h2>Contact</h2>
-<p>{C.BRAND} &middot; {C.TAGLINE} &middot; {{{{CALL}}}} &middot; {{{{EMAIL}}}}</p>
+<p>{C.BRAND} &middot; {C.TAGLINE} &middot; {{{{CALL}}}}{_PRIV_FOOTER}</p>
 """
 
 THANKS = f"""

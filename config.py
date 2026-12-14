@@ -11,13 +11,23 @@ BRAND = "West Suburbs Sewer Pros"
 # --- PLACEHOLDERS: replace before launch -----------------------------------
 PHONE_DISPLAY = "(773) 946-5858"   # e.g. "(708) 555-0123"
 PHONE_TEL = "+17739465858"                  # e.g. "+17085550123" (used in tel: links + schema)
-EMAIL = "postcardbaboon@gmail.com"                           # lead inbox, e.g. "leads@westsuburbssewerpros.com"
 BUSINESS_HOURS = "Mon–Sat, 7 am–7 pm"
 # ----------------------------------------------------------------------------
 
-# Form handler. FormSubmit.co emails each submission to EMAIL and redirects
-# to /thank-you/. The first submission triggers a one-time activation email.
-FORM_ACTION = "https://formsubmit.co/" + EMAIL
+# Form handler: Web3Forms (web3forms.com). Each submission is emailed to the
+# inbox the access key was created with. The access key is meant to be public
+# (it only allows sending to that inbox), so it's safe in the page source.
+WEB3FORMS_KEY = "45fe1323-38bb-4971-8fff-abe374daded1"
+FORM_ACTION = "https://api.web3forms.com/submit"
+# With JavaScript on, the form is sent in the background and the visitor goes
+# to /thank-you/ as soon as Web3Forms confirms, or after FORM_MAX_WAIT ms.
+# Without JavaScript it's a normal post that Web3Forms redirects to /thank-you/.
+FORM_MAX_WAIT = 4000
+
+# Email shown publicly (privacy page + schema). Leave "" to keep the inbox
+# private; set it to a business address (e.g. info@westsuburbssewerpros.com)
+# once you have one.
+PUBLIC_EMAIL = ""
 
 # Real photos live in assets/images/<name>.webp (1200x800). Any image without
 # a photo there gets a generated SVG placeholder. Social share image:
