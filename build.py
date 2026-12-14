@@ -165,13 +165,13 @@ def form(page):
   <div class="form-card">
     <h2 id="estimate-h">Get a Free Estimate</h2>
     <p class="form-sub">Rather talk now? Call <a class="tel" href="tel:{C.PHONE_TEL}">{C.PHONE_DISPLAY}</a></p>
-    <form action="{C.FORM_ACTION}" method="POST" data-ajax="{C.FORM_AJAX}" data-next="{C.DOMAIN}/thank-you/">
-      <input type="hidden" name="_subject" value="New sewer lead: {esc(plain(page['h1']))}">
-      <input type="hidden" name="_next" value="{C.DOMAIN}/thank-you/">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
+    <form action="{C.FORM_ACTION}" method="POST" data-ajax="{C.FORM_ACTION}" data-next="{C.DOMAIN}/thank-you/">
+      <input type="hidden" name="access_key" value="{C.WEB3FORMS_KEY}">
+      <input type="hidden" name="subject" value="New sewer lead: {esc(plain(page['h1']))}">
+      <input type="hidden" name="from_name" value="{C.BRAND} website">
+      <input type="hidden" name="redirect" value="{C.DOMAIN}/thank-you/">
       <input type="hidden" name="Page" value="{C.DOMAIN}{path}">
-      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label for="f-name">Name</label>
       <input id="f-name" name="Name" type="text" autocomplete="name" required>
       <label for="f-phone">Phone</label>
@@ -300,7 +300,7 @@ JS = ("document.querySelector('.menu-toggle').addEventListener('click',function(
       "var b=f.querySelector('[type=submit]'),done=0;b.disabled=true;b.textContent='Sending\u2026';"
       "function go(){if(!done){done=1;location.href=f.dataset.next}}"
       "fetch(f.dataset.ajax,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'},keepalive:true})"
-      ".then(function(r){if(!r.ok)throw 0;go()})"
+      ".then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;go()})"
       ".catch(function(){if(!done){done=1;f.removeAttribute('data-ajax');HTMLFormElement.prototype.submit.call(f)}});"
       "setTimeout(go," + str(C.FORM_MAX_WAIT) + ")})});")
 
@@ -561,8 +561,7 @@ def write_placeholders(pages, draft_pages):
            "## 1. Global settings (config.py)", "",
            f"- `PHONE_DISPLAY` = `{C.PHONE_DISPLAY}` (shown on every page, all CTAs)",
            f"- `PHONE_TEL` = `{C.PHONE_TEL}` (tel: links + schema)",
-           f"- `EMAIL` = `{C.EMAIL}` (FormSubmit inbox; not shown on the site)",
-           f"- `FORMSUBMIT_ID` = `{C.FORMSUBMIT_ID}` (form action alias)",
+           f"- `WEB3FORMS_KEY` = `{C.WEB3FORMS_KEY}` (form delivery via Web3Forms)",
            f"- `PUBLIC_EMAIL` = `{C.PUBLIC_EMAIL}` (shown on privacy page + schema; blank = hidden)",
            f"- `BUSINESS_HOURS` = `{C.BUSINESS_HOURS}`", "",
            "## 2. [VERIFY] items, by page", ""]

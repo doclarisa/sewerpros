@@ -102,7 +102,7 @@ PRIVACY = f"""
 <p>We share your request details with the independent contractor who will service it. That contractor uses your information to contact you and provide services, under their own privacy practices. We also use service providers that help operate the site, such as hosting, form delivery and call tracking, who process data on our behalf. We do not sell your personal information or share it for cross-context advertising.</p>
 
 <h2>Form Processing</h2>
-<p>Form submissions are delivered by FormSubmit (formsubmit.co), which emails your submission to us.</p>
+<p>Form submissions are delivered by Web3Forms (web3forms.com), which emails your submission to us.</p>
 
 <h2>Cookies</h2>
 <p>The site itself does not require cookies to work. Analytics or advertising tools, if used, may set cookies. You can block or delete cookies in your browser settings.</p>
