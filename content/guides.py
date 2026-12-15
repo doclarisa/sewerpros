@@ -605,6 +605,223 @@ CLEANOUT_COST_FAQS = [
 ]
 
 # ===========================================================================
+# HOW TO CHOOSE A SEWER COMPANY IN OAK PARK
+# ===========================================================================
+LICENSE_URL = "https://dph.illinois.gov/topics-services/environmental-health-protection/plumbing.html"
+
+CHOOSE = f"""
+<p>Choosing a sewer company in Oak Park comes down to a few things you can check before anyone starts digging: an Illinois plumbing license, insurance, a camera inspection you can see for yourself, and a written quote that spells out the method, permits and restoration. Oak Park's old clay laterals, big parkway trees and village permit rules make some companies a better fit than others. Below is a checklist for comparing them, the questions to ask, and a list of established companies that serve Oak Park.</p>
+
+<h2>What to Check Before You Hire a Sewer Company</h2>
+<ul>
+<li><strong>Illinois plumbing license.</strong> Sewer work in Illinois must be done by, or under, a plumber licensed by the Illinois Department of Public Health, and plumbing contractors must register with the state every year. You can check a license on the <a href="{LICENSE_URL}" rel="nofollow noopener">IDPH plumbing program page</a>.</li>
+<li><strong>Liability insurance.</strong> Ask for a certificate of insurance. Work in the parkway or street needs it, and River Forest requires plumbers working there to carry at least $1 million in coverage and post a $25,000 bond.</li>
+<li><strong>Camera first.</strong> A good company puts a camera in the line before quoting a repair, and gives you the video. See <a href="/sewer-camera-inspection/">sewer camera inspection</a>.</li>
+<li><strong>A written, itemized quote.</strong> It should name the method (spot repair, full replacement, lining), the length of pipe, the pipe material, the permit, restoration and the warranty.</li>
+<li><strong>They pull the permit.</strong> Sewer repairs in Oak Park need a village plumbing permit, plus a right-of-way permit for parkway or street work. The contractor should handle both.</li>
+<li><strong>Experience with old homes and parkway trees.</strong> Oak Park requires tree protection around parkway trees during construction. A company that works here often knows the rules and how to work around the roots.</li>
+<li><strong>Clear pricing for rodding.</strong> Be wary of very low advertised rodding prices that grow once the truck arrives. See <a href="/guides/sewer-rodding-cost/">sewer rodding cost</a> for typical local ranges.</li>
+</ul>
+
+<h2>Questions to Ask on the Phone</h2>
+<ol>
+<li>Are you licensed in Illinois, and who is the licensed plumber on my job?</li>
+<li>What does a main line rodding cost through my cleanout, and what if you have to pull a toilet?</li>
+<li>Will you run a camera, and will I get a copy of the video?</li>
+<li>Do you do spot repairs and lining, or only full replacement?</li>
+<li>Who pulls the Oak Park permit, and is it in the quote?</li>
+<li>What restoration is included: lawn, sidewalk, driveway, street patch?</li>
+<li>What warranty do you give on labor and materials, in writing?</li>
+<li>Do you charge more for nights, weekends or emergencies?</li>
+</ol>
+
+<h2>Red Flags</h2>
+<ul>
+<li>A full replacement quote with no camera video to back it up</li>
+<li>Pressure to sign the same day, or a price that's only good "right now"</li>
+<li>No written quote, or a quote that leaves out permits and restoration</li>
+<li>Asking you to pull the permit yourself</li>
+<li>Large cash deposits before any work is scheduled</li>
+</ul>
+
+{{{{IMG:sewer-camera-inspection-oak-park-home|Sewer camera inspection at an older Oak Park, IL home before choosing a repair company|Technician feeding a sewer inspection camera into a basement cleanout of an older home}}}}
+
+<div class="callout"><p><strong>Rather not call around?</strong> Call {{{{CALL}}}} or use the free estimate form. We'll match you with an independent, licensed and insured local contractor who serves Oak Park, usually the same day. You can still compare them against the checklist above.</p></div>
+
+<h2>Sewer and Plumbing Companies That Serve Oak Park</h2>
+<p>These are established companies that list sewer or drain services in Oak Park. The list is in alphabetical order, and details come from each company's own website as of December 2026. West Suburbs Sewer Pros is not affiliated with these companies, and listing them isn't an endorsement. Check the license, insurance and recent reviews of any company before you hire it.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Company</th><th>Based in</th><th>Sewer services listed on their site</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.baethkeplumbing.com/plumbing/oak-park/" rel="nofollow noopener">John Baethke &amp; Son Plumbing</a></td><td>Chicago (since 1993)</td><td>Main sewer line repair, sewer line cleaning</td></tr>
+<tr><td><a href="https://mrrooter.com/oak-park" rel="nofollow noopener">Mr. Rooter Plumbing of Oak Park</a></td><td>Oak Park area (franchise)</td><td>Sewer repair, camera inspection, trenchless repair, pipe lining, drain jetting</td></tr>
+<tr><td><a href="https://www.nuzzoplumbing.com/oak-park-plumber" rel="nofollow noopener">Nuzzo Sewer &amp; Plumbing</a></td><td>Chicago (since 1948)</td><td>Sewer repair, sewer installation, sewer rodding</td></tr>
+<tr><td><a href="https://reegplumbing.com/" rel="nofollow noopener">Reeg Plumbing</a></td><td>Oak Park (Madison Street)</td><td>General plumbing and drain clearing</td></tr>
+<tr><td><a href="https://www.rotorooter.com/oakparkil/" rel="nofollow noopener">Roto-Rooter (Oak Park)</a></td><td>National company, local service</td><td>Sewer line service, camera inspection, excavation; 24/7</td></tr>
+<tr><td><a href="https://www.scottishplumber.com/areas-served/oak-park/" rel="nofollow noopener">The Scottish Plumber</a></td><td>Villa Park</td><td>Camera inspection, rodding, trenchless lining, overhead sewers</td></tr>
+</tbody></table></div>
+<p>Own a sewer company that serves Oak Park and want to be listed, or to have your details corrected? <a href="/contact/">Contact us</a>.</p>
+
+<h2>Oak Park Details Any Good Sewer Company Should Know</h2>
+<ul>
+<li><strong>Who owns what.</strong> The homeowner generally owns the lateral all the way to the village main, which is often under the middle of the street. See <a href="/guides/does-the-village-pay-for-sewer-line-repair/">does the village pay for sewer line repair?</a></li>
+<li><strong>Permits.</strong> Plumbing permits go through the village's Permits Processing Division (708-358-5430). Parkway and street work also needs a right-of-way permit.</li>
+<li><strong>Flood control grant.</strong> Oak Park's Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 4 units. A company that knows the program can help with the paperwork. More: <a href="/oak-park-il/">sewer repair in Oak Park</a>.</li>
+<li><strong>Insurance.</strong> Most policies don't pay to fix the pipe itself. See <a href="/guides/does-insurance-cover-sewer-line-repair/">does insurance cover sewer line repair?</a></li>
+</ul>
+"""
+
+CHOOSE_FAQS = [
+    ("How do I find a good sewer company in Oak Park?",
+     "<p>Check the Illinois plumbing license and insurance, ask for a camera inspection and the video, and get a written, itemized quote that includes the permit and restoration. Compare two or three quotes for the same scope.</p>"),
+    ("How do I check if a plumber is licensed in Illinois?",
+     f"<p>Plumbers are licensed by the Illinois Department of Public Health, and plumbing contractors register with IDPH every year. You can look them up through the <a href=\"{LICENSE_URL}\" rel=\"nofollow noopener\">IDPH plumbing program</a>, and ask the company for the license number of the plumber on your job.</p>"),
+    ("Should I get more than one quote for sewer repair?",
+     "<p>For anything beyond rodding, yes. Two or three quotes based on the same camera video make it easy to see whether a spot repair, lining or full replacement is really needed.</p>"),
+    ("Is the cheapest sewer company the best choice?",
+     "<p>Not always. A low quote that leaves out permits, restoration or a warranty can cost more in the end. Compare what's included, not just the total.</p>"),
+    ("What does West Suburbs Sewer Pros do?",
+     "<p>We're a referral service. We connect Oak Park and west suburb homeowners with independent, licensed and insured local sewer contractors. We don't do the work ourselves.</p>"),
+]
+
+# ===========================================================================
+# DOES THE VILLAGE PAY FOR SEWER LINE REPAIR?
+# ===========================================================================
+VILLAGE_PAYS = """
+<p>In most cases, no: in Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park, the homeowner owns the sewer lateral from the house all the way to the public main, and pays to repair it, even the part under the parkway and street. The village maintains the main itself. There are a few important exceptions, though. River Forest helps pay for structural repairs under the roadway, and several villages help pay for flood control like overhead sewers and backflow valves. Here's who pays for what, town by town.</p>
+
+<h2>Who Owns the Sewer Line: You or the Village?</h2>
+<p>Your sewer has two parts:</p>
+<ul>
+<li><strong>The lateral</strong> (also called the service line or house sewer) runs from your foundation, under the yard and parkway, to the main. In these towns the homeowner generally owns and maintains all of it, including the connection to the main. The main is often under the middle of the street, so your pipe can run under the sidewalk, parkway and half the road.</li>
+<li><strong>The main</strong> is the large public sewer under the street. The village or city owns and maintains it.</li>
+</ul>
+<p>So a root clog, crack or collapse in the lateral is usually the homeowner's to fix and pay for, even if it's under the street. A blockage or break in the main is the village's.</p>
+
+<h2>Town-by-Town: What the Village Pays For</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Town</th><th>Lateral repair</th><th>Flood control help</th></tr></thead>
+<tbody>
+<tr><td><a href="/oak-park-il/">Oak Park</a></td><td>Homeowner pays</td><td>50% of an overhead sewer or backflow valve, up to $3,500 (owner-occupied, 1 to 4 units)</td></tr>
+<tr><td><a href="/berwyn-il/">Berwyn</a></td><td>Homeowner pays (the city says the owner is responsible from the house to the main)</td><td>50%, up to $3,500, for overhead sewers and backflow valves; call 708-788-2660 ext. 6434 to confirm what's open</td></tr>
+<tr><td><a href="/forest-park-il/">Forest Park</a></td><td>Homeowner pays</td><td>No program listed online; call the village</td></tr>
+<tr><td><a href="/river-forest-il/">River Forest</a></td><td>Homeowner pays, but the village reimburses structural repairs under the roadway, up to $7,500</td><td>50% up to $4,000, or 80% up to $6,000 in high-risk locations ($7,500 where access is limited)</td></tr>
+<tr><td><a href="/elmwood-park-il/">Elmwood Park</a></td><td>Homeowner pays</td><td>Has helped in the past; call Village Hall at 708-452-7300</td></tr>
+</tbody></table></div>
+<p>Programs change, run out of money or pause, and most require approval before work starts. Always check with the village before you sign a contract.</p>
+
+<h2>When the Village Does Pay</h2>
+<h3>The problem is in the main</h3>
+<p>If a camera shows your lateral is clear and the blockage or break is in the public main, it's the village's problem. Report it to public works with the camera video and the locator's distance to the problem. In Forest Park, main-line problems go to the Department of Streets and Public Improvements at 708-615-6266.</p>
+<h3>A village reimbursement program applies</h3>
+<p>River Forest's Sewer Lateral Repair Reimbursement Program helps pay for structural repairs to the part of the lateral under the roadway, up to $7,500. Approval and village rules apply, so contact the village before the work.</p>
+<h3>You're adding flood control</h3>
+<p>Oak Park, Berwyn and River Forest help pay for overhead sewers and backflow valves that stop storm backups. These programs don't pay to fix a broken lateral, but they can cut the cost of protecting your basement by half or more. See <a href="/guides/overhead-sewer-cost/">overhead sewer cost</a> and <a href="/guides/backwater-valve-installation-cost/">backwater valve installation cost</a>.</p>
+
+{{IMG:sewer-line-repair-excavation-berwyn|Sewer lateral repair under the parkway in front of a Berwyn, IL home|Excavation in a parkway between the sidewalk and street, with a crew repairing an old sewer lateral}}
+
+<h2>How to Prove the Problem Is the Village's</h2>
+<ol>
+<li>Have the line rodded if it's backed up, then run a <a href="/sewer-camera-inspection/">camera inspection</a> all the way to the main.</li>
+<li>Ask for the video and the locator readings: the distance from the cleanout and the depth of the problem.</li>
+<li>If the problem is at or past the connection to the main, send the video to the village's public works department and ask them to inspect.</li>
+<li>Don't dig in the street yourself. Work in the right-of-way needs a village permit.</li>
+</ol>
+
+<h2>Why the Street Portion Costs So Much</h2>
+<p>When the break is under the street, the repair needs a right-of-way permit, traffic control, saw-cutting pavement and a street patch to village standards. That can add thousands of dollars. Trenchless lining can often fix the street section without opening the road. See <a href="/trenchless-sewer-repair/">trenchless sewer repair</a> and <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost</a>.</p>
+
+<h2>Other Ways to Lower What You Pay</h2>
+<ul>
+<li><strong>Insurance:</strong> a service line endorsement may cover the pipe. See <a href="/guides/does-insurance-cover-sewer-line-repair/">does insurance cover sewer line repair?</a></li>
+<li><strong>Spot repair or lining</strong> instead of full replacement, if the camera shows the damage is limited</li>
+<li><strong>Bundle work:</strong> fix the lateral and add flood control at the same time to share permits and digging</li>
+<li><strong>Get two or three quotes</strong> based on the same camera video. See <a href="/guides/choose-sewer-company-oak-park/">how to choose a sewer company</a>.</li>
+</ul>
+"""
+
+VILLAGE_PAYS_FAQS = [
+    ("Does the village pay for sewer line replacement?",
+     "<p>Usually not. In Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park, the homeowner generally owns the lateral all the way to the main and pays for its repair or replacement. River Forest reimburses structural repairs under the roadway, up to $7,500.</p>"),
+    ("Is the sewer line under the street my responsibility?",
+     "<p>In these towns, generally yes. Your lateral runs to the main, which is often under the middle of the street, and the homeowner owns that whole run. The main itself belongs to the village.</p>"),
+    ("Who pays if the village main is blocked?",
+     "<p>The village. If a camera inspection shows your lateral is clear and the problem is in the main, report it to public works with the video.</p>"),
+    ("Do villages help pay to prevent sewer backups?",
+     "<p>Several do. Oak Park and Berwyn have paid 50% up to $3,500 for overhead sewers and backflow valves, and River Forest pays 50% up to $4,000, or more in high-risk spots. Approval is usually required before work starts.</p>"),
+    ("Does a parkway tree make the village responsible for root damage?",
+     "<p>Generally no. Roots get into the lateral through leaking joints, and the lateral is the homeowner's. Parkway trees are village property, though, so the village has to approve any work near them.</p>"),
+]
+
+# ===========================================================================
+# DOES INSURANCE COVER SEWER LINE REPAIR?
+# ===========================================================================
+INSURANCE = """
+<p>Standard homeowners insurance usually doesn't pay to repair or replace a sewer line. Most policies treat a cracked, root-filled or worn-out pipe as wear and tear, which they exclude. Two add-ons change that: a <strong>service line endorsement</strong>, which can cover the pipe itself, and a <strong>sewer or water backup endorsement</strong>, which covers damage inside your home when sewage backs up. Many Oak Park and west suburb homeowners have one but not the other. Here's what each covers and what to do before you file a claim.</p>
+
+<h2>What Homeowners Insurance Usually Covers (and Doesn't)</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Situation</th><th>Standard policy</th><th>With the right endorsement</th></tr></thead>
+<tbody>
+<tr><td>Repairing or replacing the sewer pipe</td><td>Usually not covered</td><td>Service line endorsement may cover it</td></tr>
+<tr><td>Tree roots in the line</td><td>Usually not covered</td><td>Service line coverage may cover the repair; read the exclusions</td></tr>
+<tr><td>Damage to the basement from a sewer backup</td><td>Usually excluded</td><td>Sewer/water backup endorsement, up to its limit</td></tr>
+<tr><td>Routine rodding</td><td>Not covered (maintenance)</td><td>Usually still not covered</td></tr>
+<tr><td>Street flooding coming in from outside</td><td>Not covered</td><td>Flood insurance, not a backup endorsement</td></tr>
+<tr><td>Overhead sewer or backflow valve</td><td>Not covered (prevention)</td><td>Some insurers offer a discount; ask</td></tr>
+</tbody></table></div>
+<p>Every policy is different. This is general information, not insurance advice. Your policy and agent have the final word.</p>
+
+<h2>Service Line Coverage: Paying for the Pipe</h2>
+<p>A service line endorsement covers buried utility lines on your property, often including the sewer lateral. It's usually an inexpensive add-on with its own limit and deductible. Things to check:</p>
+<ul>
+<li><strong>The limit.</strong> Many are $10,000 to $25,000. A full replacement with a street opening can cost more.</li>
+<li><strong>Where coverage ends.</strong> In these towns you own the lateral all the way to the main under the street. Make sure the coverage doesn't stop at the property line.</li>
+<li><strong>Wear and tear and roots.</strong> Some endorsements exclude gradual deterioration or roots. Read the exclusions.</li>
+<li><strong>Restoration and excavation.</strong> Ask whether digging, lawn, sidewalk and street restoration are included.</li>
+</ul>
+
+<h2>Sewer Backup Coverage: Paying for the Basement</h2>
+<p>A sewer or water backup endorsement pays for damage when sewage or water backs up through your drains: cleanup, drywall, flooring and belongings, up to its limit. It usually doesn't pay to fix the pipe that caused it. With older combined sewers that surcharge in heavy storms, this coverage matters in Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park. If you have a finished basement, check that the limit is high enough to cover it. See <a href="/sewer-backup-basement/">basement flooding and sewer backup</a>.</p>
+
+{{IMG:basement-flooding-sewer-backup-oak-park|Basement sewer backup damage in an Oak Park, IL home that may be covered by a water backup endorsement|Water pooled around a basement floor drain after a heavy storm in an older home}}
+
+<h2>Before You File a Claim</h2>
+<ol>
+<li><strong>Stop the damage.</strong> Stop using water and get the line rodded if it's backed up.</li>
+<li><strong>Document everything.</strong> Take photos and video of the water, the damage and the floor drain before cleanup.</li>
+<li><strong>Get a camera inspection.</strong> The video shows the cause (roots, a break, a sag or a storm surcharge), which is what the insurer will ask about. See <a href="/sewer-camera-inspection/">sewer camera inspection</a>.</li>
+<li><strong>Call your agent promptly.</strong> Ask which coverage applies and what the deductible and limit are.</li>
+<li><strong>Keep every receipt</strong> for rodding, cleanup, repairs and anything you throw away.</li>
+<li><strong>Get a written repair quote</strong> with the method, length, permit and restoration. See <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost</a>.</li>
+</ol>
+
+<h2>Home Warranties and Utility Line Plans</h2>
+<p>Home warranties and third-party utility line plans sometimes cover sewer laterals, often with low limits and many exclusions. Read the contract closely before relying on one, and compare it with a service line endorsement from your own insurer.</p>
+
+<h2>If Insurance Won't Pay</h2>
+<ul>
+<li>Check whether your village helps. River Forest reimburses some repairs under the street, and Oak Park, Berwyn and River Forest help pay for flood control. See <a href="/guides/does-the-village-pay-for-sewer-line-repair/">does the village pay for sewer line repair?</a></li>
+<li>Ask about a spot repair or <a href="/trenchless-sewer-repair/">trenchless lining</a> if the damage is limited.</li>
+<li>Get two or three quotes based on the same camera video. See <a href="/guides/choose-sewer-company-oak-park/">how to choose a sewer company</a>.</li>
+<li>Add service line and backup coverage now, so the next problem is covered.</li>
+</ul>
+"""
+
+INSURANCE_FAQS = [
+    ("Does homeowners insurance cover sewer line repair?",
+     "<p>A standard policy usually doesn't, because a worn, cracked or root-filled pipe is treated as wear and tear. A service line endorsement can cover the pipe repair, up to its limit.</p>"),
+    ("Does insurance cover tree roots in a sewer line?",
+     "<p>Usually not under a standard policy. Some service line endorsements cover root damage and some exclude it, so read yours.</p>"),
+    ("Does homeowners insurance cover a sewer backup in the basement?",
+     "<p>Only if you have a sewer or water backup endorsement, which covers the damage inside your home up to its limit. It usually doesn't cover fixing the pipe.</p>"),
+    ("Is sewer backup the same as flood insurance?",
+     "<p>No. Flood insurance covers water coming in from outside, like street flooding. Sewer backup coverage is a separate endorsement on your homeowners policy.</p>"),
+    ("How much does service line coverage cost?",
+     "<p>It's usually an inexpensive add-on to a homeowners policy, but prices and limits vary by insurer. Ask your agent for the cost, limit, deductible and exclusions.</p>"),
+]
+
+# ===========================================================================
 # GUIDES HUB
 # ===========================================================================
 _cards = "".join(
@@ -625,7 +842,7 @@ HUB_FAQS = [
     ("Can I get a quote over the phone?",
      "<p>You can get the price of rodding or a camera inspection over the phone. Repair and replacement prices depend on what the camera finds, so a firm quote comes after the inspection.</p>"),
     ("Which guide should I start with?",
-     "<p>If you have recurring clogs, start with <a href=\"/guides/tree-roots-in-sewer-line/\">tree roots in sewer lines</a>. If you've been quoted a replacement, read the <a href=\"/guides/sewer-line-replacement-cost/\">sewer line replacement cost</a> guide. If storms flood your basement, see <a href=\"/guides/overhead-sewer-cost/\">overhead sewer cost</a> or <a href=\"/guides/backwater-valve-installation-cost/\">backwater valve installation cost</a>. If your ejector pump alarm is going off, read <a href=\"/guides/ejector-pump-replacement-cost/\">ejector pump replacement cost</a>.</p>"),
+     "<p>If you have recurring clogs, start with <a href=\"/guides/tree-roots-in-sewer-line/\">tree roots in sewer lines</a>. If you've been quoted a replacement, read the <a href=\"/guides/sewer-line-replacement-cost/\">sewer line replacement cost</a> guide. If you are comparing companies, read <a href=\"/guides/choose-sewer-company-oak-park/\">how to choose a sewer company</a>. If storms flood your basement, see <a href=\"/guides/overhead-sewer-cost/\">overhead sewer cost</a> or <a href=\"/guides/backwater-valve-installation-cost/\">backwater valve installation cost</a>. If your ejector pump alarm is going off, read <a href=\"/guides/ejector-pump-replacement-cost/\">ejector pump replacement cost</a>.</p>"),
 ]
 
 
@@ -718,4 +935,34 @@ PAGES = [
          published="2026-12-14",
          body=CLEANOUT_COST, faqs=CLEANOUT_COST_FAQS, faq_heading="Sewer Cleanout Cost FAQ",
          cta_heading="Get a Cleanout Quote"),
+    page("choose-sewer-company-oak-park", "sewer-line-repair",
+         title="How to Choose a Sewer Company in Oak Park, IL",
+         meta="How to choose a sewer company in Oak Park, IL: license and insurance checks, questions to ask, red flags and companies that serve Oak Park. {{PHONE}}.",
+         h1="How to Choose a Sewer Company in Oak Park",
+         lede="A checklist for comparing sewer companies, the questions to ask, red flags, and established companies that serve Oak Park.",
+         hero_img=("sewer-repair-oak-park-il", "Sewer contractor at an older home in Oak Park, IL",
+                   "Sewer contractor's truck and crew in front of an older Oak Park home"),
+         published="2026-12-15",
+         body=CHOOSE, faqs=CHOOSE_FAQS, faq_heading="Choosing a Sewer Company FAQ",
+         cta_heading="Want Us to Match You With a Local Pro?"),
+    page("does-the-village-pay-for-sewer-line-repair", "sewer-line-repair",
+         title="Does the Village Pay for Sewer Line Repair?",
+         meta="Does the village pay for sewer line repair in Oak Park, Berwyn &amp; nearby towns? Who owns the line, what each village covers. Call {{PHONE}}.",
+         h1="Does the Village Pay for Sewer Line Repair?",
+         lede="Who owns the sewer line under your yard and street, when the village pays, and the programs that help in each town.",
+         hero_img=("sewer-line-repair-excavation-berwyn", "Sewer lateral excavation between the sidewalk and street in Berwyn, IL",
+                   "Excavation in a parkway between the sidewalk and street, with a crew repairing an old sewer lateral"),
+         published="2026-12-15",
+         body=VILLAGE_PAYS, faqs=VILLAGE_PAYS_FAQS, faq_heading="Village and Sewer Line FAQ",
+         cta_heading="Find Out Where the Problem Is"),
+    page("does-insurance-cover-sewer-line-repair", "sewer-backup-basement",
+         title="Does Insurance Cover Sewer Line Repair?",
+         meta="Does homeowners insurance cover sewer line repair or a basement sewer backup? Service line vs. backup coverage, and how to file a claim. {{PHONE}}.",
+         h1="Does Homeowners Insurance Cover Sewer Line Repair?",
+         lede="What a standard policy covers, what service line and sewer backup endorsements add, and how to document a claim.",
+         hero_img=("sewer-backup-basement-floor-drain-berwyn", "Basement floor drain sewer backup in a Berwyn, IL home",
+                   "Close-up of a basement floor drain in an older brick bungalow, with a wet concrete floor around it"),
+         published="2026-12-15",
+         body=INSURANCE, faqs=INSURANCE_FAQS, faq_heading="Sewer Insurance FAQ",
+         cta_heading="Get the Camera Video Your Insurer Will Ask For"),
 ]

@@ -53,6 +53,9 @@ OAK_PARK = """
 <h2>Overhead Sewer and Flood Control Help in Oak Park</h2>
 <p>If storms are your problem, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Oak Park's Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or <a href="/guides/backwater-valve-installation-cost/">backflow valve</a>, up to $3,500. It's open to owner-occupied homes of 1 to 4 units, regardless of income. The work needs village permits and a passed final inspection, and the village asks homeowners to disconnect downspouts from the sewer as part of the program (or get a waiver). Call Neighborhood Services at 708-358-5410 or apply online.</p>
 
+<h2>Choosing a Sewer Company in Oak Park</h2>
+<p>Whoever does the work, check the Illinois plumbing license and insurance, insist on a camera inspection you can watch, and get a written quote that includes the permit and restoration. Our guide to <a href="/guides/choose-sewer-company-oak-park/">how to choose a sewer company in Oak Park</a> has the full checklist, the questions to ask, and a list of companies that serve the village.</p>
+
 <h2>Oak Park Neighborhoods We Serve</h2>
 <p>Contractors in our network work throughout Oak Park (ZIP codes 60301, 60302 and 60304), including:</p>
 <ul class="linklist">
@@ -71,7 +74,7 @@ OAK_PARK_FAQS = [
     ("Do I need a permit for sewer repair in Oak Park?",
      "<p>Yes. Sewer work needs a plumbing permit from the village's Permits Processing Division (708-358-5430), and parkway or street work needs a right-of-way permit. Rodding and camera inspections don't. Your contractor should handle permits.</p>"),
     ("Who is responsible for the sewer line in Oak Park: me or the village?",
-     "<p>The homeowner generally owns and maintains the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is.</p>"),
+     "<p>The homeowner generally owns and maintains the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("Does Oak Park offer an overhead sewer rebate?",
      "<p>Yes. The Sewer Backup Protection Grant pays 50% of the cost of an overhead sewer or backflow valve, up to $3,500, for owner-occupied homes of 1 to 4 units. The work needs village permits and a passed final inspection. Call Neighborhood Services at 708-358-5410.</p>"),
     ("Can the village remove the parkway tree whose roots are in my sewer?",
@@ -152,7 +155,7 @@ BERWYN_FAQS = [
     ("Who pays for the sewer repair in a Berwyn two-flat?",
      "<p>Typically the building owner, since the lateral serves the whole building. If you rent, report the backup to your landlord right away and stop using water until the line is cleared.</p>"),
     ("Who is responsible for the sewer line in Berwyn: me or the city?",
-     "<p>Berwyn says the homeowner owns the sewer service from the house to the main, usually under the center of the street, and is responsible for its upkeep. The city maintains the main. A camera inspection shows which side the problem is on.</p>"),
+     "<p>Berwyn says the homeowner owns the sewer service from the house to the main, usually under the center of the street, and is responsible for its upkeep. The city maintains the main. A camera inspection shows which side the problem is on. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("My bungalow already has an overhead sewer, so why did water come up?",
      "<p>The ejector pump, its check valve or the float may have failed, or the power may have gone out. These are usually smaller repairs than a new system. A contractor can test the pit and pump.</p>"),
 ]
@@ -213,7 +216,7 @@ FOREST_PARK_FAQS = [
     ("I own a condo in Forest Park. Am I responsible for the sewer line?",
      "<p>Usually the shared sewer lateral is a common element maintained by the condo association, not individual owners, but it depends on your declaration. Report backups to the board or management right away and stop using water.</p>"),
     ("Who is responsible for the sewer line in Forest Park: me or the village?",
-     "<p>Property owners generally own and maintain the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. For main-line problems, call the Department of Streets and Public Improvements at 708-615-6266. A camera inspection shows where the problem is.</p>"),
+     "<p>Property owners generally own and maintain the lateral all the way to the village main, which is often under the middle of the street. The village maintains the main. For main-line problems, call the Department of Streets and Public Improvements at 708-615-6266. A camera inspection shows where the problem is. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("Is the water in my basement from the sewer or the Des Plaines River?",
      "<p>Sewer backups come up through floor drains and smell like sewage. River or groundwater flooding usually seeps through walls or the floor and is clearer. The fixes are different, so it's worth knowing which you have.</p>"),
     ("Can one tenant cause a backup for the whole building?",
@@ -278,7 +281,7 @@ RIVER_FOREST_FAQS = [
     ("Is trenchless sewer repair a good option for River Forest homes?",
      "<p>Often, yes. Long laterals under mature trees, stone walks and driveways are exactly where trenchless repair saves the most. A camera inspection tells you if your line qualifies. Collapsed or sagging sections still need a dig.</p>"),
     ("Who is responsible for the sewer line in River Forest: me or the village?",
-     "<p>The homeowner is generally responsible for the lateral. The village maintains the main and helps pay for structural repairs to the section under the roadway, up to $7,500, through its Sewer Lateral Repair Reimbursement Program. A camera inspection with a locator shows where any problem is.</p>"),
+     "<p>The homeowner is generally responsible for the lateral. The village maintains the main and helps pay for structural repairs to the section under the roadway, up to $7,500, through its Sewer Lateral Repair Reimbursement Program. A camera inspection with a locator shows where any problem is. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("Does River Forest offer an overhead sewer rebate?",
      "<p>Yes. River Forest pays 50% of the cost of an overhead sewer or backflow valve, up to $4,000, and 80% in high-risk locations, up to $6,000 (or $7,500 where access is limited). Get approval before work starts.</p>"),
     ("How long is a typical sewer line in a River Forest home?",
@@ -326,7 +329,7 @@ ELMWOOD_PARK_FAQS = [
     ("Do I need a permit for sewer repair in Elmwood Park?",
      "<p>Yes, sewer repair and replacement go through the village's Code Administration / Building Department (708-452-3920). Rodding and camera inspections usually don't need one. Your contractor should pull the permit and schedule the inspection.</p>"),
     ("Who is responsible for the sewer line in Elmwood Park: me or the village?",
-     "<p>The homeowner generally owns and maintains the lateral from the house to the village main, which is often under the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is.</p>"),
+     "<p>The homeowner generally owns and maintains the lateral from the house to the village main, which is often under the street. The village maintains the main. A camera inspection with a locator shows exactly where a problem is. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("Does Elmwood Park offer an overhead sewer rebate?",
      "<p>The village has helped pay for home flood control systems in the past. Call Village Hall at 708-452-7300 to ask what's offered now, and get approval before work starts if a program requires it.</p>"),
     ("Why does my Elmwood Park basement flood only when it rains hard?",

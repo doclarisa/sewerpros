@@ -105,6 +105,12 @@ GUIDES = [
      "blurb": "What a backflow valve costs in an older basement, and how village programs help pay."},
     {"slug": "sewer-cleanout-installation-cost", "name": "Sewer Cleanout Installation Cost",
      "blurb": "Inside vs. outside cleanouts, one-way vs. two-way, and why one can cut rodding costs."},
+    {"slug": "choose-sewer-company-oak-park", "name": "How to Choose a Sewer Company in Oak Park",
+     "blurb": "License and insurance checks, questions to ask, red flags, and companies that serve Oak Park."},
+    {"slug": "does-the-village-pay-for-sewer-line-repair", "name": "Does the Village Pay for Sewer Line Repair?",
+     "blurb": "Who owns the line under your yard and street, and what each village helps pay for."},
+    {"slug": "does-insurance-cover-sewer-line-repair", "name": "Does Insurance Cover Sewer Line Repair?",
+     "blurb": "Service line vs. sewer backup coverage, and how to document a claim."},
 ]
 
 FORM_PROBLEMS = ["Sewer backup", "Slow drains", "Sewer line repair or replacement",
@@ -115,4 +121,4 @@ FORM_URGENCY = ["Yes, today", "This week", "Just getting quotes"]
 PUBLISHED = "2026-12-11"
 # Date of the last site-wide content update (sitemap lastmod and dateModified).
 # A page can override it with its own "updated" date.
-UPDATED = "2026-12-14"
+UPDATED = "2026-12-15"
