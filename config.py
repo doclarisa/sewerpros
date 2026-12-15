@@ -99,6 +99,12 @@ GUIDES = [
      "blurb": "What a rodding visit includes, what changes the price, and when rodding isn't enough."},
     {"slug": "clay-sewer-pipe-replacement", "name": "Clay Sewer Pipe Replacement",
      "blurb": "Why so many west-suburb homes still have clay tile pipe, and your options."},
+    {"slug": "ejector-pump-replacement-cost", "name": "Ejector Pump Replacement Cost",
+     "blurb": "What a new sewage ejector pump costs, signs it's failing, and repair vs. replace."},
+    {"slug": "backwater-valve-installation-cost", "name": "Backwater Valve Installation Cost",
+     "blurb": "What a backflow valve costs in an older basement, and how village programs help pay."},
+    {"slug": "sewer-cleanout-installation-cost", "name": "Sewer Cleanout Installation Cost",
+     "blurb": "Inside vs. outside cleanouts, one-way vs. two-way, and why one can cut rodding costs."},
 ]
 
 FORM_PROBLEMS = ["Sewer backup", "Slow drains", "Sewer line repair or replacement",
@@ -107,3 +113,6 @@ FORM_URGENCY = ["Yes, today", "This week", "Just getting quotes"]
 
 # Date stamped on guides (Article schema) and sitemap lastmod
 PUBLISHED = "2026-12-11"
+# Date of the last site-wide content update (sitemap lastmod and dateModified).
+# A page can override it with its own "updated" date.
+UPDATED = "2026-12-14"
