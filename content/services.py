@@ -86,6 +86,7 @@ REPAIR_BODY = """
 <p>A spot repair, a full replacement and a liner can differ by thousands of dollars on the same house. The main factors are the length and depth of the line, whether the street or parkway is involved, the repair method, access to the cleanout, and village permit and restoration fees. We cover typical local ranges in our <a href="/guides/sewer-line-replacement-cost/">sewer line replacement cost guide</a>, and the fair way to get a real price is a camera inspection and a written quote.</p>
 
 <h2>How to Choose a Sewer Repair Contractor</h2>
+<p>For a full checklist, questions to ask and a list of companies, see <a href="/guides/choose-sewer-company-oak-park/">how to choose a sewer company in Oak Park</a>.</p>
 <ul>
 <li>Ask for a copy of the camera video and a marked-up explanation of what it shows.</li>
 <li>Get the scope in writing: method, length, pipe material, permit, restoration and warranty.</li>
@@ -99,9 +100,9 @@ REPAIR_FAQS = [
     ("How do I know if I need sewer line repair or just rodding?",
      "<p>If rodding clears the line and a camera shows a structurally sound pipe with light roots, maintenance rodding may be enough. If the camera shows broken pipe, collapse, a deep sag or heavy roots at failed joints, rodding only buys time and a repair is the better investment.</p>"),
     ("Does homeowners insurance cover sewer line repair?",
-     "<p>Standard policies usually don't cover the pipe itself, because it's considered wear and tear, or damage from roots. Some insurers offer a service line endorsement that does. Sewer backup endorsements cover damage inside your home, not the pipe repair. Ask your agent which you have.</p>"),
+     "<p>Standard policies usually don't cover the pipe itself, because it's considered wear and tear, or damage from roots. Some insurers offer a service line endorsement that does. Sewer backup endorsements cover damage inside your home, not the pipe repair. Ask your agent which you have. See <a href=\"/guides/does-insurance-cover-sewer-line-repair/\">does insurance cover sewer line repair?</a></p>"),
     ("Who is responsible for the sewer line: me or the village?",
-     "<p>In these towns, the homeowner generally owns and maintains the sewer lateral all the way to the village main, which is often under the middle of the street. The village maintains the main itself. River Forest helps pay for some repairs under the street (see the <a href=\"/river-forest-il/\">River Forest page</a>). A camera inspection with a locator shows whether the problem is in your lateral or the main.</p>"),
+     "<p>In these towns, the homeowner generally owns and maintains the sewer lateral all the way to the village main, which is often under the middle of the street. The village maintains the main itself. River Forest helps pay for some repairs under the street (see the <a href=\"/river-forest-il/\">River Forest page</a>). A camera inspection with a locator shows whether the problem is in your lateral or the main. See <a href=\"/guides/does-the-village-pay-for-sewer-line-repair/\">does the village pay for sewer line repair?</a></p>"),
     ("How long does sewer line replacement take?",
      "<p>A typical residential replacement is often finished in one to three days of work once the permit is issued. Street openings, deep lines, and waiting for a village inspection can add days. Spot repairs are often one day.</p>"),
     ("Can a sewer line be repaired without digging up my yard?",
@@ -453,7 +454,7 @@ BACKUP_BODY = """
 </ul>
 
 <h2>Will Insurance Cover a Sewer Backup?</h2>
-<p>Only if you have sewer/water backup coverage. Most standard homeowners policies exclude it unless you've added a water backup endorsement, which usually has its own limit. Flood insurance generally covers surface flooding, not sewer backup alone. Call your agent right away, document everything, and keep receipts for cleanup and repairs. The contractor's camera report can help show the cause.</p>
+<p>Only if you have sewer/water backup coverage. Most standard homeowners policies exclude it unless you've added a water backup endorsement, which usually has its own limit. Flood insurance generally covers surface flooding, not sewer backup alone. Call your agent right away, document everything, and keep receipts for cleanup and repairs. More detail: <a href="/guides/does-insurance-cover-sewer-line-repair/">does insurance cover sewer line repair?</a> The contractor's camera report can help show the cause.</p>
 
 <h2>How to Prevent Basement Flooding From the Sewer</h2>
 <ul>
@@ -476,7 +477,7 @@ BACKUP_FAQS = [
     ("Is sewer backup water dangerous?",
      "<p>Yes. Sewage contains bacteria, viruses and parasites. Avoid skin contact, keep children and pets away, wear boots and gloves, wash well afterward, and discard porous items that got soaked.</p>"),
     ("Does homeowners insurance cover sewer backup in a basement?",
-     "<p>Usually only if you have a sewer/water backup endorsement. Standard policies typically exclude it. Check your policy, call your agent promptly, and document all damage before cleanup.</p>"),
+     "<p>Usually only if you have a sewer/water backup endorsement. Standard policies typically exclude it. Check your policy, call your agent promptly, and document all damage before cleanup. See <a href=\"/guides/does-insurance-cover-sewer-line-repair/\">does insurance cover sewer line repair?</a></p>"),
     ("Who is responsible for a sewer backup: me or the village?",
      "<p>If the blockage is in your private lateral, which is common with roots, it's typically the homeowner's responsibility. If the camera shows the blockage or damage is in the village main, report it to the village's public works department. The village is responsible for the main. A camera inspection shows which it is.</p>"),
     ("How can I stop my basement from flooding again?",
