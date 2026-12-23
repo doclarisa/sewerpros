@@ -38,8 +38,7 @@ TAGLINE = "Serving Oak Park & the West Suburbs"
 DISCLOSURE = ("Sewer work is performed by independent contractors, not by us. "
               "Check any contractor's license and insurance before you hire.")
 
-TRUST = ["Same-day service", "Free camera inspection quote",
-         "No charge for the referral", "Upfront pricing"]
+TRUST = ["No charge for the referral", "Plain-language cost guides"]
 
 # Phase 1 towns (published)
 TOWNS = [

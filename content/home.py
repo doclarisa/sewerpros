@@ -61,9 +61,9 @@ BODY = f"""
 <section>
 <h2>How It Works: From Phone Call to Fixed Sewer</h2>
 <ol class="steps">
-<li><strong>Call or send the form.</strong> Tell us what's happening and how urgent it is. During business hours, we'll call you back within 15 minutes.</li>
-<li><strong>Camera inspection.</strong> A licensed contractor comes out, clears the line if it's blocked, and runs a camera through it to find the actual problem and where it is. The quote for that camera work is free.</li>
-<li><strong>Clear, written quote.</strong> You get the repair options, such as rodding, a spot repair, lining or full replacement, with prices up front and no pressure. Ask for a copy of the camera video.</li>
+<li><strong>Call or send the form.</strong> Tell us what's happening and how urgent it is. We'll call you back.</li>
+<li><strong>Camera inspection.</strong> A licensed contractor comes out, clears the line if it's blocked, and runs a camera through it to find the actual problem and where it is.</li>
+<li><strong>Clear, written quote.</strong> You get the repair options, such as rodding, a spot repair, lining or full replacement, with prices in writing. Ask for a copy of the camera video.</li>
 <li><strong>Repair.</strong> The contractor pulls any village permits, makes the repair, and restores the work area. Larger jobs may need a village inspection before the trench is backfilled.</li>
 </ol>
 </section>
@@ -95,16 +95,16 @@ FAQS = [
     ("Is rodding the same as fixing the sewer line?",
      "<p>No. Rodding clears the blockage and gets water flowing, but it doesn't repair cracked joints, sags or broken pipe. If roots or the same clog keep coming back, a camera inspection will show whether a repair, lining or replacement makes more sense than rodding every year.</p>"),
     ("Can you come out today?",
-     "<p>Same-day service is often available, especially for active backups. Call {{CALL}}, tell us it's urgent, and we'll help you find an available contractor for your town.</p>"),
+     "<p>It depends on which contractors are available. Call {{CALL}}, tell us if it's urgent, and we'll help you find an available contractor for your town.</p>"),
 ]
 
 PAGES = [{
     "path": "/",
     "kind": "home",
     "title": "Sewer Line Repair Near Me | Oak Park, Berwyn, Forest Park",
-    "meta": "Sewer line repair near you in Oak Park, Berwyn, Forest Park &amp; River Forest. Same-day help, free camera quote. Call {{PHONE}}.",
+    "meta": "Sewer line repair near you in Oak Park, Berwyn, Forest Park &amp; River Forest. Call {{PHONE}}.",
     "h1": "Sewer Line Repair in Oak Park &amp; the West Suburbs",
-    "lede": "Same-day sewer repair, rodding and camera inspections by independent local contractors. Backup in progress? Stop running water and call {{CALL}}.",
+    "lede": "Find an independent local contractor for sewer repair, rodding or a camera inspection. Backup in progress? Stop running water and call {{CALL}}.",
     "hero_img": ("sewer-camera-inspection-oak-park-home", "Sewer camera inspection at an older home in Oak Park, IL",
                  "Technician feeding a sewer inspection camera into a basement cleanout of an older home"),
     "emergency": True,

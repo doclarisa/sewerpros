@@ -23,7 +23,7 @@ def page(slug, **kw):
 # OAK PARK
 # ===========================================================================
 OAK_PARK = """
-<p>Sewer repair in Oak Park usually means working on an old clay or cast iron line under a big old house and an even bigger parkway tree. About 59% of Oak Park homes were built before 1940, and many of those homes still drain through their original sewer laterals. If your floor drain is backing up, or the same root clog comes back every year, a licensed local contractor can rod the line, put a camera in it, and give you written options, usually starting the same day.</p>
+<p>Sewer repair in Oak Park usually means working on an old clay or cast iron line under a big old house and an even bigger parkway tree. About 59% of Oak Park homes were built before 1940, and many of those homes still drain through their original sewer laterals. If your floor drain is backing up, or the same root clog comes back every year, a licensed local contractor can rod the line, put a camera in it, and give you written options.</p>
 
 <h2>Oak Park Homes and Their Sewer Lines</h2>
 <p>Oak Park's housing is unusually varied, and the house style tells you a lot about what's underground.</p>
@@ -82,14 +82,14 @@ OAK_PARK_FAQS = [
     ("My Oak Park house is in a historic district. Does that affect sewer work?",
      "<p>Underground work usually isn't affected, but if exterior features will be disturbed, ask the village whether Historic Preservation review applies. Trenchless repair keeps surface disruption to a minimum.</p>"),
     ("How fast can someone get to my house in Oak Park?",
-     "<p>For active backups, same-day service is often available. Call {{CALL}} and we'll help you find an available contractor for Oak Park.</p>"),
+     "<p>It depends on which contractors are available. Call {{CALL}} and we'll help you find an available contractor for Oak Park.</p>"),
 ]
 
 # ===========================================================================
 # BERWYN
 # ===========================================================================
 BERWYN = """
-<p>Sewer repair in Berwyn often starts with a backed-up floor drain in a brick bungalow basement. Berwyn is known for its block after block of Chicago-style bungalows and two-flats, and more than 62% of its homes were built in 1939 or earlier. Many still have their original clay sewer laterals and cast iron under the basement floor. Whether the cause is roots, a broken pipe or a storm-overloaded sewer, a licensed local contractor can clear the line, camera it, and give you a written plan, often the same day.</p>
+<p>Sewer repair in Berwyn often starts with a backed-up floor drain in a brick bungalow basement. Berwyn is known for its block after block of Chicago-style bungalows and two-flats, and more than 62% of its homes were built in 1939 or earlier. Many still have their original clay sewer laterals and cast iron under the basement floor. Whether the cause is roots, a broken pipe or a storm-overloaded sewer, a licensed local contractor can clear the line, camera it, and give you a written plan.</p>
 
 <h2>Berwyn Bungalows and Their Sewer Lines</h2>
 <p>Berwyn is known for its brick Chicago bungalows. Most of those homes sit on narrow city-style lots with a short front yard and an alley garage, and the sewer typically runs from the front of the basement straight out under the parkway to the main.</p>
@@ -164,7 +164,7 @@ BERWYN_FAQS = [
 # FOREST PARK
 # ===========================================================================
 FOREST_PARK = """
-<p>Sewer repair in Forest Park often involves tight lots, shared lines and buildings with more than one household. Forest Park is a compact village of worker cottages, bungalows, two-flats and apartment and condo buildings, with about 48% of its homes built before 1940, and a large share of its land is cemeteries and forest preserve. If water is coming up through a floor drain or every drain in the building is slow, a licensed local contractor can rod the line, run a camera, and give you clear options, often the same day.</p>
+<p>Sewer repair in Forest Park often involves tight lots, shared lines and buildings with more than one household. Forest Park is a compact village of worker cottages, bungalows, two-flats and apartment and condo buildings, with about 48% of its homes built before 1940, and a large share of its land is cemeteries and forest preserve. If water is coming up through a floor drain or every drain in the building is slow, a licensed local contractor can rod the line, run a camera, and give you clear options.</p>
 
 <h2>Forest Park Homes and Their Sewer Lines</h2>
 <h3>Worker cottages and bungalows</h3>
@@ -222,7 +222,7 @@ FOREST_PARK_FAQS = [
     ("Can one tenant cause a backup for the whole building?",
      "<p>Yes. In a shared line, grease, wipes or other items from any unit can cause a blockage that backs up into the lowest unit. A camera inspection after rodding often shows what caused it.</p>"),
     ("How quickly can a contractor get to Forest Park?",
-     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll help you find an available contractor.</p>"),
+     "<p>It depends on which contractors are available. Call {{CALL}} and we'll help you find an available contractor.</p>"),
 ]
 
 # ===========================================================================
@@ -292,7 +292,7 @@ RIVER_FOREST_FAQS = [
 # ELMWOOD PARK
 # ===========================================================================
 ELMWOOD_PARK = """
-<p>Sewer repair in Elmwood Park usually means an old clay or cast iron line under a brick bungalow or two-flat, and a floor drain that backs up when a big storm hits. The village grew fast in the 1920s, from about 1,400 people in 1920 to more than 11,000 by 1930, and about 59% of its homes were built before 1960. Many still drain through their original sewer laterals. If your basement drain is backing up or your line needs rodding every year, a licensed local contractor can rod it, put a camera in it, and give you written options, usually the same day.</p>
+<p>Sewer repair in Elmwood Park usually means an old clay or cast iron line under a brick bungalow or two-flat, and a floor drain that backs up when a big storm hits. The village grew fast in the 1920s, from about 1,400 people in 1920 to more than 11,000 by 1930, and about 59% of its homes were built before 1960. Many still drain through their original sewer laterals. If your basement drain is backing up or your line needs rodding every year, a licensed local contractor can rod it, put a camera in it, and give you written options.</p>
 
 <h2>Elmwood Park Homes and Their Sewer Lines</h2>
 <h3>Westwood and the 1920s bungalow blocks</h3>
@@ -337,14 +337,14 @@ ELMWOOD_PARK_FAQS = [
     ("I'm selling my Elmwood Park home. Should I scope the sewer first?",
      "<p>It's a good idea. Elmwood Park does pre-sale inspections, and buyers of older homes often ask for a sewer scope. Knowing the condition of your line ahead of time avoids surprises late in the sale.</p>"),
     ("How quickly can a contractor get to Elmwood Park?",
-     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll help you find an available contractor.</p>"),
+     "<p>It depends on which contractors are available. Call {{CALL}} and we'll help you find an available contractor.</p>"),
 ]
 
 
 PAGES = [
     page("oak-park-il",
          title="Sewer Repair in Oak Park, IL | Rodding &amp; Line Repair",
-         meta="Sewer repair in Oak Park, IL: rodding, camera inspection, line replacement &amp; overhead sewers for older homes. Same-day help. Call {{PHONE}}.",
+         meta="Sewer repair in Oak Park, IL: rodding, camera inspection, line replacement &amp; overhead sewers for older homes. Call {{PHONE}}.",
          lede="Clay laterals, big parkway trees and storm backups are the most common Oak Park sewer problems. For help finding a local contractor, call {{CALL}}.",
          hero_img=("sewer-repair-oak-park-il", "Sewer repair crew working at an older home in Oak Park, IL",
                    "Oak Park street with a Victorian or Prairie home, parkway trees and a sewer contractor truck"),
@@ -352,15 +352,15 @@ PAGES = [
          cta_heading="Sewer Trouble in Oak Park? Call Today"),
     page("berwyn-il",
          title="Sewer Repair in Berwyn, IL | Rodding &amp; Line Repair",
-         meta="Sewer repair in Berwyn, IL for bungalows &amp; two-flats: rodding, camera inspection, line repair &amp; overhead sewers. Same-day help. Call {{PHONE}}.",
-         lede="Floor drain backing up in your Berwyn bungalow? A licensed local contractor can rod, camera and fix the line, often the same day. Call {{CALL}}.",
+         meta="Sewer repair in Berwyn, IL for bungalows &amp; two-flats: rodding, camera inspection, line repair &amp; overhead sewers. Call {{PHONE}}.",
+         lede="Floor drain backing up in your Berwyn bungalow? A licensed local contractor can rod, camera and fix the line. Call {{CALL}}.",
          hero_img=("sewer-repair-berwyn-il", "Sewer repair at a brick bungalow on a Berwyn, IL street",
                    "Row of Berwyn brick bungalows with parkway trees and a sewer contractor working out front"),
          body=BERWYN, faqs=BERWYN_FAQS, faq_heading="Berwyn Sewer Repair FAQ",
          cta_heading="Sewer Backup in Berwyn? Get Help Today"),
     page("forest-park-il",
          title="Sewer Repair in Forest Park, IL | Rodding &amp; Repair",
-         meta="Sewer repair in Forest Park, IL for homes, two-flats &amp; condos: rodding, camera inspection &amp; line repair. Same-day help. Call {{PHONE}}.",
+         meta="Sewer repair in Forest Park, IL for homes, two-flats &amp; condos: rodding, camera inspection &amp; line repair. Call {{PHONE}}.",
          lede="Backed-up floor drain or a slow shared building line? A licensed local contractor can clear it and find the cause. Call {{CALL}}.",
          hero_img=("sewer-repair-forest-park-il", "Sewer repair at a home in Forest Park, IL",
                    "Forest Park residential street with worker cottages and two-flats, sewer van parked at the curb"),
@@ -377,7 +377,7 @@ PAGES = [
     page("elmwood-park-il",
          title="Sewer Repair in Elmwood Park, IL | Rodding &amp; Repair",
          meta="Sewer repair in Elmwood Park, IL for bungalows &amp; two-flats: rodding, camera inspection, line repair &amp; flood control. Call {{PHONE}}.",
-         lede="Floor drain backing up in your Elmwood Park bungalow or two-flat? A licensed local contractor can rod, camera and fix the line, often the same day. Call {{CALL}}.",
+         lede="Floor drain backing up in your Elmwood Park bungalow or two-flat? A licensed local contractor can rod, camera and fix the line. Call {{CALL}}.",
          body=ELMWOOD_PARK, faqs=ELMWOOD_PARK_FAQS, faq_heading="Elmwood Park Sewer Repair FAQ",
          cta_heading="Sewer Backup in Elmwood Park? Call Today"),
 ]

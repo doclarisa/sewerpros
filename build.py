@@ -190,7 +190,7 @@ def footer():
         <p class="flogo">West Suburbs <span>Sewer Pros</span></p>
         <p>{C.TAGLINE}</p>
         <p><a class="btn btn-call" href="tel:{C.PHONE_TEL}">{PHONE_ICON} {C.PHONE_DISPLAY}</a></p>
-        <p>Phones answered {tokens(C.BUSINESS_HOURS)}. After hours, leave a message or send the form and we'll call first thing.</p>
+        <p>Phones answered {tokens(C.BUSINESS_HOURS)}. After hours, leave a message or send the form and we'll call you back.</p>
       </div>
       <div><h2 class="fh">Services</h2><ul>{svc}</ul></div>
       <div><h2 class="fh">Areas We Serve</h2><ul>{twn}</ul></div>
@@ -244,7 +244,7 @@ def form(page):
       <textarea id="f-msg" name="Message" rows="3" placeholder="e.g. water coming up through the floor drain"></textarea>
       <button class="btn btn-submit" type="submit">Get My Free Estimate</button>
       <p class="form-msg" role="alert" hidden></p>
-      <p class="fine">We'll call you within 15 minutes during business hours. By submitting, you agree to be contacted about your request. <a href="/privacy-policy/">Privacy policy</a>.</p>
+      <p class="fine">We'll call you back about your request. By submitting, you agree to be contacted about your request. <a href="/privacy-policy/">Privacy policy</a>.</p>
     </form>
   </div>
 </aside>"""
@@ -456,8 +456,8 @@ def render(page, draft=False):
         final = f"""
 <section class="final-cta">
   <div class="wrap">
-    <h2>{page.get('cta_heading', 'Get Your Sewer Problem Handled Today')}</h2>
-    <p>{tokens(page.get('cta_text', 'Talk to a real person about what is happening. A licensed local contractor can usually get a camera on the problem the same day.'))}</p>
+    <h2>{page.get('cta_heading', 'Get Help With Your Sewer Problem')}</h2>
+    <p>{tokens(page.get('cta_text', 'Tell us what is happening and we will help you find an independent local contractor.'))}</p>
     <div class="cta-row">
       <a class="btn btn-call btn-lg" href="tel:{C.PHONE_TEL}">{PHONE_ICON} Call {C.PHONE_DISPLAY}</a>
       <a class="btn btn-ghost btn-lg" href="{est}">Get Free Estimate</a>

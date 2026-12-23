@@ -117,7 +117,7 @@ REPAIR_FAQS = [
 # 2. SEWER RODDING
 # ===========================================================================
 RODDING_BODY = """
-<p>Sewer rodding clears a clogged main sewer line by feeding a cable machine with a rotating cutting head through the pipe to cut out roots, grease and debris. In the Chicago area, "rodding" is what most people call it, while elsewhere it's "snaking" or "augering." Drain rodding covers the smaller lines inside the house. If your basement floor drain is backing up or every drain in the house is slow, main line sewer rodding is usually the fastest way to get water moving again, often the same day.</p>
+<p>Sewer rodding clears a clogged main sewer line by feeding a cable machine with a rotating cutting head through the pipe to cut out roots, grease and debris. In the Chicago area, "rodding" is what most people call it, while elsewhere it's "snaking" or "augering." Drain rodding covers the smaller lines inside the house. If your basement floor drain is backing up or every drain in the house is slow, main line sewer rodding is usually the fastest way to get water moving again.</p>
 
 <h2>Signs You Need Sewer Rodding</h2>
 <ul>
@@ -241,7 +241,7 @@ CAMERA_BODY = """
 </ul>
 
 <h2>Sewer Camera Inspection Near Me: How It Works</h2>
-<p>Searching for a sewer camera inspection near me in Oak Park, Berwyn, Forest Park or River Forest? A licensed local contractor can usually scope your line the same day or the next. Here's what happens on the visit.</p>
+<p>Searching for a sewer camera inspection near me in Oak Park, Berwyn, Forest Park or River Forest? A licensed local contractor can scope your line. Here's what happens on the visit.</p>
 <ol class="steps">
 <li><strong>Access.</strong> The tech enters through a cleanout, usually in the basement. If the line is backed up, it's rodded first so the camera can see.</li>
 <li><strong>Record.</strong> The camera is pushed slowly to the main while the tech records video and notes distances.</li>
@@ -588,7 +588,7 @@ TRENCHLESS_FAQS = [
 PAGES = [
     page("sewer-line-repair",
          title="Sewer Line Repair &amp; Replacement | Oak Park Area",
-         meta="Sewer line repair, replacement and trenchless options for Oak Park, Berwyn, Forest Park &amp; River Forest homes. Free camera quote. Call {{PHONE}}.",
+         meta="Sewer line repair, replacement and trenchless options for Oak Park, Berwyn, Forest Park &amp; River Forest homes. Call {{PHONE}}.",
          h1="Sewer Line Repair &amp; Replacement in Oak Park &amp; the West Suburbs",
          lede="Broken, root-filled or sagging sewer line? Get a camera inspection and written repair options from a licensed local contractor. Call {{CALL}}.",
          hero_img=("sewer-line-replacement-oak-park", "Sewer line replacement crew excavating in front of an Oak Park, IL home",
@@ -598,14 +598,14 @@ PAGES = [
          cta_heading="Find Out What's Wrong With Your Sewer Line"),
     page("sewer-rodding",
          title="Sewer Rodding Near Me | Oak Park &amp; West Suburbs",
-         meta="Sewer rodding and drain rodding for Oak Park, Berwyn, Forest Park &amp; River Forest. Clear roots and backups, same-day service. Call {{PHONE}}.",
+         meta="Sewer rodding and drain rodding for Oak Park, Berwyn, Forest Park &amp; River Forest. Clear roots and backups. Call {{PHONE}}.",
          h1="Sewer Rodding in Oak Park &amp; the West Suburbs",
-         lede="Floor drain backing up or every drain slow? A licensed contractor can rod your main line and get water flowing, often the same day. Call {{CALL}}.",
+         lede="Floor drain backing up or every drain slow? A licensed contractor can rod your main line and get water flowing. Call {{CALL}}.",
          hero_img=("sewer-rodding-oak-park", "Sewer rodding technician clearing tree roots from a main sewer line in Oak Park, IL",
                    "Technician running a sewer rodding machine in a basement, with root-cutting blade visible"),
          body=RODDING_BODY, faqs=RODDING_FAQS, faq_heading="Sewer Rodding FAQ",
          service_schema={"name": "Sewer Rodding", "type": "Sewer and drain rodding"},
-         cta_heading="Backed Up? Get Your Line Rodded Today"),
+         cta_heading="Backed Up? Get Help With Rodding"),
     page("sewer-camera-inspection",
          title="Sewer Camera Inspection Near Me | Oak Park Area",
          meta="Sewer camera and sewer scope inspections in Oak Park, Berwyn, Forest Park &amp; River Forest. Buying an older home? Scope it first. Call {{PHONE}}.",
@@ -628,16 +628,16 @@ PAGES = [
          cta_heading="Protect Your Basement Before the Next Storm"),
     page("sewer-backup-basement",
          title="Basement Flooding &amp; Sewer Backup Help | Oak Park Area",
-         meta="Basement flooding from a sewer backup? What to do right now, causes and prevention in Oak Park, Berwyn &amp; nearby. Same-day help: {{PHONE}}.",
+         meta="Basement flooding from a sewer backup? What to do right now, causes and prevention in Oak Park, Berwyn &amp; nearby. Call {{PHONE}}.",
          h1="Basement Flooding &amp; Sewer Backup: What to Do Now",
-         lede="Stop using water, stay out of the water, and call {{CALL}}. A licensed local contractor can clear the line and find the cause, often the same day.",
+         lede="Stop using water, stay out of the water, and call {{CALL}}. A licensed local contractor can clear the line and find the cause.",
          emergency=True,
          hero_img=("basement-flooding-sewer-backup-oak-park", "Basement flooding from a sewer backup in an Oak Park, IL home",
                    "Unfinished basement with shallow water around a floor drain, laundry area in background"),
          body=BACKUP_BODY, faqs=BACKUP_FAQS, faq_heading="Sewer Backup &amp; Basement Flooding FAQ",
          service_schema={"name": "Sewer Backup and Basement Flooding Service", "type": "Emergency sewer backup service"},
          cta_heading="Sewage in the Basement? Call Now",
-         cta_text="Stop using water and call. A licensed local contractor can usually rod the line and get a camera on the problem the same day."),
+         cta_text="Stop using water and call. A licensed local contractor can rod the line and run a camera to find the cause."),
     page("trenchless-sewer-repair",
          title="Trenchless Sewer Repair &amp; Pipe Lining | Oak Park Area",
          meta="Trenchless sewer repair, sewer lining and pipe bursting for Oak Park, Berwyn, Forest Park &amp; River Forest. Save your yard. Call {{PHONE}}.",

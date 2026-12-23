@@ -3,13 +3,13 @@ import config as C
 _towns = ", ".join(t["name"] for t in C.TOWNS[:-1]) + " and " + C.TOWNS[-1]["name"]
 
 CONTACT = f"""
-<p>The fastest way to reach us is by phone: {{{{CALL}}}}. During business hours ({{{{HOURS}}}}), a real person answers and helps you find an independent local sewer contractor. Prefer to write? Use the form and we'll call you within 15 minutes during business hours.</p>
+<p>The fastest way to reach us is by phone: {{{{CALL}}}}. During business hours ({{{{HOURS}}}}), a real person answers and helps you find an independent local sewer contractor. Prefer to write? Use the form and we'll call you back.</p>
 
 <h2>If Sewage Is Backing Up Right Now</h2>
 <ol>
 <li>Stop using all water in the house.</li>
 <li>Keep people and pets out of the water, and stay clear of anything electrical.</li>
-<li>Call {{{{CALL}}}} instead of using the form, so we can get someone moving immediately.</li>
+<li>Call {{{{CALL}}}} instead of using the form, so we can start helping sooner.</li>
 </ol>
 
 <h2>What to Have Ready When You Call</h2>
@@ -29,9 +29,9 @@ CONTACT = f"""
 
 CONTACT_FAQS = [
     ("How quickly will someone call me back?",
-     "<p>Within 15 minutes during business hours ({{HOURS}}). After hours, leave a message at {{CALL}} or send the form, and we'll call first thing.</p>"),
+     "<p>We return calls and form requests during business hours ({{HOURS}}). After hours, leave a message at {{CALL}} or send the form.</p>"),
     ("Is the estimate really free?",
-     "<p>Yes. Talking through your problem and getting a quote is free. Paid services such as rodding are priced up front before any work begins.</p>"),
+     "<p>Yes. Talking through your problem and getting a quote is free. Ask for a written price for any paid service before work begins.</p>"),
     ("Do you serve towns outside Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park?",
      "<p>Call and ask. If we can help you find a contractor for your area, we will. If not, we'll tell you.</p>"),
     ("Will my information be shared?",
@@ -125,7 +125,7 @@ PRIVACY = f"""
 """
 
 THANKS = f"""
-<p><strong>We'll call you within 15 minutes during business hours</strong> ({{{{HOURS}}}}) to talk through the problem and help you find a local contractor.</p>
+<p><strong>We'll call you back during business hours</strong> ({{{{HOURS}}}}) to talk through the problem and help you find a local contractor.</p>
 <div class="callout">
 <p><strong>Sewage backing up right now?</strong> Don't wait for our call. Call {{{{CALL}}}} now.</p>
 <p>In the meantime, stop using water in the house, keep everyone out of standing water, and take photos of any damage for your insurance company.</p>
@@ -156,7 +156,7 @@ PAGES = [
      "meta": "Contact West Suburbs Sewer Pros for a free sewer repair estimate in Oak Park, Berwyn, Forest Park &amp; River Forest. Call {{PHONE}}.",
      "h1": "Contact West Suburbs Sewer Pros",
      "hero_img": ("contact-sewer-technician-homeowner-porch", "Local sewer technician talking with a homeowner on the front porch of a brick bungalow", "Technician at a homeowner's front door"),
-     "lede": "Call {{CALL}} for the fastest help, or send the form and we'll call you back within 15 minutes during business hours.",
+     "lede": "Call {{CALL}} for the fastest help, or send the form and we'll call you back.",
      "body": CONTACT, "faqs": CONTACT_FAQS, "faq_heading": "Contact FAQ",
      "cta_heading": "Ready When You Are"},
     {"path": "/about/", "kind": "util", "crumbs": [("About", "/about/")],
@@ -173,7 +173,7 @@ PAGES = [
      "body": PRIVACY, "final_cta": False},
     {"path": "/thank-you/", "kind": "thanks", "crumbs": [("Thank You", "/thank-you/")], "noindex": True,
      "title": "Thank You | West Suburbs Sewer Pros",
-     "meta": "Thanks for your request. We'll call you within 15 minutes during business hours. Need help now? Call {{PHONE}}.",
+     "meta": "Thanks for your request. We'll call you back. Need help now? Call {{PHONE}}.",
      "h1": "Thanks, We've Got Your Request",
      "lede": "Need help right now? Call {{CALL}}.",
      "body": THANKS, "form": False,
