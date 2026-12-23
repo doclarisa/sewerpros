@@ -57,7 +57,7 @@ OAK_PARK = """
 <p>Whoever does the work, check the Illinois plumbing license and insurance, insist on a camera inspection you can watch, and get a written quote that includes the permit and restoration. Our guide to <a href="/guides/choose-sewer-company-oak-park/">how to choose a sewer company in Oak Park</a> has the full checklist, the questions to ask, and a list of companies that serve the village.</p>
 
 <h2>Oak Park Neighborhoods We Serve</h2>
-<p>Contractors in our network work throughout Oak Park (ZIP codes 60301, 60302 and 60304), including:</p>
+<p>We take requests from all of Oak Park (ZIP codes 60301, 60302 and 60304), including:</p>
 <ul class="linklist">
 <li>The Frank Lloyd Wright Home &amp; Studio area and the Prairie School district</li>
 <li>Downtown Oak Park near Unity Temple and Scoville Park</li>
@@ -82,7 +82,7 @@ OAK_PARK_FAQS = [
     ("My Oak Park house is in a historic district. Does that affect sewer work?",
      "<p>Underground work usually isn't affected, but if exterior features will be disturbed, ask the village whether Historic Preservation review applies. Trenchless repair keeps surface disruption to a minimum.</p>"),
     ("How fast can someone get to my house in Oak Park?",
-     "<p>For active backups, same-day service is often available. Call {{CALL}} and we'll connect you with the first available licensed contractor serving Oak Park.</p>"),
+     "<p>For active backups, same-day service is often available. Call {{CALL}} and we'll help you find an available contractor for Oak Park.</p>"),
 ]
 
 # ===========================================================================
@@ -133,7 +133,7 @@ BERWYN = """
 <p>Berwyn's Residential Flood Mitigation Shared Cost Program has paid 50% of the cost of an overhead sewer or backflow valve, up to $3,500, and a Cook County-funded expansion raised some caps and opened it to properties that aren't owner-occupied, and the city waives the building permit fee for program projects. The program also asks homeowners to disconnect downspouts from the sewer (or get a waiver). Apply before any work starts, and ask the Engineering Division whether it's taking applications now.</p>
 
 <h2>Berwyn Neighborhoods We Serve</h2>
-<p>Contractors in our network serve all of Berwyn (ZIP code 60402), including:</p>
+<p>We take requests from all of Berwyn (ZIP code 60402), including:</p>
 <ul class="linklist">
 <li>North Berwyn, from Roosevelt Road south</li>
 <li>The Depot District near the Berwyn Metra station</li>
@@ -199,7 +199,7 @@ FOREST_PARK = """
 <p>If storm backups are your issue, an <a href="/overhead-sewer/">overhead sewer</a> or backflow valve is the long-term fix. Forest Park doesn't list a flood control or overhead sewer cost-share program online. Call the village before you start work, in case one is offered.</p>
 
 <h2>Forest Park Neighborhoods We Serve</h2>
-<p>Contractors in our network serve all of Forest Park (ZIP code 60130), including:</p>
+<p>We take requests from all of Forest Park (ZIP code 60130), including:</p>
 <ul class="linklist">
 <li>The Madison Street business district and nearby side streets</li>
 <li>Homes near the Forest Park and Harlem Blue Line stations</li>
@@ -222,7 +222,7 @@ FOREST_PARK_FAQS = [
     ("Can one tenant cause a backup for the whole building?",
      "<p>Yes. In a shared line, grease, wipes or other items from any unit can cause a blockage that backs up into the lowest unit. A camera inspection after rodding often shows what caused it.</p>"),
     ("How quickly can a contractor get to Forest Park?",
-     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll connect you with the first available licensed contractor.</p>"),
+     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll help you find an available contractor.</p>"),
 ]
 
 # ===========================================================================
@@ -262,7 +262,7 @@ RIVER_FOREST = """
 <p>River Forest pays 50% of the cost of an overhead sewer or backflow valve, up to $4,000. High-risk locations get 80%, up to $6,000, or up to $7,500 where access is limited. The village also reimburses up to $7,500 for structural lateral repairs under the street through its Sewer Lateral Repair Reimbursement Program. Get approval before work starts. The contractor can help with documentation.</p>
 
 <h2>River Forest Neighborhoods We Serve</h2>
-<p>Contractors in our network serve all of River Forest (ZIP code 60305), including:</p>
+<p>We take requests from all of River Forest (ZIP code 60305), including:</p>
 <ul class="linklist">
 <li>Homes near the Winslow House and the village's Prairie School streets</li>
 <li>Blocks around Dominican University and Concordia University Chicago</li>
@@ -314,7 +314,7 @@ ELMWOOD_PARK = """
 <p>Elmwood Park has helped homeowners pay to retrofit homes with approved flood control systems in the past. Programs open, pause and change, so call Village Hall at 708-452-7300 before you sign a contract to ask what's offered now and whether you need approval before work starts. The contractor you're connected with can help with permits and paperwork.</p>
 
 <h2>Elmwood Park Neighborhoods We Serve</h2>
-<p>Contractors in our network work throughout Elmwood Park (ZIP code 60707), including:</p>
+<p>We take requests from all of Elmwood Park (ZIP code 60707), including:</p>
 <ul class="linklist">
 <li>The Westwood bungalow blocks</li>
 <li>The Circle and Conti Parkway, around Village Hall and the library</li>
@@ -337,7 +337,7 @@ ELMWOOD_PARK_FAQS = [
     ("I'm selling my Elmwood Park home. Should I scope the sewer first?",
      "<p>It's a good idea. Elmwood Park does pre-sale inspections, and buyers of older homes often ask for a sewer scope. Knowing the condition of your line ahead of time avoids surprises late in the sale.</p>"),
     ("How quickly can a contractor get to Elmwood Park?",
-     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll connect you with the first available licensed contractor.</p>"),
+     "<p>Same-day service is often available for active backups. Call {{CALL}} and we'll help you find an available contractor.</p>"),
 ]
 
 
@@ -345,7 +345,7 @@ PAGES = [
     page("oak-park-il",
          title="Sewer Repair in Oak Park, IL | Rodding &amp; Line Repair",
          meta="Sewer repair in Oak Park, IL: rodding, camera inspection, line replacement &amp; overhead sewers for older homes. Same-day help. Call {{PHONE}}.",
-         lede="Clay laterals, big parkway trees and storm backups are the most common Oak Park sewer problems. Get a licensed local contractor out today: {{CALL}}.",
+         lede="Clay laterals, big parkway trees and storm backups are the most common Oak Park sewer problems. For help finding a local contractor, call {{CALL}}.",
          hero_img=("sewer-repair-oak-park-il", "Sewer repair crew working at an older home in Oak Park, IL",
                    "Oak Park street with a Victorian or Prairie home, parkway trees and a sewer contractor truck"),
          body=OAK_PARK, faqs=OAK_PARK_FAQS, faq_heading="Oak Park Sewer Repair FAQ",

@@ -198,7 +198,7 @@ def footer():
         <h2 class="fh">Company</h2><ul><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li></ul></div>
     </div>
     <div class="disclosure">
-      <p><strong>{C.DISCLOSURE}</strong> {C.BRAND} is a referral service that connects homeowners with those contractors.</p>
+      <p><strong>{C.DISCLOSURE}</strong> {C.BRAND} is a referral service that helps homeowners find a contractor.</p>
       <p>&copy; {C.PUBLISHED[:4]} {C.BRAND} &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
     </div>
   </div>
@@ -264,7 +264,7 @@ def service_town_block(page):
         f'<div class="card"><h3><a href="/{t["slug"]}/">{s["short"]} in {t["name"]}, IL</a></h3>'
         f'<p>{t["blurb"]}</p></div>' for t in C.TOWNS)
     return (f'<section><h2>{heading_case(s["short"])} Across Oak Park &amp; the West Suburbs</h2>'
-            f'<p>Contractors in our network serve these towns. Each town page covers local housing, '
+            f'<p>We take requests from homeowners in these towns. Each town page covers local housing, '
             f'permits and common sewer problems.</p><div class="cards">{cards}</div></section>')
 
 
@@ -298,8 +298,8 @@ def org_schema():
         "name": C.BRAND,
         "url": C.DOMAIN + "/",
         "telephone": C.PHONE_TEL,
-        "description": ("Connects homeowners in Oak Park and the west suburbs of Chicago with "
-                        "independent, licensed and insured local sewer contractors."),
+        "description": ("Referral service that helps homeowners in Oak Park and the west suburbs of "
+                        "Chicago find independent local sewer contractors."),
         "areaServed": [{"@type": "City", "name": f"{t['name']}, IL",
                         "containedInPlace": {"@type": "State", "name": "Illinois"}} for t in C.TOWNS],
         "contactPoint": {"@type": "ContactPoint", "telephone": C.PHONE_TEL,

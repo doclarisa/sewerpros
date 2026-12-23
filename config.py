@@ -35,11 +35,11 @@ PUBLIC_EMAIL = ""
 OG_IMAGE = "/images/og-default.svg"
 
 TAGLINE = "Serving Oak Park & the West Suburbs"
-DISCLOSURE = ("Services are performed by independent, licensed and insured "
-              "local sewer contractors.")
+DISCLOSURE = ("Sewer work is performed by independent contractors, not by us. "
+              "Check any contractor's license and insurance before you hire.")
 
 TRUST = ["Same-day service", "Free camera inspection quote",
-         "Licensed &amp; insured contractors", "Upfront pricing"]
+         "No charge for the referral", "Upfront pricing"]
 
 # Phase 1 towns (published)
 TOWNS = [

@@ -3,7 +3,7 @@ import config as C
 _towns = ", ".join(t["name"] for t in C.TOWNS[:-1]) + " and " + C.TOWNS[-1]["name"]
 
 CONTACT = f"""
-<p>The fastest way to reach us is by phone: {{{{CALL}}}}. During business hours ({{{{HOURS}}}}), a real person answers and connects you with a licensed, insured local sewer contractor. Prefer to write? Use the form and we'll call you within 15 minutes during business hours.</p>
+<p>The fastest way to reach us is by phone: {{{{CALL}}}}. During business hours ({{{{HOURS}}}}), a real person answers and helps you find an independent local sewer contractor. Prefer to write? Use the form and we'll call you within 15 minutes during business hours.</p>
 
 <h2>If Sewage Is Backing Up Right Now</h2>
 <ol>
@@ -33,23 +33,23 @@ CONTACT_FAQS = [
     ("Is the estimate really free?",
      "<p>Yes. Talking through your problem and getting a quote is free. Paid services such as rodding are priced up front before any work begins.</p>"),
     ("Do you serve towns outside Oak Park, Berwyn, Forest Park, River Forest and Elmwood Park?",
-     "<p>Call and ask. If a licensed contractor in our network covers your area, we'll connect you. If not, we'll tell you.</p>"),
+     "<p>Call and ask. If we can help you find a contractor for your area, we will. If not, we'll tell you.</p>"),
     ("Will my information be shared?",
      "<p>Only with the contractor who will handle your request. See our <a href=\"/privacy-policy/\">privacy policy</a>.</p>"),
 ]
 
 ABOUT = f"""
-<p>{C.BRAND} connects homeowners in Oak Park and the west suburbs with independent, licensed and insured local sewer contractors. We don't run our own crews. We make it easy to get a qualified local pro on the phone fast, especially when you're dealing with a backup and don't have time to research contractors.</p>
+<p>{C.BRAND} helps homeowners in Oak Park and the west suburbs find independent local sewer contractors. We don't run our own crews.</p>
 
 <h2>How It Works</h2>
 <ol class="steps">
 <li><strong>You call or send the form.</strong> Tell us what's happening and where.</li>
-<li><strong>We connect you</strong> with a licensed, insured contractor who serves your town.</li>
+<li><strong>We help you find a contractor</strong> for your town.</li>
 <li><strong>The contractor works for you.</strong> They inspect, quote and do the work under their own license, insurance and warranty. You pay them directly.</li>
 </ol>
 
-<h2>How We Choose Contractors</h2>
-<p>We only work with contractors who:</p>
+<h2>What to Look for in a Contractor</h2>
+<p>Before you hire anyone, including a contractor we refer, check that they:</p>
 <ul>
 <li>Hold an Illinois plumbing license or work under a licensed plumber, as state law requires for sewer work, and are registered where the village requires it</li>
 <li>Carry current liability insurance</li>
@@ -57,7 +57,7 @@ ABOUT = f"""
 <li>Give written quotes before starting work</li>
 <li>Share camera footage with homeowners</li>
 </ul>
-<p>You should still verify any contractor's license and insurance yourself before hiring. A good one will be glad you asked.</p>
+<p>Verify the license and insurance yourself. A good contractor will be glad you asked.</p>
 
 <h2>Why We Built This Site</h2>
 <p>Sewer problems in older homes are stressful, expensive and confusing, and they tend to happen at the worst time. We wrote the service pages and guides on this site to explain the options honestly, in plain language, so you can make a good decision even in a flooded basement. Where facts depend on your village or a contractor's pricing, we say so instead of guessing.</p>
@@ -69,7 +69,7 @@ ABOUT = f"""
 
 ABOUT_FAQS = [
     ("Do you do the sewer work yourselves?",
-     "<p>No. Services are performed by independent, licensed and insured local sewer contractors. We connect you with them.</p>"),
+     "<p>No. The work is done by independent contractors, and we help you find one.</p>"),
     ("Do I pay you or the contractor?",
      "<p>You pay the contractor directly for the work they do. There's no charge to you for the referral.</p>"),
     ("Who warranties the work?",
@@ -93,7 +93,7 @@ PRIVACY = f"""
 
 <h2>How We Use Your Information</h2>
 <ul>
-<li>To connect you with an independent, licensed local sewer contractor who can help with your request</li>
+<li>To help you find an independent local sewer contractor who can help with your request</li>
 <li>To call or text you back about your request</li>
 <li>To measure which pages and advertising bring in requests, and to improve the site</li>
 <li>To comply with the law and protect against fraud or abuse</li>
@@ -125,7 +125,7 @@ PRIVACY = f"""
 """
 
 THANKS = f"""
-<p><strong>We'll call you within 15 minutes during business hours</strong> ({{{{HOURS}}}}) to talk through the problem and connect you with a licensed local contractor.</p>
+<p><strong>We'll call you within 15 minutes during business hours</strong> ({{{{HOURS}}}}) to talk through the problem and help you find a local contractor.</p>
 <div class="callout">
 <p><strong>Sewage backing up right now?</strong> Don't wait for our call. Call {{{{CALL}}}} now.</p>
 <p>In the meantime, stop using water in the house, keep everyone out of standing water, and take photos of any damage for your insurance company.</p>
@@ -161,9 +161,9 @@ PAGES = [
      "cta_heading": "Ready When You Are"},
     {"path": "/about/", "kind": "util", "crumbs": [("About", "/about/")],
      "title": "About Us | How West Suburbs Sewer Pros Works",
-     "meta": "We connect Oak Park &amp; west suburb homeowners with vetted, licensed and insured local sewer contractors. Fast callback: {{PHONE}}.",
+     "meta": "We help Oak Park &amp; west suburb homeowners find independent local sewer contractors. No charge for the referral. Call {{PHONE}}.",
      "h1": "About West Suburbs Sewer Pros",
-     "lede": "We connect homeowners with vetted, licensed and insured local sewer contractors, quickly and honestly.",
+     "lede": "We help homeowners find independent local sewer contractors, at no charge for the referral.",
      "body": ABOUT, "faqs": ABOUT_FAQS, "faq_heading": "About Us FAQ"},
     {"path": "/privacy-policy/", "kind": "util", "crumbs": [("Privacy Policy", "/privacy-policy/")],
      "title": "Privacy Policy | West Suburbs Sewer Pros",
@@ -178,7 +178,7 @@ PAGES = [
      "lede": "Need help right now? Call {{CALL}}.",
      "body": THANKS, "form": False,
      "cta_heading": "Can't Wait? Call Now",
-     "cta_text": "If water is actively backing up, call now and we'll get a licensed contractor moving."},
+     "cta_text": "If water is actively backing up, call now and we'll help you find a contractor."},
     {"path": "/404.html", "kind": "util", "noindex": True,
      "title": "Page Not Found | West Suburbs Sewer Pros",
      "meta": "Page not found. Need sewer help? Call {{PHONE}}.",

@@ -10,7 +10,7 @@ _guide_list = "".join(
     f'<li><a href="/guides/{g["slug"]}/">{g["name"]}</a>: {g["blurb"]}</li>' for g in C.GUIDES)
 
 BODY = f"""
-<p>If you need sewer repair in Oak Park, Berwyn, Forest Park, River Forest or Elmwood Park, start with a phone call. Tell us what you're seeing: a gurgling floor drain, a slow basement toilet, or water coming up where it shouldn't. We'll connect you with a licensed, insured local sewer contractor who can usually come out the same day. Most people find us by searching "sewer line repair near me" while something is going wrong, so here are the most important things first.</p>
+<p>If you need sewer repair in Oak Park, Berwyn, Forest Park, River Forest or Elmwood Park, start with a phone call. Tell us what you're seeing: a gurgling floor drain, a slow basement toilet, or water coming up where it shouldn't. We'll help you find an independent local sewer contractor for the job. Most people find us by searching "sewer line repair near me" while something is going wrong, so here are the most important things first.</p>
 
 <div class="callout">
 <p><strong>If sewage is coming up right now:</strong></p>
@@ -30,10 +30,10 @@ BODY = f"""
 
 <section id="areas">
 <h2>Sewer Line Repair Near Me: Towns We Serve</h2>
-<p>We focus on a small group of neighboring towns so the contractors in our network know the local housing, the sewer systems and the village permit offices. Each town page covers local details.</p>
+<p>We focus on a small group of neighboring towns so our guides can cover the local housing, the sewer systems and the village permit offices. Each town page has the details.</p>
 {{{{AREAMAP}}}}
 <div class="cards">{_town_cards}</div>
-<p>Live just outside these towns, in Maywood, Melrose Park or another nearby suburb? Call anyway. If a contractor in our network covers your street, we'll connect you. If not, we'll tell you.</p>
+<p>Live just outside these towns, in Maywood, Melrose Park or another nearby suburb? Call anyway. If we can help you find a contractor for your street, we will. If not, we'll tell you.</p>
 </section>
 
 {{{{IMG:brick-bungalow-sewer-repair-oak-park|Excavation for sewer line repair in front of a brick bungalow in Oak Park, IL|Older brick bungalow on a west-suburb street with a small excavation in the front yard for sewer repair}}}}
@@ -77,7 +77,7 @@ BODY = f"""
 
 <section>
 <h2>Who You'll Be Working With</h2>
-<p>{C.BRAND} is a referral service. We don't send our own crews. We connect homeowners with independent, licensed and insured sewer contractors who work in these towns, so you get one number to call and a fast callback. Before you hire, ask any contractor for their license and proof of insurance. <a href="/about/">More about how we work</a>.</p>
+<p>{C.BRAND} is a referral service. We don't send our own crews. We help homeowners in these towns find independent sewer contractors. Before you hire anyone, ask for their license and proof of insurance. <a href="/about/">More about how we work</a>.</p>
 </section>
 """
 
@@ -95,7 +95,7 @@ FAQS = [
     ("Is rodding the same as fixing the sewer line?",
      "<p>No. Rodding clears the blockage and gets water flowing, but it doesn't repair cracked joints, sags or broken pipe. If roots or the same clog keep coming back, a camera inspection will show whether a repair, lining or replacement makes more sense than rodding every year.</p>"),
     ("Can you come out today?",
-     "<p>Same-day service is often available, especially for active backups. Call {{CALL}}, tell us it's urgent, and we'll connect you with the first available licensed contractor in your town.</p>"),
+     "<p>Same-day service is often available, especially for active backups. Call {{CALL}}, tell us it's urgent, and we'll help you find an available contractor for your town.</p>"),
 ]
 
 PAGES = [{
@@ -104,7 +104,7 @@ PAGES = [{
     "title": "Sewer Line Repair Near Me | Oak Park, Berwyn, Forest Park",
     "meta": "Sewer line repair near you in Oak Park, Berwyn, Forest Park &amp; River Forest. Same-day help, free camera quote. Call {{PHONE}}.",
     "h1": "Sewer Line Repair in Oak Park &amp; the West Suburbs",
-    "lede": "Same-day sewer repair, rodding and camera inspections from licensed local contractors. Backup in progress? Stop running water and call {{CALL}}.",
+    "lede": "Same-day sewer repair, rodding and camera inspections by independent local contractors. Backup in progress? Stop running water and call {{CALL}}.",
     "hero_img": ("sewer-camera-inspection-oak-park-home", "Sewer camera inspection at an older home in Oak Park, IL",
                  "Technician feeding a sewer inspection camera into a basement cleanout of an older home"),
     "emergency": True,

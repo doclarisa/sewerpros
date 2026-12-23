@@ -646,7 +646,7 @@ CHOOSE = f"""
 
 {{{{IMG:sewer-camera-inspection-oak-park-home|Sewer camera inspection at an older Oak Park, IL home before choosing a repair company|Technician feeding a sewer inspection camera into a basement cleanout of an older home}}}}
 
-<div class="callout"><p><strong>Rather not call around?</strong> Call {{{{CALL}}}} or use the free estimate form. We'll match you with an independent, licensed and insured local contractor who serves Oak Park, usually the same day. You can still compare them against the checklist above.</p></div>
+<div class="callout"><p><strong>Rather not call around?</strong> Call {{{{CALL}}}} or use the free estimate form. We'll help you find an independent contractor for Oak Park. Compare anyone you talk to against the checklist above.</p></div>
 
 <h2>Sewer and Plumbing Companies That Serve Oak Park</h2>
 <p>These are established companies that list sewer or drain services in Oak Park. The list is in alphabetical order, and details come from each company's own website as of December 2026. West Suburbs Sewer Pros is not affiliated with these companies, and listing them isn't an endorsement. Check the license, insurance and recent reviews of any company before you hire it.</p>
@@ -681,7 +681,7 @@ CHOOSE_FAQS = [
     ("Is the cheapest sewer company the best choice?",
      "<p>Not always. A low quote that leaves out permits, restoration or a warranty can cost more in the end. Compare what's included, not just the total.</p>"),
     ("What does West Suburbs Sewer Pros do?",
-     "<p>We're a referral service. We connect Oak Park and west suburb homeowners with independent, licensed and insured local sewer contractors. We don't do the work ourselves.</p>"),
+     "<p>We're a referral service. We help Oak Park and west suburb homeowners find independent local sewer contractors. We don't do the work ourselves.</p>"),
 ]
 
 # ===========================================================================
@@ -838,7 +838,7 @@ HUB = f"""
 
 HUB_FAQS = [
     ("Where do your cost ranges come from?",
-     "<p>Cost ranges are based on input from licensed contractors serving these towns and are reviewed before publishing. Every house is different, so a camera inspection and written quote are the only way to get your actual price.</p>"),
+     "<p>Cost ranges are estimates based on published Chicago-area and national cost data. Every house is different, so a camera inspection and written quote are the only way to get your actual price.</p>"),
     ("Can I get a quote over the phone?",
      "<p>You can get the price of rodding or a camera inspection over the phone. Repair and replacement prices depend on what the camera finds, so a firm quote comes after the inspection.</p>"),
     ("Which guide should I start with?",
